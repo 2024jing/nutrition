@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>營養學導讀｜第 13 章　水溶性維生素</title><style>  :root{
+    --ink:#1f2937; --sub:#4b5563; --line:#e5e7eb; --bg:#fafaf9; --card:#ffffff;
+    --rose:#e11d48; --rose-bg:#fff1f2; --blue:#2563eb; --blue-bg:#eff6ff;
+    --amber:#b45309; --amber-bg:#fffbeb; --purple:#7c3aed; --purple-bg:#f5f3ff;
+    --teal:#0f766e; --teal-bg:#f0fdfa; --green:#15803d; --green-bg:#f0fdf4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.85;font-size:17px}
+  header{background:linear-gradient(135deg,#be123c,#7c3aed);color:#fff;padding:28px 18px 22px}
+  header .book{font-size:14px;opacity:.9}
+  header h1{margin:6px 0 4px;font-size:26px;line-height:1.35}
+  header .en{font-size:15px;opacity:.9}
+  main{max-width:820px;margin:0 auto;padding:0 14px 60px}
+  .note{background:var(--amber-bg);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;
+        font-size:15px;margin:18px 0;color:#78350f}
+  nav.toc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0}
+  nav.toc b{display:block;margin-bottom:6px}
+  nav.toc a{display:block;color:var(--blue);text-decoration:none;padding:3px 0}
+  nav.toc a.sub{padding-left:18px;font-size:15px;color:var(--sub)}
+  section.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:26px 0}
+  h2{font-size:22px;margin:0 0 4px;color:#9f1239}
+  h2 .no{display:inline-block;background:#9f1239;color:#fff;border-radius:6px;padding:0 8px;margin-right:6px;font-size:17px}
+  h2 + .en{color:var(--sub);font-size:14px;margin-bottom:10px}
+  h3{font-size:19px;margin:26px 0 6px;color:#1e3a8a;border-bottom:2px solid var(--blue-bg);padding-bottom:3px}
+  h4{font-size:17px;margin:18px 0 4px;color:#374151}
+  .oneline{background:var(--rose-bg);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-weight:600;color:#881337}
+  .oneline::before{content:"一句話先懂　";color:var(--rose);font-weight:700}
+  .think{background:var(--purple-bg);border-radius:10px;padding:10px 14px;margin:12px 0;color:#4c1d95;font-size:16px}
+  .think::before{content:"讀前先想　";font-weight:700;color:var(--purple)}
+  .eg{background:var(--teal-bg);border-left:4px solid var(--teal);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .eg b.t{color:var(--teal)}
+  .nut{background:var(--green-bg);border-left:4px solid var(--green);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .nut b.t{color:var(--green)}
+  .warn{background:#fef2f2;border-left:4px solid #dc2626;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .warn b.t{color:#b91c1c}
+  .en-term{color:var(--sub);font-size:.88em;font-style:normal}
+  .key{background:linear-gradient(transparent 60%,#fde68a 60%)}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px;background:#fff}
+  th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+  th{background:#f3f4f6}
+  .tblwrap{overflow-x:auto}
+  details.stop{border:1px dashed var(--purple);border-radius:10px;padding:8px 12px;margin:14px 0;background:#fff}
+  details.stop summary{cursor:pointer;color:var(--purple);font-weight:600}
+  details.stop summary::before{content:"停下來想一想："}
+  details.stop div{margin-top:8px;color:#374151}
+  .sum{background:#fef9c3;border-radius:10px;padding:10px 14px 4px;margin:18px 0 4px}
+  .sum b.t{color:#854d0e}
+  .sum ul{margin:6px 0 8px;padding-left:22px}
+  .terms{margin-top:14px}
+  .terms summary{cursor:pointer;font-weight:600;color:var(--blue)}
+  figure{margin:14px 0;text-align:center}
+  figure svg{max-width:100%;height:auto}
+  figcaption{font-size:14px;color:var(--sub);margin-top:4px}
+  ol.steps li, ul.dots li{margin:4px 0}
+  /* quiz */
+  .q{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0;background:#fff}
+  .q .qt{font-weight:600;margin-bottom:8px}
+  .q button{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 12px;border:1px solid #d1d5db;
+            border-radius:9px;background:#f9fafb;font-size:16px;font-family:inherit;cursor:pointer;color:var(--ink)}
+  .q button.ok{background:#dcfce7;border-color:#16a34a}
+  .q button.ng{background:#fee2e2;border-color:#dc2626}
+  .q .exp{display:none;margin-top:8px;padding:10px 12px;border-radius:9px;background:var(--blue-bg);font-size:15px}
+  .score{font-weight:700;text-align:center;margin:10px 0;color:#9f1239}
+  footer{text-align:center;color:var(--sub);font-size:13px;padding:20px}
+  .top{position:fixed;right:14px;bottom:16px;background:#9f1239;color:#fff;border-radius:50%;width:44px;height:44px;
+       display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:20px;box-shadow:0 2px 6px #0003}
+  /* 精簡／完整模式 */
+  .modebar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:8px 12px;
+           display:flex;gap:8px;justify-content:center;align-items:center;box-shadow:0 1px 4px #0001}
+  .modebar span{font-size:14px;color:var(--sub)}
+  .modebar button{border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:20px;padding:5px 14px;
+                  font-size:15px;font-family:inherit;cursor:pointer}
+  .modebar button.on{background:#9f1239;color:#fff}
+  .briefhint{display:none;background:var(--blue-bg);border-radius:8px;padding:8px 12px;font-size:14px;color:#1e3a8a;margin:14px 0}
+  body.brief .briefhint{display:block}
+  .core{display:none;background:#f8fafc;border-left:4px solid #94a3b8;border-radius:6px;padding:8px 12px;font-size:16px}
+  body.brief .core{display:block}
+  body.brief .sec.open .core{display:none}
+  body.brief .sec.det:not(.open) p:not(.core), body.brief .sec.det:not(.open) ul.dots, body.brief .sec.det:not(.open) ol.steps,
+  body.brief .sec.det:not(.open) .eg, body.brief .sec.det:not(.open) .nut, body.brief .sec.det:not(.open) .think,
+  body.brief .sec.det:not(.open) details.stop{display:none}
+  .secbtn{display:none;margin:4px 0 10px;border:1px dashed var(--blue);background:var(--blue-bg);color:var(--blue);
+          border-radius:8px;padding:6px 12px;font-size:14px;font-family:inherit;cursor:pointer}
+  body.brief .secbtn{display:inline-block}
+  figure.pic{background:#fff;border-radius:10px;cursor:zoom-in}
+  figure.pic svg{width:100%}
+  figure.pic figcaption{text-align:left;font-size:15px;color:#374151;padding:0 4px}
+  figure.zoom{overflow-x:auto;cursor:zoom-out}
+  figure.zoom svg{width:720px;max-width:none}
+  .pichint{font-size:13px;color:var(--sub);text-align:center;margin:-4px 0 8px}
+  @media (max-width:520px){ main{padding:0 6px 60px} section.sec{padding:14px 10px} }
+  [data-gl]{cursor:pointer}
+  .gl{border-bottom:2px dotted #2563eb;cursor:pointer}
+  .gl::after{content:"ⓘ";font-size:.7em;color:#2563eb;margin-left:2px;vertical-align:super;font-weight:normal}
+  #glsheet{position:fixed;inset:0;background:#0006;display:none;z-index:20;align-items:flex-end;justify-content:center}
+  #glsheet.show{display:flex}
+  .glbox{background:#fff;width:100%;max-width:640px;max-height:75vh;overflow-y:auto;border-radius:16px 16px 0 0;padding:18px 16px 24px;position:relative;font-size:16px;line-height:1.75}
+  .glx{position:absolute;right:10px;top:8px;border:none;background:#f3f4f6;border-radius:50%;width:34px;height:34px;font-size:16px;cursor:pointer}
+  .glt{font-weight:700;font-size:18px;color:#9f1239;margin:0 40px 10px 0}
+  .glrow{display:flex;gap:10px;margin:8px 0}
+  .gllab{flex:0 0 auto;font-size:13px;font-weight:700;border-radius:6px;padding:1px 7px;height:fit-content;margin-top:3px}
+  .l1{background:#eff6ff;color:#1d4ed8}.l2{background:#f0fdfa;color:#0f766e}.l3{background:#fffbeb;color:#b45309}
+  .l4{background:#fff1f2;color:#be123c}.l0{background:#fef3c7;color:#92400e}.l6{background:#ecfdf5;color:#047857}.l5{background:#f5f3ff;color:#6d28d9}
+  .lead{background:#fff7ed;border:2px solid #fb923c;border-radius:12px;padding:10px 14px;margin:10px 0 12px;font-size:16px;line-height:1.8}
+  .lead > div + div{margin-top:6px}
+  .lead .lt{display:inline-block;background:#ea580c;color:#fff;border-radius:6px;padding:0 8px;font-size:14px;font-weight:700;margin-right:6px}
+  .lead .lt2{background:#9a3412}
+  .path{margin:10px 0}
+  .path .step{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #fdba74;border-radius:10px;padding:8px 12px}
+  .path .sn{flex:0 0 auto;background:#9f1239;color:#fff;border-radius:6px;padding:0 8px;font-weight:700;margin-top:3px}
+  .path .sq{font-size:15px;color:#4b5563}
+  .path .arr{color:#c2410c;font-size:14px;padding:4px 0 4px 18px}
+  .chnav{display:flex;justify-content:space-between;gap:8px;margin:24px 0;font-size:15px}
+  .chnav a{color:#9f1239;text-decoration:none;border:1px solid #fecdd3;border-radius:10px;padding:8px 10px;background:#fff}
+/* 章節選單 */
+.modebar .chbtn{background:#9f1239;color:#fff}
+.chfab{position:fixed;right:14px;bottom:70px;background:#fff;color:#9f1239;border:2px solid #9f1239;border-radius:50%;width:44px;height:44px;font-size:20px;box-shadow:0 2px 6px #0003;z-index:6}
+#chsheet{position:fixed;inset:0;background:#0006;display:none;z-index:30;align-items:flex-end;justify-content:center}
+#chsheet.show{display:flex}
+#chsheet .box{background:#fff;width:100%;max-width:640px;max-height:80vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column}
+#chsheet .hd{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #eee}
+#chsheet .x{border:0;background:none;font-size:20px;width:44px;height:44px}
+#chsheet .tabs{display:flex;gap:8px;padding:10px 16px}
+#chsheet .tabs button{flex:1;border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:20px;padding:8px;font-size:15px}
+#chsheet .tabs button.on{background:#9f1239;color:#fff}
+#chsheet .pane{overflow-y:auto;padding:4px 16px 20px}
+#chsheet .pane a,#chsheet .pane span{display:block;padding:11px 4px;border-bottom:1px solid #f1f1f1;color:#1d4ed8;text-decoration:none;font-size:16px;cursor:pointer}
+#chsheet .pane a.sub{padding-left:20px;font-size:15px;color:#4b5563}
+#chsheet .pane .cur{color:#9f1239;font-weight:bold}
+#chsheet .pane .no{color:#9ca3af}
+.modebar button{white-space:nowrap}
+@media(max-width:480px){.modebar span{display:none}.modebar{gap:6px;padding:8px 8px}.modebar button{padding:5px 10px;font-size:14px}}
+  .bio{background:var(--purple-bg);border:1px solid #c4b5fd;border-radius:10px;padding:10px 14px;margin:14px 0}
+  .bio .bh{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .bio .bt{color:var(--purple);font-weight:700;font-size:15px}
+  .lv{display:inline-block;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;font-weight:600;margin:0 2px}
+  .lv.l1{background:#ccfbf1;color:#115e59}.lv.l2{background:#fde68a;color:#78350f}.lv.l3{background:#ddd6fe;color:#4c1d95}
+  .lv.l4{background:#bfdbfe;color:#1e3a8a}.lv.l5{background:#fecdd3;color:#881337}
+  .bio .pg{margin-left:auto;font-size:12px;color:var(--sub)}
+  .bio .b1{margin:6px 0 2px}
+  .bio summary{cursor:pointer;color:var(--purple);font-size:14px;padding:4px 0}
+  .bio .eq{background:#fff;border:1px dashed #a78bfa;border-radius:8px;padding:8px 10px;margin:8px 0;text-align:center;font-size:15px}
+  .bio .eq small{color:var(--sub);font-size:13px}
+  .bt2{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0;background:#fff}
+  .bt2 th{width:30%;text-align:left;vertical-align:top;background:#ede9fe;color:#4c1d95;padding:6px 8px;border:1px solid #ddd6fe;font-weight:600}
+  .bt2 td{padding:6px 8px;border:1px solid #ddd6fe;vertical-align:top}
+  .bex{background:var(--rose-bg);border-radius:8px;padding:6px 10px;font-size:14px;margin-top:6px}
+  .lvkey{font-size:14px}.bnote{font-size:13px;color:var(--sub)}
+  td.nw{white-space:nowrap;font-size:13px}
+  .lv{white-space:nowrap} #biosum td .lv{display:block;width:max-content;margin:2px 0}
+.modebar .srbtn{padding:5px 10px}
+.srfab{bottom:124px}
+.srbar{display:block;width:100%;margin:16px 0 4px;padding:12px 14px;border:2px solid #9f1239;border-radius:12px;background:#fff;color:#9f1239;font-size:16px;text-align:left}
+#srsheet{position:fixed;inset:0;background:#0006;display:none;z-index:30;align-items:flex-end;justify-content:center}
+#srsheet.show{display:flex}
+#srsheet .box{background:#fff;width:100%;max-width:640px;height:85vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column}
+#srsheet .hd{display:flex;gap:6px;align-items:center;padding:10px 12px;border-bottom:1px solid #eee}
+#srsheet input{flex:1;font-size:17px;padding:9px 12px;border:2px solid #9f1239;border-radius:10px;min-width:0}
+#srsheet .x{border:0;background:none;font-size:20px;width:44px;height:44px}
+#srsheet .flt{padding:8px 16px;font-size:14px;background:#fff7ed}
+#srsheet .flt button{border:1px solid #b45309;background:#fff;color:#b45309;border-radius:14px;padding:2px 10px;margin-left:6px}
+#srsheet .res{overflow-y:auto;padding:4px 14px 24px}
+#srsheet .tip{color:var(--sub);font-size:14px}
+#srsheet .grp{display:flex;justify-content:space-between;margin:14px 0 4px;font-weight:700;color:#9f1239;font-size:15px}
+#srsheet .grp span{font-weight:400;color:var(--sub);font-size:13px}
+#srsheet a{display:block;padding:9px 6px;border-bottom:1px solid #f1f1f1;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.6;cursor:pointer}
+#srsheet a small{display:block;color:#2563eb;font-size:12px}
+#srsheet a.more{display:none}
+#srsheet a.glr{color:#1d4ed8}
+#srsheet mark{background:#fde68a;padding:0 1px}
+#srsheet .mr{margin:6px 0;border:1px dashed #9ca3af;background:#fff;border-radius:10px;padding:6px 12px;font-size:14px;color:var(--sub)}
+mark.hit{background:#fde047;padding:0 2px;border-radius:3px}
+.hitblk{outline:3px solid #facc15;outline-offset:3px;border-radius:4px;transition:outline-color 1s}
+.backpill{position:fixed;left:12px;bottom:16px;z-index:25;display:none;align-items:center;background:#1d4ed8;border-radius:24px;box-shadow:0 2px 8px #0004}
+.backpill.show{display:flex}
+.backpill button{border:0;background:none;color:#fff;font-size:15px;padding:10px 6px 10px 14px}
+.backpill .bx{padding:10px 12px 10px 6px;opacity:.8}
+.glsr{display:block;width:100%;margin-top:10px;padding:10px;border:1px solid #2563eb;border-radius:10px;background:#eff6ff;color:#1d4ed8;font-size:15px}
+a.glch{color:#1d4ed8;text-decoration:underline;cursor:pointer}
+.n1{background:#dcfce7;color:#166534}.n2{background:#e0e7ff;color:#3730a3}.n3{background:#ede9fe;color:#5b21b6}
+.n4{background:#fae8ff;color:#86198f}.n5{background:#e0f2fe;color:#075985}.n6{background:#ffe4e6;color:#9f1239}
+.gltag{display:inline-block;font-size:12px;background:#166534;color:#fff;border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:middle}
+.n7{background:#fef9c3;color:#854d0e}
+/* 國考英文＋發音 */
+.gllab.n8{background:#e8eefc;color:#2b4a9a}
+.saybar{display:flex;flex-wrap:wrap;gap:6px}
+.say{display:inline-flex;align-items:baseline;gap:4px;border:1px solid #c9d6f5;background:#f5f8ff;color:#1d2f5e;border-radius:14px;padding:4px 10px;font:inherit;font-size:.92em;cursor:pointer;text-align:left}
+.say:active{background:#dde7ff}
+.say small{color:#5a6a8a;font-weight:400}
+.say .sayzh{color:#777}
+.sayi{font-size:.9em}
+@media (prefers-color-scheme:dark){.say{background:#1f2738;border-color:#34405a;color:#dbe5ff}.say small{color:#9fb0d0}.gllab.n8{background:#25314d;color:#bcd0ff}}
+#foxtip{position:fixed;left:12px;right:12px;bottom:18px;z-index:9999;background:#222;color:#fff;border-radius:12px;padding:12px 14px;font-size:.95em;line-height:1.6;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+/* 手機閱讀改善（2026-11-25） */
+.tblwrap{-webkit-overflow-scrolling:touch;position:relative}
+.tblwrap th,.tblwrap td{min-width:4.2em}
+.tblwrap th:first-child,.tblwrap td:first-child{min-width:7.5em}
+.tblhint{display:none;font-size:13px;color:var(--sub);text-align:right;margin:-6px 0 8px}
+.tblwrap.scroll + .tblhint{display:block}
+h3 .h3en{display:block;font-size:.66em;font-weight:500;color:var(--sub);margin-top:2px;line-height:1.35}
+.modebar .fzbtn{border-color:#64748b;color:#334155;padding-left:10px;padding-right:10px}
+body.fz-s main{zoom:.88} body.fz-l main{zoom:1.12}
+@media(max-width:600px){
+  .chfab{display:none}              /* 章節與搜尋都在上方工具列，手機不再浮在內文上 */
+  .top{width:38px;height:38px;right:10px;bottom:12px;opacity:.85}
+  .backpill{left:8px;bottom:12px;max-width:calc(100% - 70px)}
+  .backpill button{font-size:14px;padding:8px 4px 8px 12px}
+  .backpill .bx{padding:8px 10px 8px 4px}
+  .tblwrap table{font-size:14px}
+  .tblwrap th,.tblwrap td{padding:6px 6px}
+  h2{font-size:20px} h3{font-size:18px}
+  .modebar{overflow-x:auto;justify-content:flex-start;flex-wrap:nowrap}
+  .modebar button{flex:0 0 auto}
+}
+/* 手機字級統一與卡片式表格（2026-11-25 第二版） */
+@media(max-width:600px){
+  body{font-size:16px;line-height:1.75}
+  .core{font-size:15.5px}
+  table.tnum{font-size:13.5px}
+  table.tnum th,table.tnum td{min-width:3.2em}
+  table.tnum th:first-child,table.tnum td:first-child{min-width:6em}
+  .tblwrap.stackwrap{overflow:visible}
+  table.stack,table.stack tbody,table.stack thead,table.stack tr,table.stack td,table.stack th{display:block;width:auto;min-width:0!important}
+  table.stack{border:0;background:none;font-size:15px;margin:8px 0}
+  table.stack tr.thdr{display:none}
+  table.stack tr.tcap{background:none;border:0;padding:0;margin:4px 0 6px}
+  table.stack tr.tcap th{font-weight:700;color:#9f1239;padding:0}
+  table.stack tr:not(.thdr):not(.tcap){background:#fff;border:1px solid var(--line);border-left:4px solid #9f1239;border-radius:8px;margin:0 0 8px;padding:5px 10px;line-height:1.6}
+  table.stack td,table.stack th{border:0;padding:2px 0;text-align:left;background:none}
+  table.stack tr:not(.tcap)>:first-child{font-weight:700;color:#1e3a8a;font-size:15.5px;border-bottom:1px dashed var(--line);padding-bottom:3px;margin-bottom:2px}
+  table.stack td[data-label]:not(:first-child)::before{content:attr(data-label) "｜";font-size:13px;color:#9f1239;font-weight:700}
+  table.stack.two td[data-label]:not(:first-child)::before{display:none}
+}
+@media(max-width:600px){ table.stack td.sh,table.stack th.sh{display:inline-block;margin-right:16px} }
+/* 🎧 聽讀模式 */
+.modebar .lisbtn{border-color:#0f766e;color:#0f766e;font-weight:700}
+.lisnow{background:#fef9c3!important;outline:3px solid #facc15;outline-offset:3px;border-radius:6px;transition:background .2s}
+tr.lisnow td,tr.lisnow th{background:#fef9c3!important}
+#lisbar{position:fixed;left:0;right:0;bottom:0;z-index:9000;background:#0f172a;color:#fff;padding:8px 10px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+#lisbar .lisst{font-size:14px;line-height:1.5;min-height:21px;margin-bottom:6px;color:#e2e8f0}
+#lisbar .lisst b{color:#fde047}
+#lisbar .lisbtns{display:flex;gap:6px;justify-content:space-between}
+#lisbar button{flex:1 1 0;min-width:0;background:#1e293b;color:#fff;border:1px solid #334155;border-radius:10px;padding:6px 2px;font-size:18px;line-height:1.1;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+#lisbar button span{font-size:11.5px;color:#cbd5e1}
+#lisbar .lisgo{background:#0f766e;border-color:#14b8a6;flex:1.4 1 0}
+#lisbar .lismic.on{background:#b91c1c;border-color:#f87171;animation:lispulse 1.2s infinite}
+#lisbar .lismic.off{opacity:.45}
+#lisbar .lisrate{font-size:13px}
+@keyframes lispulse{50%{box-shadow:0 0 0 4px rgba(248,113,113,.35)}}
+body.listening{padding-bottom:120px}
+body.listening .top,body.listening .backpill,body.listening .chfab{display:none!important}
+.glsay{display:block;width:100%;margin:8px 0 0;padding:9px;border:1px solid #14b8a6;background:#f0fdfa;color:#0f766e;border-radius:10px;font:inherit;font-size:15px;cursor:pointer}
+#lisbar .lisset{display:flex;gap:6px;margin-top:6px}
+#lisbar .lisset[hidden]{display:none}
+#lisbar .lisset button{font-size:13px;padding:8px 4px;flex-direction:row;justify-content:center}
+#lisbar .lisset2{display:flex;margin-top:6px}
+#lisbar .lisset2 button{font-size:14px;padding:9px 4px;flex-direction:row;justify-content:center;background:#334155}
+#lisbar .lisset[hidden]+.lisset2{display:none}
+
+/* 生化導讀追加 */
+.core{display:block!important}.modebar,.briefhint,.secbtn{display:none!important}
+header .tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+header .tools button,header .tools a{border:0;background:rgba(255,255,255,.2);color:inherit;border-radius:14px;padding:3px 12px;font-size:14px;text-decoration:none}
+.sp{display:inline-block;border:0;background:none;padding:0 2px;margin:0 1px;font-size:.8em;line-height:1;vertical-align:1px;cursor:pointer;opacity:.7}
+.sp.play,.say.play{opacity:1;filter:drop-shadow(0 0 2px #2563eb)}
+i.en-term{cursor:default}
+.quiz{border-top:3px solid #9f1239;margin-top:22px;padding-top:4px}
+.qhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:#9f1239}
+.qhead .cnt{font-size:13px;color:#6b7280;font-weight:400}
+.qhead button{font-size:13px;border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:12px;padding:1px 10px}
+.qhead button.t{background:#9f1239;color:#fff}
+main .q,#tm .q{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:10px 12px;margin:10px 0}
+.q .lb{font-size:13px;color:#9f1239;font-weight:700}.q .tp{font-size:13px;color:#6b7280}.q .st{margin:4px 0 8px}
+.q .o{display:block;text-align:left;background:#f8fafc;border:1px solid #e5e7eb;border-radius:9px;padding:7px 10px;margin:6px 0;font-size:16px;cursor:pointer}
+.q .o b{color:#9f1239;margin-right:6px}.q .o.ok{background:#dcfce7;border-color:#16a34a}.q .o.no{background:#fee2e2;border-color:#dc2626}
+.q.done .o{cursor:default}
+.q .exp{border-top:1px dashed #d1d5db;margin-top:8px;padding-top:6px;font-size:15.5px}
+.q .exp ul{list-style:none;padding-left:2px;margin:6px 0}.q .exp li{margin:3px 0}
+.v{font-weight:700}.v.ok{color:#16a34a}.v.no{color:#dc2626}
+.fig{background:#f3f4f6;border-radius:8px;padding:6px 10px;font-size:14.5px;color:#4b5563;margin:4px 0 6px}
+.glz{background:#eff6ff;border-radius:8px;padding:6px 10px;margin-top:6px;font-size:14.5px}.glz b{color:#1d4ed8}
+#tm{position:fixed;inset:0;background:#fafaf9;z-index:25;overflow:auto;display:none}#tm.show{display:block}
+#tm .in{max-width:760px;margin:0 auto;padding:12px 14px 120px}
+#tm .top{position:sticky;top:0;background:#9f1239;color:#fff;margin:-12px -14px 12px;padding:8px 14px;display:flex;align-items:center;gap:8px;z-index:2}
+#tm .top b{flex:1}#tm .top button{background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:14px;padding:3px 12px;font-size:14px}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.pick button{border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:14px;padding:4px 12px;font-size:14.5px}
+.pick button.on{background:#9f1239;color:#fff}
+.go{display:block;width:100%;border:0;background:#9f1239;color:#fff;border-radius:12px;padding:10px;font-size:17px;margin:12px 0}.go.gray{background:#6b7280}
+.tprog{height:6px;background:#e5e7eb;border-radius:3px;margin:6px 0 10px;overflow:hidden}.tprog i{display:block;height:100%;background:#16a34a}
+.hist{width:100%;border-collapse:collapse;font-size:14px}.hist td{border-bottom:1px solid #e5e7eb;padding:4px 2px}
+.score{font-size:34px;font-weight:700;color:#9f1239;text-align:center;margin:10px 0 0}
+.redo2{font-size:13px;border:1px solid #6b7280;background:#fff;border-radius:12px;padding:2px 10px}
+.lead2{color:#4b5563}
+.chtest{display:block;width:100%;border:0;background:#9f1239;color:#fff;border-radius:12px;padding:10px;font-size:16px;margin:16px 0}
+.q button.sp,#tm .q button.sp{display:inline-block;width:auto;margin:0 1px;padding:0 2px;border:0;background:none;font-size:.8em;min-height:0}
+.lisfab{position:fixed;right:14px;bottom:18px;z-index:15;border:0;background:#9f1239;color:#fff;border-radius:24px;padding:10px 16px;font-size:16px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+body.listening .lisfab{display:none}
+
+/* 營養學導讀追加 */
+header{background:linear-gradient(135deg,#0f766e,#2563eb)}
+.tw{background:#ecfeff;border:1px solid #67e8f9;border-left:5px solid #0891b2;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+.tw b.t{color:#0e7490}
+.q .lb.self{color:#7c3aed}
+.chnav2{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:18px 0;font-size:15px}.chnav2 a{color:#0f766e;text-decoration:none;border:1px solid #99f6e4;border-radius:14px;padding:4px 12px;background:#f0fdfa}
+main .q .exp,#tm .q .exp{display:block}
+@media (prefers-color-scheme:dark){.tw{background:#083344;border-color:#155e75;color:#e0f2fe}}
+</style></head>
+<body id="top" data-ch="13">
+<header>
+  <div class="book">營養師國考・營養學導讀（依《透視營養學》12 版章節，數值用台灣標準）</div>
+  <h1>第 13 章　水溶性維生素</h1>
+  <div class="en">Chapter 13 Water-Soluble Vitamins</div>
+  <div class="tools"><button id="lisBtn">🎧 聽讀</button><button data-test="all">📝 本章測驗（57 題）</button><a href="#s0">目錄</a><a href="index.html">全部章節</a></div>
+</header>
+<main>
+<nav class="toc"><b>本章目錄</b><a href="#s0">本章地圖</a><a href="#s1">13.1 水溶性維生素概觀</a><a href="#s2">13.2 硫胺素 B1</a><a href="#s3">13.3 核黃素 B2</a><a href="#s4">13.4 菸鹼素 B3</a><a href="#s5">13.5 泛酸</a><a href="#s6">13.6 生物素</a><a href="#s7">13.7 維生素 B6</a><a href="#s8">13.8 葉酸</a><a href="#s9">13.9 維生素 B12</a><a href="#s10">13.10 膽素</a><a href="#s11">13.11 維生素 C</a><a href="#s12">本章重點整理</a></nav>
+<section class="sec" id="s0">
+<h2>本章地圖：B 群是輔酶、C 是抗氧化與羥化</h2>
+<div class="en">Big picture — Water-Soluble Vitamins</div>
+<div class="lead"><b>破題</b> <span class="key">B 群幾乎都是變成輔酶，幫助能量代謝（B1、B2、B3、泛酸、生物素）、胺基酸代謝（B6）和一個碳的搬運（葉酸、B12）；維生素 C 是水溶性抗氧化劑和羥化酶的幫手。水溶性維生素多的會從尿排出，所以要常常吃（B12 例外，肝臟存很多年）。</span></div>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>維生素</th><th>輔酶／功能</th><th>缺乏</th><th>🇹🇼 成人（男／女）</th></tr>
+<tr><td data-label="維生素"><b class="gl" data-gl="b1">B1</b></td><td data-label="輔酶／功能">TPP：去羧、轉酮醇酶</td><td data-label="缺乏">腳氣病、魏尼克－柯沙可夫</td><td data-label="🇹🇼 成人（男／女）">1.2／0.9 mg</td></tr>
+<tr><td data-label="維生素"><b class="gl" data-gl="b2">B2</b></td><td data-label="輔酶／功能">FMN、FAD：氧化還原</td><td data-label="缺乏">口角炎、舌炎、脂漏性皮膚炎</td><td data-label="🇹🇼 成人（男／女）">1.3／1.0 mg</td></tr>
+<tr><td data-label="維生素"><b class="gl" data-gl="b3">菸鹼素</b></td><td data-label="輔酶／功能">NAD、NADP</td><td data-label="缺乏">癩皮病 4D</td><td data-label="🇹🇼 成人（男／女）">16／14 mg NE；UL 35</td></tr>
+<tr><td data-label="維生素"><b>泛酸</b></td><td data-label="輔酶／功能">輔酶 A、ACP</td><td data-label="缺乏">罕見（灼足症候群）</td><td data-label="🇹🇼 成人（男／女）">AI 5 mg</td></tr>
+<tr><td data-label="維生素"><b>生物素</b></td><td data-label="輔酶／功能">羧化酶</td><td data-label="缺乏">皮膚炎、掉髮（生蛋白）</td><td data-label="🇹🇼 成人（男／女）">AI 30 μg</td></tr>
+<tr><td data-label="維生素"><b class="gl" data-gl="b6">B6</b></td><td data-label="輔酶／功能">PLP：轉胺、去羧、轉硫</td><td data-label="缺乏">小球性貧血、皮膚炎、抽搐</td><td data-label="🇹🇼 成人（男／女）">1.5 mg（51 歲以上 1.6）；UL 80</td></tr>
+<tr><td data-label="維生素"><b class="gl" data-gl="folate">葉酸</b></td><td data-label="輔酶／功能">THF：一個碳、DNA 合成</td><td data-label="缺乏">巨球性貧血、神經管缺陷</td><td data-label="🇹🇼 成人（男／女）">400 μg DFE（孕 ＋200、哺 ＋100）；UL 1,000</td></tr>
+<tr><td data-label="維生素"><b class="gl" data-gl="b12">B12</b></td><td data-label="輔酶／功能">甲鈷胺素、腺苷鈷胺素</td><td data-label="缺乏">巨球性貧血＋神經病變</td><td data-label="🇹🇼 成人（男／女）">2.4 μg</td></tr>
+<tr><td data-label="維生素"><b>膽素</b></td><td data-label="輔酶／功能">卵磷脂、乙醯膽鹼、甲基（甜菜鹼）</td><td data-label="缺乏">脂肪肝、肌肉損傷</td><td data-label="🇹🇼 成人（男／女）">AI 450／390 mg；UL 3,500</td></tr>
+<tr><td data-label="維生素"><b class="gl" data-gl="vitc">C</b></td><td data-label="輔酶／功能">抗氧化、羥化</td><td data-label="缺乏">壞血病</td><td data-label="🇹🇼 成人（男／女）">100 mg（孕 ＋10、哺 ＋40）；UL 2,000</td></tr>
+</table></div>
+<div class="tw"><b class="t">🇹🇼 書上 vs 台灣</b>：美國 C 是男 90／女 75、B6 是 1.3、膽素 550／425；台灣 C <b>100 mg</b>、B6 <b>1.5 mg</b>、膽素 <b>450／390 mg</b>。</div>
+<div class="nut"><b class="t">考試怎麼考</b>：111～115 年 57 題，營養學最多題的一章：<b>葉酸</b> 11 題（DFE 計算、同半胱胺酸）、<b>B6</b> 7、<b>B12</b> 7、<b>C</b> 7、<b>菸鹼素</b> 6（NE 計算、4D）。</div>
+</section>
+<section class="sec" id="s1">
+<h2><span class="no">13.1</span>水溶性維生素概觀</h2>
+<div class="en">Water-Soluble Vitamins: An Overview</div>
+<div class="oneline">B 群多為能量代謝的輔酶；腸道細菌能做部分 B 群，但不能做維生素 C；加鹼、水煮、光照會流失。</div>
+<ul class="dots">
+<li>評估方法：B1 看紅血球<b>轉酮醇酶</b>；B2 看紅血球<b>穀胱甘肽還原酶</b>；B6 看紅血球<b>轉胺酶</b>、色胺酸負荷試驗；葉酸看同半胱胺酸、FIGLU。</li>
+<li>B2（FAD）和菸鹼素（NADPH）一起讓穀胱甘肽還原，有間接抗氧化作用。</li>
+<li>烹調保留：少水、短時間、不加小蘇打（鹼性破壞 B1、C）。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="13.1">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="111-2-4102-23"></div><div class="q" data-id="111-1-4102-20"></div><div class="q" data-id="114-1-4102-24"></div><div class="q" data-id="111-1-4102-39"></div><div class="q" data-id="115-1-4102-37"></div></div></div>
+</section>
+<section class="sec" id="s2">
+<h2><span class="no">13.2</span>硫胺素（B1）</h2>
+<div class="en">Thiamin</div>
+<div class="oneline">B1 磷酸化成 TPP（需要磷、作用時要鎂）；用在去羧與轉酮醇酶；生魚的硫胺酶會破壞它；酗酒者最容易缺。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="13.2">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="111-1-4102-23"></div><div class="q" data-id="113-1-4102-24"></div><div class="q" data-id="113-1-4102-36"></div><div class="q" data-id="111-2-4102-19"></div></div></div>
+</section>
+<section class="sec" id="s3">
+<h2><span class="no">13.3</span>核黃素（B2）</h2>
+<div class="en">Riboflavin</div>
+<div class="oneline">FMN、FAD；FAD 給琥珀酸去氫酶、穀胱甘肽還原酶、單胺氧化酶；FMN 給磷酸吡哆醇氧化酶（活化 B6）。高劑量尿液亮黃色；怕光。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="13.3">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="112-1-4102-22"></div><div class="q" data-id="113-1-4102-23"></div><div class="q" data-id="115-2-4102-34"></div><div class="q" data-id="113-1-4102-25"></div></div></div>
+</section>
+<section class="sec" id="s4">
+<h2><span class="no">13.4</span>菸鹼素（B3）</h2>
+<div class="en">Niacin</div>
+<div class="oneline">NE ＝ 菸鹼素 mg ＋ 色胺酸 mg ÷ 60；色胺酸轉菸鹼素需要 B2（FAD）和 B6（PLP）；缺乏是癩皮病 4D。</div>
+<div class="eg"><b class="t">算算看</b>：攝取色胺酸 360 mg、菸鹼素 10 mg → 360 ÷ 60 ＋ 10 ＝ 16 mg NE。🇹🇼 女性 RDA 14、男性 16 mg NE。<br>反過來：要做 15 mg 菸鹼素需要 900 mg 色胺酸；蛋白質約含 1% 色胺酸，約 90 公克蛋白質。</div>
+<p>癩皮病 4D：皮膚炎、腹瀉、失智、死亡；以玉米為主食的地區常見（玉米缺色胺酸、菸鹼素為結合型）。大劑量菸鹼酸可降血脂，但會臉潮紅、傷肝。</p>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="13.4">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="111-2-4102-11"></div><div class="q" data-id="112-1-4102-19"></div><div class="q" data-id="115-2-4102-32"></div><div class="q" data-id="113-2-4102-24"></div><div class="q" data-id="114-1-4102-23"></div><div class="q" data-id="113-2-4102-27"></div></div></div>
+</section>
+<section class="sec" id="s5">
+<h2><span class="no">13.5</span>泛酸</h2>
+<div class="en">Pantothenic Acid</div>
+<div class="oneline">泛酸組成輔酶 A 和醯基載體蛋白（ACP），廣泛存在於食物（pantothen＝到處都有），缺乏罕見。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="13.5">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="114-2-4102-24"></div></div></div>
+</section>
+<section class="sec" id="s6">
+<h2><span class="no">13.6</span>生物素</h2>
+<div class="en">Biotin</div>
+<div class="oneline">羧化酶的輔酶：丙酮酸羧化酶、乙醯輔酶 A 羧化酶、丙醯輔酶 A 羧化酶、甲基巴豆醯輔酶 A 羧化酶；生蛋白的卵白素會結合它；主要由尿排出。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="13.6">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-4102-12"></div><div class="q" data-id="111-2-4102-20"></div><div class="q" data-id="112-1-4102-20"></div></div></div>
+</section>
+<section class="sec" id="s7">
+<h2><span class="no">13.7</span>維生素 B6</h2>
+<div class="en">Vitamin B6</div>
+<div class="oneline">PLP 是轉胺、去羧、轉硫、肝醣磷解酶的輔酶；多的變成吡哆酸由尿排出；INH 會拮抗 B6；過量（每天 &gt; 200 mg）造成周邊神經病變。</div>
+<ul class="dots">
+<li>需要 PLP：轉胺酶（ALT、AST）、胱硫醚 β-合成酶與裂解酶（轉硫）、犬尿胺酸酶、麩胺酸去羧酶（GABA）、肝醣磷解酶、ALA 合成酶（血基質）。</li>
+<li><b>不</b>需要 PLP：甲硫胺酸合成酶（B12＋葉酸）。</li>
+<li>B6 可緩解懷孕噁心嘔吐。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="13.7">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="114-1-4102-28"></div><div class="q" data-id="114-2-4102-26"></div><div class="q" data-id="114-2-4102-25"></div><div class="q" data-id="114-1-4102-25"></div><div class="q" data-id="112-1-4102-23"></div><div class="q" data-id="115-2-4102-2"></div><div class="q" data-id="111-2-4102-22"></div></div></div>
+</section>
+<section class="sec" id="s8">
+<h2><span class="no">13.8</span>葉酸</h2>
+<div class="en">Folate</div>
+<div class="oneline">四氫葉酸搬一個碳，用在合成嘌呤和胸腺嘧啶；缺乏造成巨球性貧血和神經管缺陷；DFE＝食物葉酸 ＋ 1.7 × 隨餐合成葉酸。</div>
+<figure class="pic"><svg viewBox="0 0 480 180" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="a13" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<rect x="10" y="20" width="130" height="40" rx="10" fill="#f0fdfa" stroke="#0f766e"/><text x="75" y="45">5-甲基 THF</text>
+<rect x="10" y="120" width="130" height="40" rx="10" fill="#f0fdfa" stroke="#0f766e"/><text x="75" y="145">THF（四氫葉酸）</text>
+<rect x="190" y="20" width="110" height="40" rx="10" fill="#fff1f2" stroke="#e11d48"/><text x="245" y="45">同半胱胺酸</text>
+<rect x="190" y="120" width="110" height="40" rx="10" fill="#fff1f2" stroke="#e11d48"/><text x="245" y="145">甲硫胺酸</text>
+<rect x="340" y="20" width="130" height="40" rx="10" fill="#fffbeb" stroke="#b45309"/><text x="405" y="38" font-size="12">甲硫胺酸夠時：</text><text x="405" y="53" font-size="12">轉硫 → 半胱胺酸（B6）</text>
+<path d="M75,60 L75,118 M245,60 L245,118 M300,40 L338,40" stroke="#0f766e" stroke-width="2.5" marker-end="url(#a13)"/>
+<text x="160" y="95" font-size="13" fill="#0f766e" font-weight="700">甲硫胺酸合成酶（需要 B12）</text>
+</g></svg><figcaption>葉酸把甲基交給同半胱胺酸（需要 B12）；葉酸、B12、B6 任一缺乏，同半胱胺酸都會升高。B12 不足時葉酸卡在 5-甲基 THF（甲基陷阱）。</figcaption></figure>
+<div class="eg"><b class="t">算算看</b>：食物葉酸 200 μg ＋ 隨餐服用 400 μg 合成葉酸 → 200 ＋ 400 × 1.7 ＝ 880 μg DFE。空腹服用補充劑則 × 2。</div>
+<ul class="dots">
+<li>結構：喋啶 ＋ 對胺基苯甲酸 ＋ 麩胺酸；食物中多為多麩胺酸型，要在小腸切成單麩胺酸才吸收。</li>
+<li>來源：深綠色蔬菜、豆類、柑橘、肝臟；怕熱、易流失。</li>
+<li>🇹🇼 成人 400 μg DFE；懷孕 ＋200（共 600）；計畫懷孕的婦女每天補充 400 μg 合成葉酸，預防神經管缺陷。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="13.8">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-4102-13"></div><div class="q" data-id="111-1-4102-22"></div><div class="q" data-id="115-1-4102-36"></div><div class="q" data-id="111-1-4102-21"></div><div class="q" data-id="115-1-4102-4"></div><div class="q" data-id="113-1-4102-28"></div><div class="q" data-id="113-2-4102-28"></div><div class="q" data-id="113-1-4102-27"></div><div class="q" data-id="112-2-4102-22"></div><div class="q" data-id="114-1-4102-26"></div><div class="q" data-id="115-1-4102-39"></div></div></div>
+</section>
+<section class="sec" id="s9">
+<h2><span class="no">13.9</span>維生素 B12</h2>
+<div class="en">Vitamin B12</div>
+<div class="oneline">只在動物性食物；吸收要胃酸、內在因子，在迴腸吸收；缺乏造成巨球性貧血和神經病變；高危險：純素者、老人（萎縮性胃炎）、胃切除、惡性貧血。</div>
+<ul class="dots">
+<li>結構：咕啉環（4 個吡咯環）＋鈷。輔酶：甲鈷胺素（甲硫胺酸合成酶）、腺苷鈷胺素（甲基丙二醯輔酶 A 變位酶）。</li>
+<li>惡性貧血：缺內在因子，要注射 B12。Schilling 試驗評估吸收。</li>
+<li>來源：牡蠣、蛤蜊、肝臟最多，其次肉、蛋、奶。</li>
+<li>大量葉酸可以改善 B12 缺乏的貧血，但神經病變會繼續惡化（「掩蓋」）。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="13.9">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="113-2-4102-42"></div><div class="q" data-id="113-1-4102-46"></div><div class="q" data-id="115-2-4102-33"></div><div class="q" data-id="115-2-4102-46"></div><div class="q" data-id="113-1-4102-26"></div><div class="q" data-id="113-2-4102-25"></div><div class="q" data-id="114-2-4102-28"></div></div></div>
+</section>
+<section class="sec" id="s10">
+<h2><span class="no">13.10</span>膽素</h2>
+<div class="en">Choline</div>
+<div class="oneline">做卵磷脂、乙醯膽鹼、甜菜鹼（甲基供應者）；缺乏時造成脂肪肝和肌肉損傷；國人 AI 男 450、女 390 mg。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="13.10">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="113-2-4102-26"></div><div class="q" data-id="114-2-4102-23"></div></div></div>
+</section>
+<section class="sec" id="s11">
+<h2><span class="no">13.11</span>維生素 C</h2>
+<div class="en">Vitamin C</div>
+<div class="oneline">抗壞血酸以主動運輸、脫氫抗壞血酸以促進擴散吸收；劑量越高吸收率越低；功能：抗氧化、羥化（膠原蛋白、肉鹼、正腎上腺素）、促進非血基質鐵吸收。</div>
+<ul class="dots">
+<li>腎上腺、腦下垂體、眼球水晶體、白血球、大腦濃度高。</li>
+<li>需要 C 的酵素：脯胺醯羥化酶、離胺醯羥化酶、多巴胺 β-羥化酶、肉鹼合成的羥化酶；<b>不需要</b>：肝醣磷解酶（PLP）、胃泌素。</li>
+<li>缺乏壞血病：傷口不癒合、點狀出血、牙齦出血、關節痛（不是巨球性貧血）。</li>
+<li>過量（&gt; 2 公克）：腹瀉、可能增加草酸結石；🇹🇼 成人 100 mg、UL 2,000 mg。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="13.11">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="112-1-4102-21"></div><div class="q" data-id="115-1-4102-38"></div><div class="q" data-id="113-2-4102-23"></div><div class="q" data-id="114-1-4102-27"></div><div class="q" data-id="115-1-4102-20"></div><div class="q" data-id="112-2-4102-21"></div><div class="q" data-id="114-2-4102-27"></div></div></div>
+</section>
+<section class="sec" id="s12">
+<h2>本章重點整理</h2>
+<div class="sum"><b class="t">必背</b><ul>
+<li>評估：B1 轉酮醇酶、B2 穀胱甘肽還原酶、B6 轉胺酶、葉酸同半胱胺酸。</li>
+<li>B1 → TPP（磷、鎂）；生魚硫胺酶。B2 → FAD（穀胱甘肽還原酶）、FMN（活化 B6）。</li>
+<li>NE＝菸鹼素 ＋ 色胺酸 ÷ 60；轉換需 B2、B6；癩皮病 4D。🇹🇼 男 16、女 14 mg NE。</li>
+<li>生物素：羧化酶；卵白素；尿排出。泛酸：輔酶 A。</li>
+<li>B6：PLP 轉胺、轉硫、去羧；甲硫胺酸合成酶不用；INH 拮抗；過量周邊神經病變；排出形式吡哆酸。</li>
+<li>葉酸：喋啶＋PABA＋麩胺酸；DFE＝食物 ＋ 1.7 × 合成；巨球性貧血、NTD。🇹🇼 400 μg、孕＋200。</li>
+<li>B12：鈷、內在因子、迴腸吸收；萎縮性胃炎、純素易缺。</li>
+<li>C：抗壞血酸主動運輸；高劑量吸收率下降；羥化酶；不需 C 的是胃泌素、肝醣磷解酶。🇹🇼 100 mg。</li>
+</ul></div>
+</section>
+<button class="chtest" data-test="all">📝 做本章測驗（57 題，可選範圍、記錄成績）</button>
+<nav class="chnav2"><a href="nut_ch12.html">← 第 12 章 脂溶性維生素</a><a href="index.html">全部章節</a><a href="nut_ch14.html">第 14 章 水與巨量礦物質 →</a></nav><footer>依《透視營養學》第 13 章架構整理；數值用國人 DRIs 第八版。國考題與答案來自考選部，部分參考解析沿用本專案題庫。</footer>
+
+</main>
+<button class="lisfab" onclick="document.getElementById('lisBtn').click()" aria-label="從這裡開始聽讀">🎧 從這裡聽</button>
+<script>var CH_NO="13",CH_TITLE="第 13 章",D=[{"id": "111-2-4102-23", "s": "13.1", "l": "111-2 第 23 題", "t": "腸道細菌不能合成的維生素", "q": "下列何種水溶性維生素無法由腸道細菌合成？", "o": ["Ascorbic acid", "Pyridoxine", "Cobalamin", "Pantothenic acid"], "a": "A", "e": "腸道細菌可以合成部分 B 群（B6、B12、泛酸、生物素、K₂），但不能合成維生素 C（抗壞血酸）。人類因為缺古洛糖酸內酯氧化酶，也不能自己合成維生素 C。", "x": ["A ✓ 正確", "B ✕ 可合成", "C ✕ 可合成（大腸，吸收少）", "D ✕ 可合成"], "w": "", "g": [["Ascorbic acid", "抗壞血酸（維生素 C）"]]}, {"id": "111-1-4102-20", "s": "13.1", "l": "111-1 第 20 題", "t": "用酵素活性評估維生素", "q": "下列用以評估維生素營養狀況的方式，何者正確？①維生素 B1，紅血球穀胱甘肽還原酶活性②維生素 B1，紅血球轉酮酶活性 ③維生素 B2，紅血球穀胱甘肽還原酶活性 ④維生素 B2，紅血球轉胺酶活性 ⑤維生素 B3，紅血球轉酮酶活性", "o": ["①②", "②③", "③④", "④⑤"], "a": "B", "e": "B1：紅血球轉酮醇酶活性（加 TPP 後活化程度）；B2：紅血球穀胱甘肽還原酶活性（加 FAD）；B6：紅血球轉胺酶活性（加 PLP）。所以 ②③ 正確。", "x": ["A ✕ ①錯", "B ✓ ②③", "C ✕ ④是 B6", "D ✕ ⑤錯"], "w": "", "g": []}, {"id": "114-1-4102-24", "s": "13.1", "l": "114-1 第 24 題", "t": "間接抗氧化的 B 群", "q": "下列何種維生素參與穀胱甘肽（glutathione）以及硫氧化還原蛋白（thioredoxin）的代謝，被認為具有間接的抗氧化能力？", "o": ["維生素B1、維生素B3", "維生素B2、維生素B3", "維生素B1、維生素B6", "維生素B2、維生素B12"], "a": "B", "e": "穀胱甘肽還原酶需要 FAD（B2）和 NADPH（菸鹼素 B3），把氧化型穀胱甘肽還原；硫氧化還原蛋白還原酶也需要 FAD 和 NADPH。所以 B2、B3 有間接抗氧化作用。", "x": ["A ✕ ", "B ✓ B2、B3", "C ✕ ", "D ✕ "], "w": "", "g": []}, {"id": "111-1-4102-39", "s": "13.1", "l": "111-1 第 39 題", "t": "加小蘇打的後果", "q": "預防蔬菜加熱烹調時葉綠素變色，通常會加入小蘇打（NaHCO3），原因為何？", "o": ["小蘇打中的鈉可以取代葉綠素中的鐵", "小蘇打中的碳酸可以使葉綠素安定", "小蘇打可以抑制葉綠素水解酵素之活性", "小蘇打可以中和蔬菜熱烹調後所釋出之有機酸"], "a": "D", "e": "蔬菜加熱會釋出有機酸，讓葉綠素的鎂被氫取代變成黃褐色的脫鎂葉綠素；加小蘇打可以中和酸、保持綠色，但鹼性會破壞維生素 C、B1 等。", "x": ["A ✓ 葉綠素中心是鎂", "B ✕ ", "C ✕ ", "D ✕ 中和有機酸"], "w": "", "g": []}, {"id": "115-1-4102-37", "s": "13.1", "l": "115-1 第 37 題", "t": "維生素缺乏症狀", "q": "有關維生素缺乏所導致的症狀，下列何者錯誤？", "o": ["thiamin；Wernicke-Korsakoff syndrome", "riboflavin；ariboflavinosis", "folate；neural tube defects", "pantothenic acid；seborrheic dermatitis"], "a": "D", "e": "泛酸分布很廣，缺乏很罕見，典型症狀是腳部灼熱感（burning feet syndrome）。脂漏性皮膚炎見於核黃素、維生素 B6 或生物素缺乏。其餘三項配對正確。", "x": ["A ✕", "B ✕", "C ✕", "D ✓"], "w": "", "g": [["thiamin", "硫胺素（維生素 B1）"], ["Wernicke-Korsakoff syndrome", "魏尼克－柯沙可夫症候群"], ["ariboflavinosis", "核黃素缺乏症"], ["neural tube defects", "神經管缺陷"], ["seborrheic dermatitis", "脂漏性皮膚炎"]]}, {"id": "111-1-4102-23", "s": "13.2", "l": "111-1 第 23 題", "t": "硫胺酶", "q": "生食魚肉時，因含有下列何種物質而會破壞維生素 B1 的結構？", "o": ["卵白素（avidin）", "硫胺酶（thiaminase）", "轉酮酶（transketolase）", "色胺酸（tryptophan）"], "a": "B", "e": "生的魚貝類（和蕨類）含硫胺酶，會分解維生素 B1；加熱可破壞這種酵素。卵白素在生蛋白，會結合生物素。", "x": ["A ✕ 影響生物素", "B ✓ 正確", "C ✕ 用 B1 的酵素", "D ✕ "], "w": "", "g": []}, {"id": "113-1-4102-24", "s": "13.2", "l": "113-1 第 24 題", "t": "生魚的硫胺酶", "q": "生的魚類因含有何種酵素，可能會影響下列何種營養素的吸收？", "o": ["鹼性磷酸酶（alkaline phosphatase），維生素B6", "色胺酸雙加氧酶（tryptophan dioxygenase），維生素B3", "核黃素激酶（flavokinase），維生素B2", "硫胺酶（thiaminase），維生素B1"], "a": "D", "e": "生魚含硫胺酶（thiaminase），會破壞維生素 B1。", "x": ["A ✕ ", "B ✕ ", "C ✕ ", "D ✓ 正確"], "w": "", "g": []}, {"id": "113-1-4102-36", "s": "13.2", "l": "113-1 第 36 題", "t": "B1 的輔酶形式", "q": "維生素B1輔酶功能需要與下列何種礦物質結合？", "o": ["鈉", "鎂", "磷", "硫"], "a": "C", "e": "維生素 B1 要接上兩個磷酸成為硫胺焦磷酸（TPP，又稱 TDP）才有輔酶功能，所以需要磷（磷酸）；TPP 作用時也需要鎂。題目答案是磷。", "x": ["A ✕ ", "B ✕ 作用時也需要", "C ✓ 磷酸化成 TPP", "D ✕ "], "w": "", "g": []}, {"id": "111-2-4102-19", "s": "13.2", "l": "111-2 第 19 題", "t": "丙酮酸去氫酶的輔酶", "q": "丙酮酸經氧化去羧化作用（oxidative decarboxylation）轉換為乙醯輔酶 A 的代謝過程中，需要那些維生素以何種形式參與作用？①維生素 B1，硫胺單磷酸（TMP） ②維生素 B1，硫胺雙磷酸（TDP） ③維生素 B2，核黃素單核苷酸（FMN） ④維生素 B3，菸鹼醯胺腺嘌呤雙核苷酸（NAD）⑤維生素 B6，磷酸比哆醛（PLP） ⑥維生素 B9，甲基四氫葉酸（MTHF）", "o": ["①③", "②④", "③⑤", "④⑥"], "a": "B", "e": "丙酮酸去氫酶用的是 B1 的硫胺雙磷酸（TDP，即 TPP）、B2 的 FAD、菸鹼素的 NAD、泛酸的 CoA、硫辛酸。選項中正確的是 ②TDP、④NAD。", "x": ["A ✕ TMP、FMN 不對", "B ✓ ②④", "C ✕ ", "D ✕ "], "w": "", "g": []}, {"id": "112-1-4102-22", "s": "13.3", "l": "112-1 第 22 題", "t": "FMN 當輔酶的酵素", "q": "維生素 B2 以核黃素單核苷酸（flavin mononucleotide, FMN）型式，擔任下列何種酵素的輔酶？", "o": ["琥珀酸去氫酶（succinate dehydrogenase）", "單胺氧化酶（monoamine oxidase）", "穀胱甘肽還原酶（glutathione reductase）", "磷酸吡哆醇氧化酶（pyridoxine phosphate oxidase）"], "a": "D", "e": "磷酸吡哆醇氧化酶（把 B6 轉成 PLP）用 FMN。琥珀酸去氫酶、單胺氧化酶、穀胱甘肽還原酶用的是 FAD。", "x": ["A ✕ FAD", "B ✕ FAD", "C ✕ FAD", "D ✓ FMN"], "w": "", "g": [["FMN", "黃素單核苷酸"]]}, {"id": "113-1-4102-23", "s": "13.3", "l": "113-1 第 23 題", "t": "穀胱甘肽還原酶", "q": "穀胱甘肽（glutathione）代謝過程中需要維生素B2以何種型式擔任何種酵素的輔酶？", "o": ["核黃素腺嘌呤雙核苷酸（FAD），穀胱甘肽過氧化酶（glutathione peroxidase）", "核黃素腺嘌呤雙核苷酸（FAD），穀胱甘肽還原酶（glutathione reductase）", "核黃素單核苷酸（FMN），穀胱甘肽過氧化酶（glutathione peroxidase）", "核黃素單核苷酸（FMN），穀胱甘肽還原酶（glutathione reductase）"], "a": "B", "e": "穀胱甘肽還原酶以 FAD 為輔酶、NADPH 提供電子，把氧化型穀胱甘肽變回還原型；穀胱甘肽過氧化酶含的是硒。", "x": ["A ✕ 過氧化酶含硒", "B ✓ 正確", "C ✕ ", "D ✕ "], "w": "", "g": []}, {"id": "115-2-4102-34", "s": "13.3", "l": "115-2 第 34 題", "t": "B6 活化需要 B2", "q": "維生素B6在肝臟代謝形成磷酸吡哆醛的過程中，需要何種維生素以輔酶型式參與？", "o": ["維生素B1、硫胺單磷酸（TMP）", "維生素B2、核黃素單核苷酸（FMN）", "維生素B3、菸鹼醯胺腺嘌呤雙核苷酸（NAD）", "維生素B9、四氫葉酸（THF）"], "a": "B", "e": "吡哆醇、吡哆胺先磷酸化，再由磷酸吡哆醇氧化酶（以 B2 的 FMN 為輔酶）氧化成磷酸吡哆醛（PLP）。所以 B2 缺乏會影響 B6 的活化。", "x": ["A ✕ ", "B ✓ FMN", "C ✕ ", "D ✕ "], "w": "", "g": []}, {"id": "113-1-4102-25", "s": "13.3", "l": "113-1 第 25 題", "t": "尿液亮黃色", "q": "服用營養補充劑後，尿液若呈現亮橙黃色，可能是因為補充劑中含有高劑量的何種營養素所致？", "o": ["胡蘿蔔素", "維生素B6", "維生素B2", "維生素B1"], "a": "C", "e": "核黃素本身是黃色、有螢光的物質，吃高劑量 B2 補充劑後，多餘的由尿排出，尿液變亮黃色，是正常現象。", "x": ["A ✕ 皮膚變黃", "B ✕ ", "C ✓ 正確", "D ✕ "], "w": "", "g": []}, {"id": "111-2-4102-11", "s": "13.4", "l": "111-2 第 11 題", "t": "色胺酸 → 菸鹼素", "q": "下列何種胺基酸會轉變成菸鹼素？", "o": ["histidine", "tryptophan", "threonine", "isoleucine"], "a": "B", "e": "色胺酸可以轉成菸鹼素，約 60 毫克色胺酸 ＝ 1 毫克菸鹼素（1 mg NE），需要 B2、B6。", "x": ["A ✕ ", "B ✓ 正確", "C ✕ ", "D ✕ "], "w": "", "g": [["histidine", "組胺酸"]]}, {"id": "112-1-4102-19", "s": "13.4", "l": "112-1 第 19 題", "t": "色胺酸轉 NAD 需要的維生素", "q": "色胺酸（tryptophan）代謝形成菸鹼醯胺腺嘌呤雙核苷酸（NAD）的過程中，需要那些營養素協助何種酵素進行代謝？①維生素 B1、色胺酸雙加氧酶（tryptophan dioxygenase） ②維生素 B1、甲酰胺酶（formidase） ③維生素 B2、甲酰胺酶（formidase） ④維生素 B2、犬尿胺酸單加氧酶（kynurenine monooxygenase） ⑤維生素 B6、犬尿胺酸酶（kynureninase） ⑥維生素 B12、犬尿胺酸酶（kynureninase）", "o": ["①②", "②③", "④⑤", "⑤⑥"], "a": "C", "e": "色胺酸 → 犬尿胺酸 → 菸鹼酸 → NAD 的過程中，犬尿胺酸單加氧酶需要 FAD（B2），犬尿胺酸酶需要 PLP（B6）。所以 ④⑤ 正確。", "x": ["A ✕ ", "B ✕ ", "C ✓ ④⑤", "D ✕ B12 不需要"], "w": "", "g": []}, {"id": "115-2-4102-32", "s": "13.4", "l": "115-2 第 32 題", "t": "菸鹼素當量計算", "q": "40歲健康女性攝取360毫克的色胺酸以及10毫克的維生素B3，相當於攝取多少菸鹼素當量（niacin equivalent）？此攝取量是否符合最新版「國人膳食營養素參考攝取量」該年齡層膳食維生素B3的建議攝取量？", "o": ["70毫克、符合", "70毫克、不符合", "16毫克、符合", "16毫克、不符合"], "a": "C", "e": "菸鹼素當量（NE）＝菸鹼素 mg ＋ 色胺酸 mg ÷ 60 ＝ 10 ＋ 360 ÷ 60 ＝ 16 mg NE。國人 DRIs 第八版成年女性菸鹼素 RDA 14 mg NE，所以符合。", "x": ["A ✕ 沒有除以 60", "B ✕ ", "C ✓ 16 mg、符合", "D ✕ 女性 14 mg"], "w": "", "g": []}, {"id": "113-2-4102-24", "s": "13.4", "l": "113-2 第 24 題", "t": "色胺酸合成菸鹼素", "q": "由色胺酸（tryptophan）合成15毫克的菸鹼素時，需要代謝多少克的蛋白質？", "o": ["60", "90", "120", "150"], "a": "B", "e": "約 60 毫克色胺酸可轉成 1 毫克菸鹼素，15 毫克菸鹼素需要 900 毫克色胺酸。蛋白質約含 1% 色胺酸，所以約需 90 公克蛋白質。", "x": ["A ✕", "B ✓", "C ✕", "D ✕"], "w": "", "g": []}, {"id": "114-1-4102-23", "s": "13.4", "l": "114-1 第 23 題", "t": "癩皮病 4D", "q": "維生素B3缺乏會造成癩皮病（pellagra）的發生，下列組合何者是癩皮病的「4Ds」臨床症狀？①dehydration ②dermatitis ③dyspnea ④diarrhea ⑤dyspepsia ⑥dementia ⑦dysphagia ⑧death", "o": ["①②③④", "①③⑤⑦", "②④⑥⑧", "③⑤⑦⑧"], "a": "C", "e": "癩皮病的 4D：皮膚炎（dermatitis，曬太陽部位）、腹瀉（diarrhea）、失智（dementia）、死亡（death）。", "x": ["A ✕ ", "B ✕ ", "C ✓ ②④⑥⑧", "D ✕ "], "w": "", "g": [["dehydration", "脫水"], ["dermatitis", "皮膚炎"], ["dyspnea", "呼吸困難"], ["diarrhea", "腹瀉"], ["dyspepsia", "消化不良"], ["dementia", "失智"], ["dysphagia", "吞嚥困難"], ["death", "死亡"]]}, {"id": "113-2-4102-27", "s": "13.4", "l": "113-2 第 27 題", "t": "菸鹼素與內耳", "q": "楊姓婦人因頭暈目眩，身體平衡機制不好，醫師診斷為內耳不平衡，下列何種維生素具有減輕病症的作用？", "o": ["vitamin E", "folic acid", "niacin", "ascorbic acid"], "a": "C", "e": "依標準答案，菸鹼酸可擴張血管、改善內耳的微循環，臨床上曾用於減輕內耳性眩暈。", "x": ["A ✕", "B ✕", "C ✓", "D ✕"], "w": "菸鹼酸治療眩暈的依據我沒有查證", "g": []}, {"id": "114-2-4102-24", "s": "13.5", "l": "114-2 第 24 題", "t": "泛酸的來源", "q": "下列何種食物的泛酸（pantothenic acid）含量最豐富？", "o": ["牛奶（1杯）", "葵花子（2盎司）", "酪梨（1/2杯）", "火雞肉（3盎司）"], "a": "B", "e": "泛酸廣泛存在於食物中，以肝臟、蛋黃、全穀、豆類、堅果種子含量較高。依標準答案，2 盎司葵花子的泛酸最多。", "x": ["A ✕", "B ✓", "C ✕", "D ✕"], "w": "各項的泛酸含量依美國資料，這裡沒有逐一核對", "g": []}, {"id": "115-2-4102-12", "s": "13.6", "l": "115-2 第 12 題", "t": "生物素參與的反應", "q": "下列何者不是生物素以輔酶形式參與人體的代謝作用？", "o": ["糖質新生作用", "脂肪酸合成", "白胺酸（leucine）代謝", "乙醇代謝"], "a": "D", "e": "生物素是羧化酶的輔酶：丙酮酸羧化酶（糖質新生）、乙醯輔酶 A 羧化酶（脂肪酸合成）、甲基巴豆醯輔酶 A 羧化酶（白胺酸代謝）、丙醯輔酶 A 羧化酶（奇數碳脂肪酸）。乙醇代謝用的是 NAD（菸鹼素）。", "x": ["A ✕ 需要", "B ✕ 需要", "C ✕ 需要", "D ✓ 不需要"], "w": "", "g": []}, {"id": "111-2-4102-20", "s": "13.6", "l": "111-2 第 20 題", "t": "生物素缺乏的風險", "q": "有關人體生物素缺乏的風險因子，下列何者錯誤？", "o": ["缺乏生物胞素酶（biocytinase）", "長期服用抗痙攣藥劑（anticonvulsant medicine）", "嚴重腸道吸收不良疾病", "長期食用水煮蛋"], "a": "D", "e": "生蛋白的卵白素會和生物素結合，但煮熟後卵白素變性，水煮蛋不會造成缺乏。生物胞素酶缺乏、長期服用抗痙攣藥、腸道吸收不良、長期全靜脈營養都是風險因子。", "x": ["A ✕ 是風險", "B ✕ 是風險", "C ✕ 是風險", "D ✓ 錯：熟蛋沒問題"], "w": "", "g": []}, {"id": "112-1-4102-20", "s": "13.6", "l": "112-1 第 20 題", "t": "生物素的吸收與排泄", "q": "有關生物素之敘述，下列何者錯誤？", "o": ["食物含有游離生物素，以鈉依賴型蛋白質載體（sodium-dependent carrier）由小腸進行吸收", "食物含有生物胞素（biocytin），需要小腸酵素分解提高生物利用率", "人體糞便排出高於食物攝取量的生物素，顯示大腸菌叢可合成生物素", "人體生物素主要是經由膽汁排出"], "a": "D", "e": "游離生物素在小腸以鈉依賴型多種維生素載體吸收；食物中的生物胞素要由生物胞素酶分解；糞便排出比吃進的多，表示大腸菌會合成；生物素主要經「尿液」排出，不是膽汁。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✕ 正確", "D ✓ 錯：主要由尿排出"], "w": "", "g": []}, {"id": "114-1-4102-28", "s": "13.7", "l": "114-1 第 28 題", "t": "不需要 PLP 的酵素", "q": "磷酸吡哆醛（pyridoxal 5'-phosphate）擔任許多代謝過程中酵素的輔酶，其中不包括下列何種酵素？", "o": ["色胺酸代謝過程中的犬尿胺酸酶（kynureninase）", "轉硫作用過程中的胱硫醚裂解酶（cystathionine lyase）", "轉胺作用過程中的丙胺酸轉胺酶（alanine aminotransferase）", "甲基化過程中的甲硫胺酸合成酶（methionine synthetase）"], "a": "D", "e": "犬尿胺酸酶、胱硫醚裂解酶、丙胺酸轉胺酶都需要 PLP；甲硫胺酸合成酶需要的是維生素 B12（甲鈷胺素）和 5-甲基四氫葉酸。", "x": ["A ✕ 需要 PLP", "B ✕ 需要 PLP", "C ✕ 需要 PLP", "D ✓ 需要 B12"], "w": "", "g": []}, {"id": "114-2-4102-26", "s": "13.7", "l": "114-2 第 26 題", "t": "轉硫作用需要 B6", "q": "若甲硫胺酸（methionine）濃度已足夠人體需求時，甲硫胺酸會促使同半胱胺酸（homocysteine）進行轉硫作用形成半胱胺酸（cysteine），此過程中需要下列何種維生素擔任輔酶？", "o": ["葉酸", "維生素B12", "維生素B6", "維生素B2"], "a": "C", "e": "甲硫胺酸足夠時，同半胱胺酸走轉硫途徑：與絲胺酸經胱硫醚 β-合成酶形成胱硫醚，再由胱硫醚裂解酶產生半胱胺酸，兩步驟都需要 PLP（B6）。甲硫胺酸不足時則走再甲基化，需要葉酸與 B12。", "x": ["A ✕", "B ✕", "C ✓", "D ✕"], "w": "", "g": []}, {"id": "114-2-4102-25", "s": "13.7", "l": "114-2 第 25 題", "t": "維生素 B6", "q": "下列有關維生素B6之敘述，何者正確？", "o": ["維生素B6營養狀況的直接評估方法是測量血漿天門冬胺酸轉胺酶（aspartic aminotransferase）活性", "維生素B6嚴重缺乏時可能會導致peripheral neuropathy及microcytic hypochromic anemia", "維生素B6以磷酸吡哆醇（pyridoxine phosphate）型式擔任輔酶參與許多身體內的代謝反應", "維生素B6代謝後主要會以吡哆酸（4-pyridoxic acid）型式儲存在體內"], "a": "B", "e": "B6 嚴重缺乏時會出現周邊神經病變、痙攣，以及小球性低色素貧血（血基質合成需要 PLP）。B6 的輔酶型式是磷酸吡哆醛（PLP），不是磷酸吡哆醇；4-吡哆酸是排出尿中的代謝物，不儲存；直接評估是測血漿 PLP，轉胺酶活性是間接（功能性）指標。", "x": ["A ✕", "B ✓", "C ✕", "D ✕"], "w": "", "g": [["peripheral neuropathy", "周邊神經病變"], ["microcytic hypochromic anemia", "小球性低色素貧血"], ["pyridoxic acid", "吡哆酸"]]}, {"id": "114-1-4102-25", "s": "13.7", "l": "114-1 第 25 題", "t": "B6 的排泄形式", "q": "維生素B6的攝取量超過組織及儲存的需求時，主要以何種型式從尿液中排出？", "o": ["吡哆醇（pyridoxine）", "吡哆醛（pyridoxal）", "吡哆胺（pyridoxamine）", "吡哆酸（pyridoxic acid）"], "a": "D", "e": "多餘的 B6 在肝臟氧化成 4-吡哆酸（pyridoxic acid），由尿排出。", "x": ["A ✕ ", "B ✕ ", "C ✕ ", "D ✓ 正確"], "w": "", "g": []}, {"id": "112-1-4102-23", "s": "13.7", "l": "112-1 第 23 題", "t": "INH 與 B6", "q": "治療肺結核臨床用藥 INH（isonicotinic acid hydrazide）會抑制下列何種維生素的活性，長期使用易致神經炎？", "o": ["thiamin", "pyridoxine", "cobalamin", "choline"], "a": "B", "e": "抗結核藥異菸鹼醯肼（INH）會和 PLP 結合、使 B6 失去活性，長期使用造成周邊神經炎，所以常同時補充 B6。", "x": ["A ✕ ", "B ✓ 正確", "C ✕ ", "D ✕ "], "w": "", "g": [["INH", "異菸鹼醯肼（抗結核藥）"], ["thiamin", "硫胺素（維生素 B1）"]]}, {"id": "115-2-4102-2", "s": "13.7", "l": "115-2 第 2 題", "t": "B6 過量", "q": "長期每日攝取超過200毫克的維生素B6，可能會發生下列何種問題？", "o": ["腕隧道症候群（carpal tunnel syndrome）", "高同半胱胺酸血症（hyperhomocysteinemia）", "末梢神經病變（peripheral neuropathy）", "小球性貧血（microcytic anemia）"], "a": "C", "e": "長期每天吃超過 200 毫克（遠高於 UL 80 毫克）的 B6，會造成感覺型周邊神經病變（手腳麻木、步態不穩）。腕隧道症候群是有人用 B6 治療的疾病，不是過量的結果；高同半胱胺酸血症、小球性貧血是 B6 缺乏的表現。", "x": ["A ✕ 曾被用來治療", "B ✕ 缺乏", "C ✕ 正確", "D ✓ 缺乏"], "w": "", "g": []}, {"id": "111-2-4102-22", "s": "13.7", "l": "111-2 第 22 題", "t": "B6 與妊娠嘔吐", "q": "下列何種維生素可改善妊娠嘔吐的症狀？", "o": ["維生素 E", "維生素 B12", "維生素 C", "維生素 B6"], "a": "D", "e": "維生素 B6（常與 doxylamine 合用）是緩解懷孕噁心嘔吐的常用方法。", "x": ["A ✕ ", "B ✕ ", "C ✕ ", "D ✓ 正確"], "w": "", "g": []}, {"id": "115-2-4102-13", "s": "13.8", "l": "115-2 第 13 題", "t": "葉酸的結構", "q": "葉酸的組成結構包含那三部分？", "o": ["pteridine, para-aminobenzoic acid, lysine", "pteridine, aminobenzoic acid, glutathione", "pteridine, para-aminobenzoic acid, glutamate", "pteridine, aminobenzoic acid, glycine"], "a": "C", "e": "葉酸（蝶醯麩胺酸）由喋啶、對胺基苯甲酸（PABA）、麩胺酸三部分組成；食物中多帶好幾個麩胺酸。", "x": ["A ✕ ", "B ✕ ", "C ✓ 正確", "D ✕ "], "w": "", "g": [["pteridine", "喋啶"], ["para-aminobenzoic acid", "對胺基苯甲酸"], ["lysine", "離胺酸"], ["aminobenzoic acid", "胺基苯甲酸"], ["glutathione", "穀胱甘肽"], ["glutamate", "麩胺酸"], ["glycine", "甘胺酸"]]}, {"id": "111-1-4102-22", "s": "13.8", "l": "111-1 第 22 題", "t": "葉酸的角色", "q": "下列何者是葉酸在細胞生化代謝中主要扮演的角色？", "o": ["協助合成固醇類激素", "將多元不飽和脂肪酸轉換為飽和脂肪酸", "purine 與 pyrimidine bases 的內生成反應", "合成膠原蛋白質"], "a": "C", "e": "四氫葉酸搬運一個碳，用在合成嘌呤和胸腺嘧啶（DNA 原料），所以葉酸不足時細胞分裂受阻，造成巨球性貧血。合成膠原蛋白需要維生素 C。", "x": ["A ✕ ", "B ✕ ", "C ✓ 正確", "D ✕ 維生素 C"], "w": "", "g": [["purine", "嘌呤"], ["pyrimidine bases", "嘧啶鹼基"]]}, {"id": "115-1-4102-36", "s": "13.8", "l": "115-1 第 36 題", "t": "葉酸輔酶", "q": "葉酸以輔酶型式參與人體的代謝作用，下列組合何者正確？", "o": ["二氫葉酸（dihydrofolate）及DNA合成", "二氫葉酸（dihydrofolate）及胺基酸代謝", "四氫葉酸（tetrahydrofolate）及單碳代謝", "四氫葉酸（tetrahydrofolate）及轉硫作用"], "a": "C", "e": "葉酸要還原成四氫葉酸（THF）才是有活性的輔酶型式，負責攜帶並轉移單碳基團（甲基、亞甲基、甲醯基），用於合成嘌呤、胸腺嘧啶與同半胱胺酸的再甲基化。二氫葉酸是中間產物；轉硫作用的輔酶是維生素 B6。", "x": ["A ✕", "B ✕", "C ✓", "D ✕"], "w": "", "g": []}, {"id": "111-1-4102-21", "s": "13.8", "l": "111-1 第 21 題", "t": "葉酸缺乏的功能性指標", "q": "下列何者為檢測人體葉酸缺乏之功能性指標？", "o": ["血漿同半胱胺酸濃度升高", "血漿丙酮酸濃度升高", "血漿酮酸濃度升高", "血漿檸檬酸濃度升高"], "a": "A", "e": "葉酸（5-甲基四氫葉酸）要把甲基交給同半胱胺酸變成甲硫胺酸；葉酸不足時血漿同半胱胺酸升高，是功能性指標（B12 不足也會升高）。", "x": ["A ✓ 正確", "B ✕ ", "C ✕ ", "D ✕ "], "w": "", "g": []}, {"id": "115-1-4102-4", "s": "13.8", "l": "115-1 第 4 題", "t": "降低同半胱胺酸", "q": "下列營養素之組合，何者降低高同半胱胺酸血症之效果最佳？", "o": ["維生素B1、維生素B2、維生素B3", "維生素E、維生素C、生物素", "維生素B12、葉酸、維生素B6", "泛酸、卵磷脂、維生素K"], "a": "C", "e": "同半胱胺酸有兩條代謝路徑：再甲基化成甲硫胺酸，需要葉酸（提供甲基）與維生素 B12（甲硫胺酸合成酶的輔酶）；經轉硫作用變成半胱胺酸，需要維生素 B6。三者同時足夠，降同半胱胺酸的效果最好。", "x": ["A ✕", "B ✕", "C ✓", "D ✕"], "w": "", "g": []}, {"id": "113-1-4102-28", "s": "13.8", "l": "113-1 第 28 題", "t": "葉酸缺乏", "q": "下列何者與葉酸缺乏無關？", "o": ["胎兒神經管缺陷", "腸胃道病變", "心血管病變", "小球型貧血"], "a": "D", "e": "葉酸缺乏造成巨球性（大球性）貧血、胎兒神經管缺陷、腸胃道黏膜病變、同半胱胺酸升高（心血管風險）。小球型貧血是缺鐵、缺 B6、缺銅。", "x": ["A ✕ 有關", "B ✕ 有關", "C ✕ 有關", "D ✓ 無關"], "w": "", "g": []}, {"id": "113-2-4102-28", "s": "13.8", "l": "113-2 第 28 題", "t": "葉酸與神經管缺陷", "q": "孕婦飲食若缺乏深綠色蔬菜，會缺乏下列何種維生素，導致胎兒neural tube defect（NTD）？", "o": ["cobalamin", "thiamin", "choline", "folate"], "a": "D", "e": "葉酸（folate 的名稱來自葉子）在深綠色蔬菜中含量豐富。孕前與懷孕初期葉酸不足，會增加胎兒神經管缺陷的風險。", "x": ["A ✕", "B ✕", "C ✕", "D ✓"], "w": "", "g": [["neural tube defect", "神經管缺陷"], ["NTD", "神經管缺陷"], ["cobalamin", "鈷胺素（維生素 B12）"]]}, {"id": "113-1-4102-27", "s": "13.8", "l": "113-1 第 27 題", "t": "葉酸的食物來源", "q": "下列那些食物組合，所含的葉酸營養素密度最高？", "o": ["1杯低脂優格與1個水煮蛋", "1根香蕉與1片西瓜", "1杯番茄汁與1個中型蘋果", "1杯柳橙汁與1杯黑豆"], "a": "D", "e": "葉酸多在深綠色蔬菜、豆類（黑豆、黃豆）、柑橘類、肝臟。柳橙汁＋黑豆最多；優格、蛋、香蕉、西瓜、番茄汁、蘋果都較少。", "x": ["A ✕ ", "B ✕ ", "C ✕ ", "D ✓ 豆類＋柑橘"], "w": "", "g": []}, {"id": "112-2-4102-22", "s": "13.8", "l": "112-2 第 22 題", "t": "膳食葉酸當量", "q": "有關膳食葉酸當量（dietary folate equivalents, DFE）的敘述，下列何者錯誤？", "o": ["DFE 乃評估天然食物、強化食品與葉酸補充劑之總體葉酸可被吸收量", "人工合成葉酸（folic acid）比天然食物葉酸的吸收率低", "人工合成葉酸（folic acid）吸收率比天然食物葉酸高 1.7 倍", "研擬葉酸之可容忍上限攝取量（Upper Tolerable Intake Levels），必須考慮人工合成與天然葉酸生物利用率的差異性，納入膳食葉酸當量評估"], "a": "B", "e": "合成葉酸（folic acid）比天然食物葉酸好吸收：和食物一起吃，吸收率約為食物葉酸的 1.7 倍，所以 1 μg 合成葉酸＝1.7 μg DFE（空腹吃補充劑＝2 μg DFE）。說合成葉酸吸收率較低是錯的。", "x": ["A ✕ 正確", "B ✓ 錯：合成的較高", "C ✕ 正確", "D ✕ 正確"], "w": "", "g": [["DFE", "膳食葉酸當量"]]}, {"id": "114-1-4102-26", "s": "13.8", "l": "114-1 第 26 題", "t": "DFE 計算", "q": "以食物頻率問卷評估30歲孕婦（第一孕期）每日攝取葉酸200微克，飯後立即服用綜合維他命補充劑含葉酸400微克，評估該孕婦總共攝取多少膳食葉酸當量（dietary folate equivalent, DFE）？", "o": ["600微克", "740微克", "880微克", "1,020微克"], "a": "C", "e": "DFE ＝ 食物葉酸 ＋ 1.7 × 與食物同服的合成葉酸 ＝ 200 ＋ 1.7 × 400 ＝ 880 μg。（若空腹服用則乘 2。）", "x": ["A ✕ ", "B ✕ ", "C ✓ 880", "D ✕ "], "w": "", "g": [["DFE", "膳食葉酸當量"]]}, {"id": "115-1-4102-39", "s": "13.8", "l": "115-1 第 39 題", "t": "DFE 反推計算", "q": "若健康成年女性攝取約710微克的膳食葉酸當量（dietary folate equivalents），除了進食中攝取300微克葉酸補充劑外，還需從飲食中攝取約多少微克的葉酸？", "o": ["410", "260", "200", "118"], "a": "C", "e": "膳食葉酸當量（DFE）＝ 食物葉酸 ＋ 1.7 × 隨餐吃的葉酸補充劑。補充劑 300 μg 相當於 1.7 × 300 ＝ 510 μg DFE，所以還需要從食物攝取 710 − 510 ＝ 200 μg。", "x": ["A ✕", "B ✕", "C ✓", "D ✕"], "w": "", "g": []}, {"id": "113-2-4102-42", "s": "13.9", "l": "113-2 第 42 題", "t": "鈷", "q": "Cobalt與下列何種營養素有關？", "o": ["vitamin B12", "vitamin B2", "vitamin B1", "vitamin B6"], "a": "A", "e": "鈷是維生素 B12（鈷胺素）結構中心的金屬，人體需要的鈷都以 B12 的形式取得。", "x": ["A ✓", "B ✕", "C ✕", "D ✕"], "w": "", "g": [["Cobalt", "鈷"]]}, {"id": "113-1-4102-46", "s": "13.9", "l": "113-1 第 46 題", "t": "內在因子", "q": "有關人體intrinsic factor的功能，下列何者正確？", "o": ["幫助胃酸分泌", "協助維生素B12吸收", "幫助胰島素分泌", "協助鐵吸收"], "a": "B", "e": "內在因子由胃壁細胞分泌，在小腸和 B12 結合，到迴腸被吸收。缺乏內在因子（自體免疫）造成惡性貧血。", "x": ["A ✕ ", "B ✓ 正確", "C ✕ ", "D ✕ "], "w": "", "g": [["intrinsic factor", "內在因子"]]}, {"id": "115-2-4102-33", "s": "13.9", "l": "115-2 第 33 題", "t": "維生素 B12", "q": "有關維生素B12的敘述，下列何者錯誤？", "o": ["分子結構中含有四個吡咯環以及鈷", "需與intrinsic factor結合才能被吸收", "主要在空腸被主動吸收", "可用Schilling test診斷是否缺乏"], "a": "C", "e": "B12（鈷胺素）有咕啉環（4 個吡咯環）和鈷；和內在因子結合，主要在「迴腸」被吸收，不是空腸；Schilling 試驗可評估吸收。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✓ 錯：在迴腸", "D ✕ 正確"], "w": "", "g": [["intrinsic factor", "內在因子"], ["Schilling test", "Schilling 試驗（B12 吸收試驗）"]]}, {"id": "115-2-4102-46", "s": "13.9", "l": "115-2 第 46 題", "t": "萎縮性胃炎", "q": "Atrophic gastritis是導致那一種營養素缺乏的重要原因？", "o": ["vitamin B2", "vitamin B6", "vitamin B9", "vitamin B12"], "a": "D", "e": "萎縮性胃炎（老人常見）胃酸和內在因子都減少：食物中的 B12 不能從蛋白質釋出，也不能吸收，是 B12 缺乏的重要原因。", "x": ["A ✕ ", "B ✕ ", "C ✕ ", "D ✓ B12"], "w": "", "g": [["Atrophic gastritis", "萎縮性胃炎"]]}, {"id": "113-1-4102-26", "s": "13.9", "l": "113-1 第 26 題", "t": "B12 缺乏的貧血", "q": "維生素B12缺乏誘導貧血指標，與下列那項營養素缺乏之臨床症狀相同？", "o": ["維生素B6，小球性貧血", "維生素E，溶血性貧血", "鐵質，惡性貧血", "葉酸，巨球性貧血"], "a": "D", "e": "B12 缺乏會讓葉酸卡在 5-甲基四氫葉酸（甲基陷阱），DNA 合成受阻，造成和葉酸缺乏一樣的巨球性貧血；B12 缺乏另有神經病變。", "x": ["A ✕ ", "B ✕ ", "C ✕ 鐵缺乏是小球性", "D ✓ 正確"], "w": "", "g": []}, {"id": "113-2-4102-25", "s": "13.9", "l": "113-2 第 25 題", "t": "B12 缺乏的症狀", "q": "有關vitamin B12缺乏的臨床症狀，下列何者錯誤？", "o": ["巨球性貧血", "惡性貧血", "神經髓鞘病變", "溶血性貧血"], "a": "D", "e": "B12 缺乏會造成巨球性貧血（內在因子缺乏時稱惡性貧血）與神經髓鞘病變。溶血性貧血多見於維生素 E 缺乏（早產兒）或 G6PD 缺乏，不是 B12 缺乏的症狀。", "x": ["A ✕", "B ✕", "C ✕", "D ✓"], "w": "", "g": []}, {"id": "114-2-4102-28", "s": "13.9", "l": "114-2 第 28 題", "t": "B12 的食物來源", "q": "以下何種食物的Vitamin B12含量最高？", "o": ["3盎司烤牛肉", "1杯牛奶", "1個雞蛋", "3盎司牡蠣"], "a": "D", "e": "B12 只存在於動物性食物，以內臟與貝類最多。3 盎司牡蠣約含 B12 數十微克，遠高於牛肉、牛奶、雞蛋。", "x": ["A ✕", "B ✕", "C ✕", "D ✓"], "w": "", "g": []}, {"id": "113-2-4102-26", "s": "13.10", "l": "113-2 第 26 題", "t": "膽素的功能", "q": "有關膽素生化功能的敘述，下列何者錯誤？", "o": ["為卵磷脂（lecithin）主要成分，參與神經髓鞘合成", "為血清素（serotonin）主要成分，參與神經傳導物質合成", "參與甜菜鹼（betaine）合成，提供甲基進行單碳代謝反應", "為驅脂因子（lipotropic factor），缺乏膽素導致脂肪肝"], "a": "B", "e": "膽鹼是卵磷脂與鞘磷脂的成分，可合成乙醯膽鹼；可氧化成甜菜鹼提供甲基；是抗脂肪肝因子。血清素由色胺酸合成，和膽鹼無關。", "x": ["A ✕", "B ✓", "C ✕", "D ✕"], "w": "", "g": []}, {"id": "114-2-4102-23", "s": "13.10", "l": "114-2 第 23 題", "t": "膽素缺乏", "q": "為研擬膽鹼適當攝取量之科學依據時，攝食缺乏膽鹼的飲食最易造成那些組織器官損傷？", "o": ["肝臟與肌肉", "腎臟與脾臟", "小腸與胰臟", "結腸與胃食道"], "a": "A", "e": "訂定膽鹼足夠攝取量的依據是：缺乏膽鹼的飲食會造成脂肪肝、肝功能異常與肌肉損傷（血中肌酸激酶上升）。膽鹼是磷脂醯膽鹼與乙醯膽鹼的原料，參與脂蛋白的輸出。", "x": ["A ✓", "B ✕", "C ✕", "D ✕"], "w": "", "g": []}, {"id": "112-1-4102-21", "s": "13.11", "l": "112-1 第 21 題", "t": "維生素 C 的吸收", "q": "有關人體對維生素 C 消化吸收的敘述，下列何者錯誤？", "o": ["小腸為維生素 C 進行消化吸收之主要消化腔", "吸收抗壞血酸（ascorbic acid）之主要分子機制為主動運輸（active transport）", "吸收脫氫抗壞血酸（dehydroascorbic acid）之主要分子機制為促進擴散（facilitated diffusion）", "補充高劑量維生素 C 可促進吸收效率"], "a": "D", "e": "維生素 C 在小腸吸收：抗壞血酸靠鈉依賴型主動運輸（SVCT），脫氫抗壞血酸靠葡萄糖載體促進擴散。劑量越高吸收率越低（1 公克以上吸收率降到 50% 以下），多的從尿排出。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✕ 正確", "D ✓ 錯：高劑量吸收率下降"], "w": "", "g": []}, {"id": "115-1-4102-38", "s": "13.11", "l": "115-1 第 38 題", "t": "維生素 C 的吸收", "q": "有關抗壞血酸在腸道中的吸收，下列敘述何者正確？", "o": ["抗壞血酸的吸收率約為70～95％與單次攝取量無關", "抗壞血酸於腸道中主要透過簡單擴散作用被吸收", "脫氫抗壞血酸於腸道中主要透過簡單擴散作用被吸收", "脫氫抗壞血酸被吸收後大部分會在腸細胞內被還原成抗壞血酸"], "a": "D", "e": "抗壞血酸靠鈉依賴型運輸蛋白（SVCT）以主動運輸吸收，吸收率會隨單次攝取量增加而下降，所以 A、B 錯。氧化型的脫氫抗壞血酸是經葡萄糖運輸蛋白（GLUT）以促進性擴散進入腸細胞，不是簡單擴散，C 錯；進入細胞後大部分會被還原回抗壞血酸。", "x": ["A ✕", "B ✕", "C ✕", "D ✓"], "w": "", "g": []}, {"id": "113-2-4102-23", "s": "13.11", "l": "113-2 第 23 題", "t": "維生素 C 的組織分布", "q": "下列何者不是人體中維生素C高保留量（retention）的組織器官？", "o": ["腦下垂體", "腎上腺", "唾液腺", "大腦"], "a": "C", "e": "維生素 C 在腦下垂體、腎上腺、眼球水晶體、白血球與腦部的濃度最高，與合成激素、神經傳遞物有關。唾液腺不是高保留的組織。", "x": ["A ✕", "B ✕", "C ✓", "D ✕"], "w": "", "g": []}, {"id": "114-1-4102-27", "s": "13.11", "l": "114-1 第 27 題", "t": "需要維生素 C 合成的物質", "q": "有關維生素C協助合成之生化分子，下列何者錯誤？", "o": ["正腎上腺素（norepinephrine）", "腎上腺素（adrenaline）", "肉鹼（carnitine）", "胃泌素（gastrin）"], "a": "D", "e": "維生素 C 是羥化酶的輔因子：膠原蛋白（脯胺醯、離胺醯羥化酶）、肉鹼、正腎上腺素（多巴胺 β-羥化酶，再變腎上腺素）。胃泌素是胜肽荷爾蒙，不需要維生素 C。", "x": ["A ✕ 需要", "B ✕ 需要", "C ✕ 需要", "D ✓ 不需要"], "w": "", "g": []}, {"id": "115-1-4102-20", "s": "13.11", "l": "115-1 第 20 題", "t": "需要維生素 C 的酵素", "q": "下列那一種酵素的作用不需要維生素C的參與？", "o": ["prolyl hydroxylase", "glycogen phosphorylase", "tyrosine hydroxylase", "dopamine β-hydroxylase"], "a": "B", "e": "肝醣磷酸化酶（glycogen phosphorylase）的輔酶是維生素 B6（PLP），與維生素 C 無關。維生素 C 是還原劑，負責讓羥化酶裡的鐵或銅維持還原態：prolyl hydroxylase（膠原蛋白合成）、dopamine β-hydroxylase（多巴胺轉成正腎上腺素）都需要它，tyrosine hydroxylase 所在的兒茶酚胺合成路徑也需要維生素 C 參與。", "x": ["A ✕", "B ✓", "C ✕", "D ✕"], "w": "tyrosine hydroxylase 與維生素 C 的關係，各教科書寫法不一", "g": [["prolyl hydroxylase", "脯胺醯羥化酶"]]}, {"id": "112-2-4102-21", "s": "13.11", "l": "112-2 第 21 題", "t": "壞血病的症狀", "q": "有關維生素 C 缺乏之臨床症狀，下列何者錯誤？", "o": ["傷口癒合不良（poor wound healing）", "皮下點斑出血（pinpoint hemorrhage）", "牙齦出血（bleeding gums）", "巨球性貧血（megaloblastic anemia）"], "a": "D", "e": "維生素 C 缺乏影響膠原蛋白合成：傷口不易癒合、皮下點狀出血、牙齦出血、關節痛；巨球性貧血是葉酸、B12 缺乏。", "x": ["A ✕ 是", "B ✕ 是", "C ✕ 是", "D ✓ 不是"], "w": "", "g": []}, {"id": "114-2-4102-27", "s": "13.11", "l": "114-2 第 27 題", "t": "國人維生素 C 建議量", "q": "衛生福利部對成年人維生素C的每日膳食建議攝取量為多少毫克？", "o": ["60", "100", "150", "200"], "a": "B", "e": "國人 DRIs 第八版成人維生素 C 的建議攝取量為每天 100 毫克；懷孕期增加 10 毫克、哺乳期增加 40 毫克。", "x": ["A ✕", "B ✓", "C ✕", "D ✕"], "w": "", "g": []}];
+var GL={"b1": {"t": "硫胺素 B1", "d": "輔酶 TPP（TDP）。", "f": "去羧反應：丙酮酸去氫酶、α-酮戊二酸去氫酶、支鏈酮酸去氫酶；轉酮醇酶。", "e": "豬肉、全穀、豆類。", "m": "缺乏：乾性／濕性腳氣病、魏尼克－柯沙可夫症候群。", "en": "thiamin|硫胺素;beriberi|腳氣病"}, "b2": {"t": "核黃素 B2", "d": "輔酶 FMN、FAD。", "f": "氧化還原；穀胱甘肽還原酶（FAD）、磷酸吡哆醇氧化酶（FMN）。", "e": "乳製品、肝、蛋；怕光（牛奶用不透光容器）。", "m": "缺乏：口角炎、舌炎、脂漏性皮膚炎。", "en": "riboflavin|核黃素"}, "b3": {"t": "菸鹼素 B3", "d": "輔酶 NAD、NADP；可由色胺酸轉換（60 mg → 1 mg）。", "f": "氧化還原；NADPH 用於合成和抗氧化。", "m": "缺乏：癩皮病 4D；大劑量菸鹼酸會臉潮紅、傷肝。", "en": "niacin|菸鹼素;pellagra|癩皮病"}, "b6": {"t": "維生素 B6", "d": "吡哆醇、吡哆醛、吡哆胺；輔酶 PLP。", "f": "轉胺、去羧、轉硫、肝醣磷解酶、色胺酸轉菸鹼素、做神經傳導物質與血基質。", "m": "缺乏：小球性貧血、皮膚炎、抽搐；過量：周邊神經病變。", "en": "pyridoxine|吡哆醇;pyridoxal phosphate|磷酸吡哆醛"}, "folate": {"t": "葉酸", "d": "喋啶＋PABA＋麩胺酸；輔酶四氫葉酸（THF）搬一個碳。", "f": "合成嘌呤、胸腺嘧啶（DNA）；同半胱胺酸 → 甲硫胺酸（需 B12）。", "m": "DFE＝食物葉酸 ＋ 1.7 × 合成葉酸。", "en": "folate|葉酸;tetrahydrofolate|四氫葉酸;dietary folate equivalents|膳食葉酸當量"}, "b12": {"t": "維生素 B12（鈷胺素）", "d": "含鈷；只有動物性食物有。", "f": "甲硫胺酸合成酶（甲鈷胺素）、甲基丙二醯輔酶 A 變位酶（腺苷鈷胺素）。", "m": "吸收：胃酸釋放 → R 蛋白 → 內在因子 → 迴腸。", "en": "cobalamin|鈷胺素;intrinsic factor|內在因子;pernicious anemia|惡性貧血"}, "vitc": {"t": "維生素 C（抗壞血酸）", "d": "水溶性抗氧化劑、羥化酶的輔因子。", "f": "膠原蛋白、肉鹼、正腎上腺素合成；促進非血基質鐵吸收（Fe³⁺ → Fe²⁺）。", "m": "缺乏：壞血病。", "en": "ascorbic acid|抗壞血酸;scurvy|壞血病"}};
+var IDX={"acp": "036578329f", "ai": "0a40e3c91a", "ai 30 μg": "78698cd1a1", "ai 450": "c07caa1209", "ai 5 mg": "eceb4c9bc0", "ala": "008cc01fbd", "alt": "dfbfc9cc7a", "ast": "c77bb0f69e", "ascorbic acid": "e468d0dd64", "atrophic gastritis": "6af4cdbe26", "big picture": "e5e6084ff9", "biotin": "66a653be98", "choline": "e25d3cddf9", "coa": "e89055d337", "cobalamin": "53e4e7c3f9", "cobalt": "ec489c5ae0", "dfe": "f0b4ba0759", "dna": "396c983d42", "dris": "e66cbde2ef", "ds": "88e131830a", "fad": "233d46fef1", "figlu": "34c665eba5", "fmn": "8a7f4a63ec", "fe": "d684f8322b", "folate": "5c5639ff2f", "g6pd": "65297c0fdd", "gaba": "864c52dc2d", "glut": "39bb6776f1", "inh": "1aaae972ea", "mthf": "e0cabd4964", "nad": "5086565b56", "nadp": "b1e8815e5d", "nadph": "9df201266f", "ne": "dc33066c39", "ntd": "b9e59d5051", "nahco3": "ebbf535ccf", "niacin": "8f855ebcaa", "paba": "d214f75640", "plp": "f094e6c28b", "pantothenic acid": "eeadd8fb2b", "pyridoxine": "857d4fc4fd", "rda 14": "cd47a511bc", "rda 14 mg ne": "16d6a67c25", "riboflavin": "030996ac9f", "svct": "7038baeef8", "schilling": "05665ba14e", "schilling test": "3030d3d839", "tdp": "5ec7c4ede4", "thf": "5c39c389bd", "tmp": "7f15c70fa5", "tpp": "e1fa07b36c", "thiamin": "be33284243", "ul 1,000": "da69953c4b", "ul 2,000": "ba6456a776", "ul 2,000 mg": "1a3e964e9f", "ul 3,500": "181f2716f5", "ul 35": "fc9b6e91e9", "ul 80": "39ce455636", "upper tolerable intake levels": "801f6601e3", "vitamin b12": "6f559a3a85", "vitamin b6": "9453464e14", "vitamin c": "c7a44543d2", "water-soluble vitamins": "01545795d4", "water-soluble vitamins: an overview": "58e132e80d", "wernicke-korsakoff syndrome": "40aeb85679", "active transport": "5efdcc14ea", "adrenaline": "4c1df11c67", "alanine aminotransferase": "be6cd453e5", "alkaline phosphatase": "6bb0573ad8", "aminobenzoic acid": "fb9049da62", "anticonvulsant medicine": "9d57dbc33c", "ariboflavinosis": "bf9bcd795d", "aspartic aminotransferase": "677b9edc39", "avidin": "9504c4fcdf", "beriberi": "b4f4cfe696", "betaine": "9803474b70", "biocytin": "596384577f", "biocytinase": "ca91cba60f", "bleeding gums": "85871b5d37", "burning feet syndrome": "868e48875e", "carnitine": "2bc8ff75f4", "carpal tunnel syndrome": "d434d89862", "cystathionine lyase": "5e7a246b60", "cysteine": "3ec90ee7bd", "death": "2e8d6dbf91", "dehydration": "e14d5ac5a3", "dehydroascorbic acid": "6dc4105413", "dementia": "8b174e2c4b", "dermatitis": "aacf8629d7", "diarrhea": "29117dc0a0", "dietary folate equivalent, dfe": "6e57925d29", "dietary folate equivalents": "d6d0514e78", "dietary folate equivalents, dfe": "04ad6dec16", "dihydrofolate": "431ebf49b1", "dopamine": "cd931c1ad8", "dopamine β-hydroxylase": "177397b682", "doxylamine": "554cb0a188", "dyspepsia": "308ec5a008", "dysphagia": "e3e6ed78ca", "dyspnea": "171de3b8a3", "facilitated diffusion": "8738334d7d", "flavin mononucleotide, fmn": "394a39478e", "flavokinase": "fb475c84c7", "folic acid": "5471bbbf1d", "formidase": "ad86e8a6a3", "gastrin": "e65ca49104", "glutamate": "12ea2245c0", "glutathione": "b745d21b8f", "glutathione peroxidase": "cbca1c87f7", "glutathione reductase": "7198cf8bf7", "glycine": "3a778f248f", "glycogen phosphorylase": "97818b6005", "histidine": "77d85f9928", "homocysteine": "3c01f3f440", "hydroxylase": "152c94530c", "hyperhomocysteinemia": "1ab0ab9327", "intrinsic factor": "af0e34e4ce", "isoleucine": "f49712f65c", "isonicotinic acid hydrazide": "8a3420b477", "kynureninase": "ac88958a1b", "kynurenine monooxygenase": "8330eab30c", "lecithin": "fdab690632", "leucine": "8fc32025ca", "lipotropic factor": "9da8eaa6e5", "lysine": "183c564fc4", "megaloblastic anemia": "613bf5a8da", "methionine": "3d2f71c3aa", "methionine synthetase": "e936d9f8f8", "mg": "b351bb9b0a", "mg ne": "75cdf0acaf", "microcytic anemia": "e1b40820f5", "microcytic hypochromic anemia": "fe0a3718ef", "monoamine oxidase": "9f79f3b7ea", "neural tube defect": "9fbc53ea01", "neural tube defects": "ef89dade0e", "niacin equivalent": "9a51cc0139", "norepinephrine": "b768ea135d", "oxidative decarboxylation": "0e2c8fa6e3", "pantothen": "5536f2ccf6", "para-aminobenzoic acid": "a1f6243504", "pellagra": "96ebb8c817", "peripheral neuropathy": "4ed3554749", "pernicious anemia": "67347ff67f", "pinpoint hemorrhage": "15e7502754", "poor wound healing": "402fd99045", "prolyl hydroxylase": "acc821c399", "pteridine": "bbf818b1ff", "pteridine, aminobenzoic acid, glutathione": "426af419c9", "pteridine, aminobenzoic acid, glycine": "b7577a92e3", "pteridine, para-aminobenzoic acid, glutamate": "7e8ce435a5", "pteridine, para-aminobenzoic acid, lysine": "70749c7cc4", "purine": "48cca42dc5", "pyridoxal": "04e63e3b1d", "pyridoxal 5'-phosphate": "6cb81533e6", "pyridoxal phosphate": "df6cb350d0", "pyridoxamine": "935fcfb83d", "pyridoxic acid": "646e1f0451", "pyridoxine phosphate": "c6d40f2ebb", "pyridoxine phosphate oxidase": "cafd114ce5", "pyrimidine bases": "f3da95952b", "retention": "6366ebc98b", "scurvy": "1d67865487", "seborrheic dermatitis": "7556a3d085", "serotonin": "00835b7765", "sodium-dependent carrier": "cc2b9f3d4c", "succinate dehydrogenase": "dbd7d93c1f", "tetrahydrofolate": "e770fcbc4c", "thiaminase": "5293854450", "thioredoxin": "5f941b069c", "threonine": "a2a6737c33", "transketolase": "9b03791a33", "tryptophan": "ebd78192c9", "tryptophan dioxygenase": "962f8b2077", "tyrosine hydroxylase": "39587fb9a6", "vitamin b1": "ea06f41b0d", "vitamin b2": "b33e571404", "vitamin b9": "2a7d68895f", "vitamin e": "fc694b5339", "vs": "f4842dcb68", "μg dfe": "7a41c01bd2"};
+var SECN={"13.1": "概論與評估", "13.2": "硫胺素 B1", "13.3": "核黃素 B2", "13.4": "菸鹼素 B3", "13.5": "泛酸", "13.6": "生物素", "13.7": "維生素 B6", "13.8": "葉酸", "13.9": "維生素 B12", "13.10": "膽素", "13.11": "維生素 C"};
+/* 營養學導讀（沿用生化導讀引擎）：名詞小卡、英文發音、每節國考題（作答＋紀錄）、本章測驗 */
+var L='ABCD',M={};D.forEach(function(d){M[d.id]=d});
+var KEY='nut-'+CH_NO,S={},W={},H=[];
+try{S=JSON.parse(localStorage.getItem(KEY)||'{}');W=JSON.parse(localStorage.getItem(KEY+'-last')||'{}');H=JSON.parse(localStorage.getItem(KEY+'-tests')||'[]')}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));localStorage.setItem(KEY+'-last',JSON.stringify(W));localStorage.setItem(KEY+'-tests',JSON.stringify(H))}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+/* ---------- 英文發音（預錄音檔，第一次用時才下載） ---------- */
+var RUN=/[A-Za-zα-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*(?:\s[A-Za-z0-9α-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*)*/g;
+function trimRun(w){return w.replace(/^[\s,.:\/\-]+|[\s,.:\/\-]+$/g,'')}
+function enw(s){s=String(s);var out='',last=0;s.replace(RUN,function(m,i){var w=trimRun(m),j=i+m.indexOf(w),k=IDX[w.toLowerCase()];
+  if(!k||!w)return m;out+=esc(s.slice(last,j+w.length))+'<button class="sp" data-k="'+k+'" aria-label="發音">🔊<\/button>';last=j+w.length;return m});return out+esc(s.slice(last))}
+var audState=0,audWait=[],curA=null;
+function loadAud(cb){if(window.NUT_AUD&&NUT_AUD[CH_NO])return cb&&cb();if(cb)audWait.push(cb);if(audState)return;audState=1;var sc=document.createElement('script');sc.src='nut_aud_'+CH_NO+'.js';
+  sc.onload=function(){var w=audWait;audWait=[];w.forEach(function(f){f()})};sc.onerror=function(){audState=0;var w=audWait;audWait=[];w.forEach(function(f){f(true)})};document.head.appendChild(sc)}
+function playKey(k,btn,done){loadAud(function(){var A=window.NUT_AUD&&NUT_AUD[CH_NO],b=A&&A[k];
+  if(!b){var w=String(k).indexOf('tts:')===0?k.slice(4):'';if(w&&btn&&window.speechSynthesis){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(w);u.lang='en-US';var vv=speechSynthesis.getVoices().filter(function(x){return /^en[-_]US/i.test(x.lang)});if(vv.length)u.voice=vv[0];btn.classList.add('play');u.onend=u.onerror=function(){btn.classList.remove('play');if(done)done()};speechSynthesis.speak(u)}catch(e){if(done)done()}return}if(done)done();return}try{if(curA)curA.pause()}catch(e){}var a=new Audio('data:audio/mpeg;base64,'+b);curA=a;if(btn)btn.classList.add('play');
+  var fin=function(){if(btn)btn.classList.remove('play');if(done){var d=done;done=null;d()}};a.onended=a.onerror=fin;var p=a.play();if(p&&p.catch)p.catch(fin)})}
+/* 內文的 <i class="en-term"> 和 名詞小卡英文：加上 🔊 */
+function addSay(root){(root||document).querySelectorAll('i.en-term').forEach(function(el){if(el.dataset.done)return;el.dataset.done=1;el.innerHTML=enw(el.textContent)})}
+
+/* ---------- 名詞小卡 ---------- */
+var sheet=document.createElement('div');sheet.id='glsheet';sheet.innerHTML='<div class="glbox"><button class="glx" aria-label="關閉">✕<\/button><div class="glin"><\/div><\/div>';document.body.appendChild(sheet);
+var GLAB=[['d','白話','n1'],['w','在哪裡','n2'],['f','做什麼','n3'],['e','例子','n4'],['n','名稱由來','n5'],['m','記法','n7']];
+function openGl(id){var g=GL[id];if(!g)return;var h='<div class="glt">'+esc(g.t)+'<\/div>';
+  GLAB.forEach(function(x){if(g[x[0]])h+='<div class="glrow"><span class="gllab '+x[2]+'">'+x[1]+'<\/span><div>'+enw(g[x[0]])+'<\/div><\/div>'});
+  if(g.en){h+='<div class="glrow"><span class="gllab n8">國考英文<\/span><div class="saybar">'+g.en.split(';').map(function(p){var a=p.split('|'),k=IDX[a[0].toLowerCase()];
+    return '<button class="say"'+(k?' data-k="'+k+'"':'')+'>'+esc(a[0])+(k?' 🔊':'')+' <small class="sayzh">'+esc(a[1]||'')+'<\/small><\/button>'}).join('')+'<\/div><\/div>'}
+  sheet.querySelector('.glin').innerHTML=h;sheet.classList.add('show');sheet.dataset.id=id}
+function closeGl(){sheet.classList.remove('show')}
+
+/* ---------- 每節國考題 ---------- */
+function expHtml(d,p){var ok=d.a.indexOf(p)>=0;
+  return '<div class="exp"><div class="v '+(ok?'ok':'no')+'">'+(ok?'答對了':'答錯了，正確答案是 '+d.a.split('').join('、'))+'<\/div><p>'+enw(d.e)+'<\/p><ul>'+d.x.map(function(s){return '<li>'+enw(s)+'<\/li>'}).join('')+'<\/ul>'
+   +(d.g&&d.g.length?'<div class="glz"><b>英文中譯<\/b>：'+d.g.map(function(g){return enw(g[0])+' ＝ '+esc(g[1])}).join('；')+'<\/div>':'')
+   +(d.w?'<div class="warn">註：'+enw(d.w)+'<\/div>':'')+'<\/div>'}
+function qHtml(d,p){var h='<div class="lb'+(/^自編/.test(d.l)?' self':'')+'">'+esc(d.l)+'<\/div><div class="tp">考點：'+esc(d.t)+'<\/div><div class="st">'+enw(d.q)+'<\/div>'+(d.fig?'<div class="fig">附圖說明（原卷是圖，改寫成文字）：'+enw(d.fig)+'<\/div>':'');
+  d.o.forEach(function(o,i){var c='';if(p!==undefined){if(d.a.indexOf(L[i])>=0)c=' ok';else if(L[i]===p)c=' no'}h+='<div class="o'+c+'" role="button" tabindex="0" data-i="'+i+'"><b>'+L[i]+'<\/b>'+enw(o)+'<\/div>'});
+  if(p!==undefined)h+=expHtml(d,p);return h}
+function draw(el){var d=M[el.dataset.id],p=S[d.id];el.innerHTML=qHtml(d,p);el.classList.toggle('done',p!==undefined);el.classList.toggle('wrong',W[d.id]===false)}
+function secCount(){document.querySelectorAll('.qs').forEach(function(box){var qs=box.querySelectorAll('.q'),n=0,c=0;qs.forEach(function(q){var p=S[q.dataset.id];if(p!==undefined){n++;if(M[q.dataset.id].a.indexOf(p)>=0)c++}});
+  var t=box.parentElement.querySelector('.qhead .cnt');if(t)t.textContent=n?'已做 '+n+'／'+qs.length+'，答對 '+c:'共 '+qs.length+' 題'})}
+function answer(el,i){var id=el.dataset.id;if(S[id]!==undefined)return;var d=M[id];S[id]=L[i];W[id]=d.a.indexOf(L[i])>=0;save();draw(el);secCount();if(window.nutLis)nutLis.answered(el)}
+document.querySelectorAll('main .q').forEach(draw);secCount();addSay();
+
+document.addEventListener('click',function(e){
+  var sp=e.target.closest('.sp,.say[data-k]');if(sp){e.preventDefault();e.stopPropagation();playKey(sp.dataset.k,sp);return}
+  var g=e.target.closest('[data-gl]');if(g&&!e.target.closest('#tm')){e.preventDefault();openGl(g.dataset.gl);return}
+  if(e.target.closest('.glx')||e.target===sheet){closeGl();return}
+  var o=e.target.closest('main .q .o');if(o){answer(o.closest('.q'),+o.dataset.i);return}
+  var r=e.target.closest('.redo');if(r){r.closest('.quiz').querySelectorAll('.q').forEach(function(el){delete S[el.dataset.id];draw(el)});save();secCount();return}
+  var tb=e.target.closest('[data-test]');if(tb){Test.open(tb.dataset.test);return}
+},true);
+
+/* ---------- 📝 本章測驗 ---------- */
+var Test=(function(){var box=document.createElement('div');box.id='tm';box.innerHTML='<div class="in"><\/div>';document.body.appendChild(box);var inn=box.firstChild,cfg={r:'all',n:10},list=[],k=0,ans={};
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+  function pool(){var r=cfg.r;return D.filter(function(d){if(r==='all')return true;if(r==='wrong')return W[d.id]===false;if(r==='todo')return S[d.id]===undefined;return d.s===r})}
+  function rname(r){if(r==='all')return '本章全部';if(r==='wrong')return '答錯過的';if(r==='todo')return '還沒做過的';return r+' '+(SECN[r]||'')}
+  function top(t){return '<div class="top"><b>'+t+'<\/b><button data-x="close">✕ 關閉<\/button><\/div>'}
+  function setup(){var h=top('📝 '+CH_TITLE+' 測驗')+'<p class="lead2">一題一題作答，答錯會馬上看到說明；做完會記錄分數。<\/p><h4>範圍<\/h4><div class="pick" data-g="r">';
+    [['all','本章全部'],['wrong','只考答錯過的'],['todo','還沒做過的']].forEach(function(x){h+='<button data-v="'+x[0]+'"'+(cfg.r===x[0]?' class="on"':'')+'>'+x[1]+'<\/button>'});
+    h+='<\/div><div class="pick" data-g="r">';Object.keys(SECN).forEach(function(s){h+='<button data-v="'+s+'"'+(cfg.r===s?' class="on"':'')+'>'+s+' '+SECN[s]+'<\/button>'});
+    h+='<\/div><h4>題數<\/h4><div class="pick" data-g="n">';[10,20,0].forEach(function(n){h+='<button data-v="'+n+'"'+(cfg.n===n?' class="on"':'')+'>'+(n?n+' 題':'全部')+'<\/button>'});
+    var P=pool().length;h+='<\/div><p class="lead2">這個範圍有 <b>'+P+'<\/b> 題，順序會打亂。<\/p><button class="go" data-x="start"'+(P?'':' disabled')+'>開始測驗<\/button>';
+    if(H.length){h+='<h4>成績紀錄<\/h4><table class="hist">';H.slice(-20).reverse().forEach(function(x){h+='<tr><td>'+x.d+'<\/td><td>'+esc(x.r)+'<\/td><td><b>'+x.c+'／'+x.n+'<\/b>（'+Math.round(x.c/x.n*100)+' 分）<\/td><\/tr>'});h+='<\/table><p><button class="redo2" data-x="clrh">清除成績紀錄<\/button><\/p>'}
+    inn.innerHTML=h}
+  function show(){var d=list[k],p=ans[d.id];var h=top('第 '+(k+1)+'／'+list.length+' 題')+'<div class="tprog"><i style="width:'+(k/list.length*100)+'%"><\/i><\/div><div class="q" data-id="'+d.id+'">'+qHtml(d,p)+'<\/div>';
+    if(p!==undefined)h+='<button class="go" data-x="next">'+(k+1<list.length?'下一題 →':'看成績')+'<\/button>';inn.innerHTML=h;box.scrollTop=0}
+  function finish(){var c=0,wr=[];list.forEach(function(d){if(d.a.indexOf(ans[d.id])>=0)c++;else wr.push(d)});var t=new Date(),ds=(t.getMonth()+1)+'/'+t.getDate()+' '+('0'+t.getHours()).slice(-2)+':'+('0'+t.getMinutes()).slice(-2);
+    H.push({d:ds,r:rname(cfg.r),n:list.length,c:c});if(H.length>100)H=H.slice(-100);save();
+    var h=top('測驗結果')+'<div class="score">'+c+'／'+list.length+'<\/div><p style="text-align:center">'+Math.round(c/list.length*100)+' 分　'+esc(rname(cfg.r))+'<\/p>';
+    if(wr.length)h+='<h4>答錯的題目（點一下看說明）<\/h4><ol class="wl">'+wr.map(function(d){return '<li><a href="#" data-w="'+d.id+'">'+esc(d.l)+'：'+esc(d.t)+'<\/a><\/li>'}).join('')+'<\/ol><button class="go" data-x="retry">只重考這 '+wr.length+' 題<\/button>';
+    else h+='<p style="text-align:center">全部答對！<\/p>';h+='<button class="go gray" data-x="setup">回到測驗設定<\/button>';inn.innerHTML=h;box.scrollTop=0;list._wr=wr}
+  box.addEventListener('click',function(e){var b=e.target.closest('button,a,.o');if(!b||b.classList.contains('sp'))return;
+    var g=b.parentElement&&b.parentElement.dataset.g;if(g){cfg[g]=g==='n'?+b.dataset.v:b.dataset.v;setup();return}
+    var x=b.dataset.x;
+    if(x==='close'){box.classList.remove('show');document.body.style.overflow='';document.querySelectorAll('main .q').forEach(draw);secCount();return}
+    if(x==='start'){list=shuffle(pool().slice());if(cfg.n)list=list.slice(0,cfg.n);k=0;ans={};show();return}
+    if(x==='next'){k++;if(k<list.length)show();else finish();return}
+    if(x==='retry'){list=shuffle(list._wr.slice());k=0;ans={};show();return}
+    if(x==='setup'){setup();return}
+    if(x==='clrh'){if(confirm('清除這一章的測驗成績紀錄？')){H=[];save();setup()}return}
+    if(b.dataset.w){e.preventDefault();var d=M[b.dataset.w],div=b.parentElement.querySelector('.q');if(div){div.remove();return}div=document.createElement('div');div.className='q';div.innerHTML=qHtml(d,ans[d.id]);b.parentElement.appendChild(div);return}
+    if(b.classList.contains('o')){var d2=list[k];if(ans[d2.id]!==undefined)return;var p=L[+b.dataset.i];ans[d2.id]=p;W[d2.id]=d2.a.indexOf(p)>=0;if(S[d2.id]===undefined)S[d2.id]=p;save();show()}});
+  return {open:function(r){cfg.r=r||'all';box.classList.add('show');document.body.style.overflow='hidden';setup()}}})();
+
+/* 🎧 聽讀：參考《人體生理學導讀》的聽讀模式。整頁連續念；按 🎤 可以打斷說指令；國考題照原文念（英文用英文發音）。 */
+(function(){
+  var ss=window.speechSynthesis,SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  var segs=[],cur=-1,state='off',rate=1,voice=null,voiceName='',cont=true,qmode='auto',micOn=true,rec=null,recTries=0,queue=[],afterSpeak=null,gapT=null,asked=false,wake=null,bar=null,waitQ=null;
+  try{rate=+localStorage.getItem('nutLisRate')||1;cont=localStorage.getItem('nutLisCont')!=='0';qmode=localStorage.getItem('nutLisQ')||'auto';voiceName=localStorage.getItem('nutLisVoice')||'';micOn=localStorage.getItem('nutLisMic')!=='0'}catch(_){}
+  function st(k,v){try{localStorage.setItem(k,v)}catch(_){}}
+
+  /* ---------- 文字轉成念的句子 ---------- */
+  var MAP=[[/NADH\s*[＋+]\s*H\+/g,'NADH 加氫離子'],[/NADP\+/g,'NADP'],[/NAD\+/g,'NAD'],[/Na\+/g,'鈉離子'],[/K\+/g,'鉀離子'],[/H\+/g,'氫離子'],[/NAD⁺/g,'NAD'],[/NADP⁺/g,'NADP'],[/Na⁺\/K⁺/g,'鈉鉀'],[/Na⁺/g,'鈉離子'],[/K⁺/g,'鉀離子'],[/Ca²⁺/g,'鈣離子'],[/Mg²⁺/g,'鎂離子'],[/Fe²⁺/g,'亞鐵離子'],[/Zn²⁺/g,'鋅離子'],[/Mn²⁺/g,'錳離子'],[/Cu²⁺/g,'銅離子'],[/Fe³⁺/g,'三價鐵離子'],[/Cl⁻/g,'氯離子'],[/H⁺/g,'氫離子'],[/HCO₃⁻/g,'碳酸氫根'],
+    [/CO₂/g,'二氧化碳'],[/H₂O₂/g,'過氧化氫'],[/H₂O/g,'水'],[/PO₂/g,'氧分壓'],[/O₂/g,'氧氣'],[/NH₃/g,'氨'],[/COO⁻/g,'羧酸根'],[/–COOH|-COOH/g,'羧基'],[/–OH|-OH/g,'羥基'],[/–SH|-SH/g,'硫醇基'],
+    [/M⁻¹s⁻¹/g,'每莫耳每秒'],[/s⁻¹|sec⁻¹/g,'每秒'],[/mol\/L/g,'莫耳每公升'],[/kJ\/mol/g,'千焦耳每莫耳'],[/mmHg/g,'毫米汞柱'],[/\bmL\b/g,'毫升'],[/°C/g,'度'],
+    [/⇌/g,'可逆變成'],[/→/g,'，變成'],[/←/g,'，來自'],[/↑/g,'增加'],[/↓/g,'減少'],[/≈|≒/g,'約'],[/≥/g,'大於等於'],[/≤/g,'小於等於'],[/＞|>/g,'大於'],[/＜|<\/g,'小於'],[/(\d)\s*[–\-～~]\s*(\d)/g,'$1到$2'],[/×/g,'乘以'],[/÷/g,'除以'],[/＋/g,'加'],[/＝|=/g,'等於'],[/／/g,'或'],[/\bvs\.?\b/gi,'相對於'],
+    [/α/g,'阿法'],[/β/g,'貝塔'],[/γ/g,'伽瑪'],[/δ/g,'德爾塔'],[/ω/g,'歐米伽'],[/Δ/g,'德爾塔'],[/′/g,'撇'],
+    [/[₀-₉]/g,function(c){return '0123456789'['₀₁₂₃₄₅₆₇₈₉'.indexOf(c)]}],[/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g,function(c){return '0123456789'['⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)]}],[/[⁺⁻]/g,''],
+    [/[✓]/g,'對，'],[/[✕]/g,'錯，'],[/💡|📌|⚠|🔊|🇹🇼|•|·/g,''],[/[|｜]/g,'，']];
+  // 講義（非考題）：括號裡全是英文就略過，其他括號改成逗號
+  function sayNote(t){for(var g=0;g<3;g++)t=t.replace(/[（(]([^（）()]*)[）)]/g,function(m,x){x=x.trim();if(!/[一-鿿]/.test(x))return '';return '，'+x+'，'});
+    return fix(t)}
+  // 考題：照原文念，括號改成停頓
+  function sayExam(t){t=t.replace(/[（(]/g,'，').replace(/[）)]/g,'，');return fix(t)}
+  function fix(t){MAP.forEach(function(p){t=t.replace(p[0],p[1])});
+    t=t.replace(/[，、]\s*。/g,'。').replace(/([？！。；])\s*[。，]/g,'$1');return t.replace(/，\s*([。；：！？、」])/g,'$1').replace(/(，\s*){2,}/g,'，').replace(/^[，、\s]+/,'').replace(/\s+/g,' ').trim()}
+  function tidy(t){return t.replace(/[，、]\s*。/g,'。').replace(/([？！。；])\s*[。，]+/g,'$1').replace(/。{2,}/g,'。')}
+  function plain(el){var c=el.cloneNode(true);c.querySelectorAll('.sp,.en-term,.en,button,svg').forEach(function(x){x.remove()});c.querySelectorAll('br').forEach(function(x){x.replaceWith(plain.br||' ')});return c.textContent}
+
+  /* ---------- 把整頁切成一段一段（參考人體生理學導讀） ---------- */
+  var NUM='一二三四五六七八九十';
+  var SEL='h2,.lead>div,.lead,.oneline,.think,h3,p,li,.eg,.nut,.warn,.tw,tr,figcaption,.path .step,.path .arr,.q';
+  function rowText(tr){var cs=tr.cells;if(!cs.length||[].every.call(cs,function(c){return c.tagName==='TH'}))return '';var tb=tr.closest('table'),hd=tb.rows[0],lab=[].map.call(hd.cells,function(c){return sayNote(plain(c).replace(/[（(][^）)]*[）)]/g,''))});
+    var first=tr===tb.rows[1];return (first?'我們用表格整理一下。':'')+[].map.call(cs,function(c,i){var v=sayNote(plain(c)).replace(/[。，\s]+$/,'');if(!v||v==='—')return '';return i===0?v+'，':(lab[i]&&cs.length>2?lab[i]+'是':'')+v+'。'}).join('').replace(/。，/g,'，').replace(/。{2,}/g,'。')}
+  function collect(){var out=[],main=document.querySelector('main'),h3n=0,pn=0;
+    var all=[].slice.call(main.querySelectorAll(SEL)).filter(function(el){return !el.closest('nav.toc,.qhead,.sum ~ ul,#tm')&&!(el.closest('.q')&&!el.classList.contains('q'))&&!(el.tagName==='P'&&el.closest('li,td,.eg,.nut,.warn,.lead,.sum'))&&!(el.tagName==='LI'&&el.closest('.q'))});
+    all=all.filter(function(el){return !(el.matches('.lead')&&el.querySelector('div'))});var set=new Set(all);
+    all=all.filter(function(el){var inner=el.querySelectorAll(SEL);for(var i=0;i<inner.length;i++)if(set.has(inner[i])&&inner[i]!==el&&!el.classList.contains('q'))return false;return true});
+    all.forEach(function(el,idx){var t='',kind='n',tag=el.tagName;
+      if(tag==='H2'){var no=el.querySelector('.no');var c=el.cloneNode(true);var n0=c.querySelector('.no');if(n0)n0.remove();var ti=sayNote(plain(c));
+        if(/本章地圖/.test(ti))t='我們先看這一章的地圖。';else if(/重點整理/.test(ti))t='最後，我們把這一章的重點整理一下。';else t=no?'好，我們進入第 '+no.textContent.trim()+' 節，'+ti+'。':'我們來看，'+ti+'。'}
+      else if(el.matches('.lead>div')){var c2=el.cloneNode(true);c2.querySelectorAll('.lt').forEach(function(x){var q=x.textContent.trim();x.textContent=/^這節要說明什麼/.test(q)?'這一節要講什麼呢？':/^為什麼/.test(q)?q.replace(/？?$/,'？'):q+'，'});t=sayNote(c2.textContent)}
+      else if(el.matches('.lead'))t=sayNote(plain(el).replace(/^破題\s*/,''));
+      else if(el.matches('.oneline'))t='簡單講一句話，'+sayNote(plain(el));
+      else if(el.matches('.think'))t='先想一個問題喔，'+sayNote(plain(el));
+      else if(tag==='H3'){var ti3=sayNote(plain(el));t=['接下來看「'+ti3+'」。','再來講「'+ti3+'」。','下一個重點，「'+ti3+'」。','我們來看「'+ti3+'」。'][h3n++%4]}
+      else if(el.matches('p.core'))t='先講重點，'+sayNote(plain(el));
+      else if(tag==='P'){t=sayNote(plain(el));if(/^V₀|^1\/V₀|^E ＋/.test(plain(el).trim()))t='公式是，'+t}
+      else if(tag==='LI'){var list=el.parentElement,items=[].filter.call(list.children,function(x){return x.tagName==='LI'}),k=items.indexOf(el),n=items.length;
+        t=(n<2?'':k===0?(n>=3?'分幾點來說。首先，':''):k===n-1?'最後，':['再來，','另外，','還有，'][k%3])+sayNote(plain(el))}
+      else if(el.matches('.eg,.nut,.warn,.tw')){var bt=el.querySelector('b.t'),lb=bt?bt.textContent.replace(/🇹🇼/g,'').trim():'',c3=el.cloneNode(true);var b3=c3.querySelector('b.t');if(b3)b3.remove();
+        t=(/易混淆/.test(lb)?'這裡很容易搞混喔，':/營養連結/.test(lb)?'跟營養學連起來看，':/算算看/.test(lb)?'我們來算算看，':/考試/.test(lb)?'考試怎麼考呢？':lb?lb+(/[？?]$/.test(lb)?'':'，'):'')+sayNote(plain(c3).replace(/^[：:]\s*/,''))}
+      else if(tag==='TR')t=rowText(el);
+      else if(tag==='FIGCAPTION')t='我們看一下圖，'+sayNote(plain(el));
+      else if(el.matches('.path .step')){plain.br='。';t=sayNote(plain(el).replace(/^(\d\.\d)/,'第 $1 節，'));plain.br=''}
+      else if(el.matches('.path .arr'))t='接著，'+sayNote(plain(el).replace(/^[\s↓]+/,''));
+      else if(el.classList.contains('q'))kind='q';
+      if(kind==='q'||t.replace(/[，。\s]/g,'').length>1)out.push({el:el,kind:kind,text:t,sig:el.dataset.id||(tag+'|'+plain(el).replace(/\s/g,'').slice(0,24))})});
+    return out}
+  function qIntro(d){var m=d.l.match(/^(\d+)-(\d)\s*(營養學)?\s*第\s*(\d+)\s*題/);if(/^自編/.test(d.l))return '我們來做一題自編練習。';return '我們來做國考題。'+(m?m[1]+' 年第'+NUM[+m[2]-1]+'次'+(m[3]?'營養學':'')+'，第 '+m[4]+' 題。':'')}
+  function qText(d){var t=sayExam(d.q)+'。';if(d.fig)t+='附圖說明，'+sayNote(d.fig)+'。';d.o.forEach(function(o,i){t+='選項 '+'ABCD'[i]+'，'+sayExam(o)+'。'});return tidy(t)}
+  function expText(d,p){var ok=p===undefined?null:d.a.indexOf(p)>=0;var t=(ok===null?'':(ok?'答對了！':'答錯了喔。'))+'正確答案是 '+d.a.split('').join('、')+'。'+sayNote(d.e)+'。';
+    d.x.forEach(function(x){var m=x.match(/^([ABCD])\s*([✓✕])\s*(.*)$/);if(m)t+='選項 '+m[1]+(m[2]==='✓'?'，對，':'，錯，')+sayNote(m[3])+'。'});
+    if(d.w)t+='特別注意，'+sayNote(d.w)+'。';return tidy(t)}
+
+  /* ---------- 說話（中文用中文聲音，英文優先用錄好的發音） ---------- */
+  function zhVoices(){var v=(ss&&ss.getVoices())||[];var tw=v.filter(function(x){return /zh[-_]TW|cmn[-_]Hant|zh[-_]Hant/i.test(x.lang)}),ot=v.filter(function(x){return /^(zh|cmn)/i.test(x.lang)&&tw.indexOf(x)<0});
+    var g=function(x){return /Natural|Neural|Online|Premium|Enhanced/i.test(x.name)?0:/Google/i.test(x.name)?1:2};return tw.sort(function(a,b){return g(a)-g(b)}).concat(ot.sort(function(a,b){return g(a)-g(b)}))}
+  function pickVoice(){var z=zhVoices();voice=(voiceName&&z.filter(function(x){return x.name===voiceName})[0])||z[0]||null}
+  var enV=null;function pickEn(){var v=(ss&&ss.getVoices())||[];enV=v.filter(function(x){return /^en[-_]US/i.test(x.lang)&&/Google|Samantha|Aria|Jenny/i.test(x.name)})[0]||v.filter(function(x){return /^en[-_]US/i.test(x.lang)})[0]||v.filter(function(x){return /^en/i.test(x.lang)})[0]||null}
+  if(ss){pickVoice();if(ss.addEventListener)ss.addEventListener('voiceschanged',pickVoice);else ss.onvoiceschanged=pickVoice}
+  var RUN=/[A-Za-zα-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*(?:\s[A-Za-z0-9α-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*)*/g;
+  function spell(w){return w.split(/\s+/).map(function(x){var up=(x.match(/[A-Z]/g)||[]).length;return (up>=2||(/\d/.test(x)&&up>=1))&&x.length<=8?x.replace(/-/g,'').split('').join(' '):x}).join(' ')}
+  function pieces(t){var out=[];t.split(/(?<=[。！？；])/).forEach(function(p){p=p.trim();if(!p)return;
+      while(p.length>110){var k=p.lastIndexOf('，',110);if(k<20)k=110;out.push(p.slice(0,k+1));p=p.slice(k+1)}if(p)out.push(p)});
+    var res=[];out.forEach(function(c){var last=0;c.replace(RUN,function(m,i){var w=m.replace(/^[\s,.:\/\-]+|[\s,.:\/\-]+$/g,'');if(w.replace(/[^A-Za-z]/g,'').length<2)return m;var j=i+m.indexOf(w);
+        if(j>last)res.push({t:c.slice(last,j)});res.push({t:w,en:true,k:IDX[w.toLowerCase()]});last=j+w.length;return m});if(last<c.length)res.push({t:c.slice(last)})});
+    return res.filter(function(x){return x.en||/[一-鿿0-9]/.test(x.t)})}
+  function speak(text,done){stopRec();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=pieces(text);afterSpeak=done;next()}
+  function busy(){return state==='speaking'||state==='card'}
+  function next(){if(!busy())return;if(!queue.length){var d=afterSpeak;afterSpeak=null;d&&d();return}
+    var it=queue.shift();
+    if(it.en&&it.k&&window.NUT_AUD&&NUT_AUD[CH_NO]&&NUT_AUD[CH_NO][it.k]){playKey(it.k,null,function(){setTimeout(function(){if(busy())next()},60)});return}
+    var u=new SpeechSynthesisUtterance(it.en?spell(it.t):it.t.replace(/、/g,'，'));
+    if(it.en){if(!enV)pickEn();if(enV){u.voice=enV;u.lang=enV.lang}u.rate=Math.max(.6,rate*.9)}else{if(voice){u.voice=voice;u.lang=voice.lang}else u.lang='zh-TW';u.rate=rate}
+    u.onend=function(){setTimeout(function(){if(busy())next()},80)};
+    u.onerror=function(e){if(e.error!=='interrupted'&&e.error!=='canceled'){ui('語音播放失敗（'+e.error+'），請改用 Chrome 開啟。');setTimeout(function(){if(busy())next()},300)}};
+    window._nutU=u;ss.speak(u)}
+
+  /* ---------- 流程 ---------- */
+  function mark(){document.querySelectorAll('.lisnow').forEach(function(x){x.classList.remove('lisnow')});var s=segs[cur];if(!s)return;
+    var det=s.el.closest('details');if(det)det.open=true;
+    s.el.classList.add('lisnow');var r=s.el.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight-180)s.el.scrollIntoView({block:'center',behavior:'smooth'})}
+  function savePos(){var s=segs[cur];if(s)st('nutLisPos'+CH_NO,s.sig)}
+  function clearGap(){if(gapT){clearTimeout(gapT);gapT=null}}
+  function after(){if(cont){var nx=segs[cur+1];gapT=setTimeout(function(){gapT=null;if(state==='speaking')play(cur+1)},nx&&/^H[23]$/.test(nx.el.tagName)?1000:450)}else{state='wait';ui();listen()}}
+  function play(i){clearGap();asked=false;waitQ=null;if(i<0)i=0;
+    if(i>=segs.length){try{localStorage.removeItem('nutLisPos'+CH_NO)}catch(_){}state='card';ui();speak('這一章念完囉，辛苦了！',function(){stop()});return}
+    cur=i;mark();state='speaking';ui();savePos();var s=segs[cur];
+    if(s.kind!=='q')return speak(s.text,after);
+    var d=M[s.el.dataset.id],p=S[d.id];
+    speak(qIntro(d)+qText(d),function(){
+      if(p!==undefined)return speak('你之前選的是 '+p+'。'+expText(d,p),after);
+      if(qmode==='wait'){state='wait';waitQ=s.el;ui('請點選答案，或按 🎤 說「選 A」。');speak0('想好了就選答案。');listen();return}
+      state='card';ui('想一想答案…');gapT=setTimeout(function(){gapT=null;state='speaking';ui();speak(expText(d),after)},3500)})}
+  function speak0(t){var keep=state;state='card';speak(t,function(){state=keep;ui()})}
+  function answeredBy(el){if(state==='off')return;var s=segs[cur];if(!s||s.el!==el)return;var d=M[el.dataset.id];clearGap();waitQ=null;stopRec();state='speaking';ui();speak(expText(d,S[d.id]),after)}
+  function interrupt(){clearGap();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];afterSpeak=null;state='wait';asked=true;ui();if(SR&&micOn)listen();else ui('沒有麥克風可用，按 ▶ 繼續。')}
+  function resume(){if(waitQ)return play(cur);play(asked?cur:cur+1)}
+  function nextSection(){for(var i=cur+1;i<segs.length;i++)if(/^H[23]$/.test(segs[i].el.tagName))return play(i);play(segs.length)}
+  function nextQ(){for(var i=cur+1;i<segs.length;i++)if(segs[i].kind==='q')return play(i)}
+  function setRate(r){rate=Math.round(r*100)/100;st('nutLisRate',rate)}
+  function command(raw){var t=raw.replace(/\s/g,'').toUpperCase();ui('聽到：「'+raw+'」');
+    var m=t.match(/(?:選|答案是?|我選)?([ABCD])$/)||t.match(/^(?:選|答案是?|我選)([ABCD]|[一二三四])/);
+    if(m&&waitQ){var i='ABCD'.indexOf(m[1]);if(i<0)i='一二三四'.indexOf(m[1]);var el=waitQ;waitQ=null;answer(el,i);return}
+    var mm=raw.replace(/\s/g,'').match(/(?:什麼是|甚麼是|小卡|解釋)(.+)/)||raw.replace(/\s/g,'').match(/(.+?)(?:是什麼|是甚麼|的意思)/);
+    if(mm){var id=findCard(mm[1]);if(id)return readCard(id);ui('找不到「'+mm[1]+'」的小卡。');return speak0('找不到這張小卡。')}
+    if(/停止|停|結束|關掉|不聽/.test(t))return stop();
+    if(/從頭|重頭|第一段/.test(t))return play(0);
+    if(/上一段|前一段|上一個|回去/.test(t))return play(cur-1);
+    if(/重複|再一次|再念|重念|沒聽清楚|再說一次/.test(t))return play(cur);
+    if(/下一題|跳到題目|做題/.test(t))return nextQ();
+    if(/下一節|下一個標題|跳過/.test(t))return nextSection();
+    if(/快一點|快點|加快/.test(t)){setRate(Math.min(1.6,rate+.15));return play(cur)}
+    if(/慢一點|慢點|放慢/.test(t)){setRate(Math.max(.6,rate-.15));return play(cur)}
+    if(/公布答案|看答案|答案/.test(t)&&waitQ){var s=segs[cur];waitQ=null;state='speaking';return speak(expText(M[s.el.dataset.id]),after)}
+    if(/繼續|下一段|下一個|好|可以|OK|往下|沒事/.test(t))return resume();
+    ui('沒聽懂「'+raw+'」。可以說：繼續、重複、上一段、下一節、下一題、選 A、什麼是○○、停');speak0('沒聽懂，請再說一次。');setTimeout(listen,1800)}
+
+  function findCard(q){var best=null,bl=0;for(var id in GL){var n=GL[id].t.split(/\s/)[0].replace(/[（(].*$/,'');if(n.length>=2&&(q.indexOf(n)>=0||n.indexOf(q)>=0)&&n.length>bl){bl=n.length;best=id}}return best}
+  function readCard(id){var g=GL[id];if(window.openGl)openGl(id);var t='小卡，'+sayNote(g.t.split(/\s/)[0])+'。'+sayNote(g.d)+'。'+(g.f?'它的作用是，'+sayNote(g.f)+'。':'')+(g.m?'記法，'+sayNote(g.m)+'。':'');
+    clearGap();state='card';ui('正在念小卡');speak(t,function(){try{closeGl()}catch(_){}if(cont&&segs.length){speak('好，我們接著剛剛的地方。',function(){state='speaking';play(cur)})}else{state='wait';ui();listen()}})}
+  /* ---------- 語音指令 ---------- */
+  function stopRec(){if(rec){rec.onend=null;try{rec.abort()}catch(_){}rec=null}}
+  function listen(){if(!SR||!micOn||state!=='wait')return ui();recTries=0;startRec()}
+  function startRec(){stopRec();if(state!=='wait')return;try{rec=new SR();rec.lang='zh-TW';rec.interimResults=false;rec.maxAlternatives=3;rec.continuous=false}catch(_){return}
+    var got=false;rec.onresult=function(e){got=true;var r=e.results[0],alts=[];for(var i=0;i<r.length;i++)alts.push(r[i].transcript);command(alts.filter(function(a){return /繼續|下一|重複|上一|停|選|答案|[ABCDabcd]|快|慢|從頭|什麼|小卡/.test(a)})[0]||alts[0])};
+    rec.onerror=function(e){if(e.error==='not-allowed'||e.error==='service-not-allowed'){micOn=false;ui('麥克風沒有開放，請用下面的按鈕操作。')}};
+    rec.onend=function(){rec=null;if(!got&&state==='wait'&&micOn){var lim=(cont&&asked&&!waitQ)?3:25;if(++recTries<lim)setTimeout(startRec,250);else if(cont&&asked&&!waitQ){ui('沒聽到指令，接著念。');resume()}else ui('等太久了，麥克風先關掉。按 ▶ 繼續。')}else ui()};
+    try{rec.start();ui()}catch(_){}}
+
+  /* ---------- 播放列 ---------- */
+  function ensureBar(){if(bar)return;bar=document.createElement('div');bar.id='lisbar';
+    bar.innerHTML='<div class="lisst"><\/div><div class="lisbtns"><button data-a="prev">⏮<span>上一段<\/span><\/button><button data-a="go" class="lisgo">⏸<span>暫停<\/span><\/button><button data-a="sec">⏭<span>下一節<\/span><\/button><button data-a="mic" class="lismic">🎤<span>發問<\/span><\/button><button data-a="set">⚙<span>設定<\/span><\/button><button data-a="stop">✕<span>結束<\/span><\/button><\/div>'
+      +'<div class="lisset" hidden><button data-a="cont" class="liscont"><\/button><button data-a="qm" class="lisq"><\/button><button data-a="rate" class="lisrate"><\/button><button data-a="voice" class="lisvoice"><\/button><\/div>';
+    document.body.appendChild(bar);document.body.classList.add('listening');
+    bar.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var a=b.dataset.a;
+      if(a==='go'){if(busy()){clearGap();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];afterSpeak=null;state='wait';asked=true;stopRec();ui('已暫停。按 ▶ 從這段接著念。')}else resume()}
+      else if(a==='prev')play(cur-1);else if(a==='sec')nextSection();else if(a==='stop')stop();
+      else if(a==='mic'){if(busy()||(state==='wait'&&!rec))interrupt();else{stopRec();ui()}}
+      else if(a==='set'){var p=bar.querySelector('.lisset');p.hidden=!p.hidden;ui()}
+      else if(a==='cont'){cont=!cont;st('nutLisCont',cont?'1':'0');ui()}
+      else if(a==='qm'){qmode=qmode==='auto'?'wait':'auto';st('nutLisQ',qmode);ui()}
+      else if(a==='rate'){setRate(rate>=1.3?0.8:Math.round((rate+0.1)*10)/10);ui()}
+      else if(a==='voice'){var z=zhVoices();if(z.length<2){alert('這支手機只有一個中文聲音。可到手機「設定 → 文字轉語音」安裝其他中文（台灣）聲音。');return}
+        var i=0;z.forEach(function(x,j){if(voice&&x.name===voice.name)i=j});voice=z[(i+1)%z.length];voiceName=voice.name;st('nutLisVoice',voiceName);ui();speak0('你好，這是現在的聲音。')}})}
+  function ui(msg){if(!bar)return;var s=bar.querySelector('.lisst'),pos=segs.length?(cur+1)+'／'+segs.length:'';
+    bar.querySelector('.lisgo').innerHTML=busy()?'⏸<span>暫停<\/span>':'▶<span>繼續<\/span>';
+    var mic=bar.querySelector('.lismic');mic.classList.toggle('on',!!rec);mic.style.display=SR?'':'none';
+    bar.querySelector('.liscont').textContent=cont?'▶▶ 連續念':'⏯ 逐段停';
+    bar.querySelector('.lisq').textContent=qmode==='auto'?'題目：自動公布答案':'題目：等我作答';
+    bar.querySelector('.lisrate').textContent='速度 '+rate.toFixed(1)+'x';
+    bar.querySelector('.lisvoice').textContent='聲音：'+(voice?voice.name.replace(/Google|Microsoft|\(.*?\)|-.*$/g,'').trim().slice(0,10)||voice.name:'預設');
+    s.innerHTML=msg||(state==='speaking'?'🔊 '+pos+'　念讀中… 想說指令按 🎤':state==='card'?'🔊 '+pos:state==='wait'?(waitQ?'✋ 請點選答案，或按 🎤 說「選 A」「公布答案」':rec?'🎤 請說：繼續、重複、上一段、下一節、選 A…':'⏸ '+pos+'　已暫停'):'')}
+  function lockOn(){try{if(navigator.wakeLock&&!wake)navigator.wakeLock.request('screen').then(function(w){wake=w}).catch(function(){})}catch(_){}}
+  function stop(){lockOn=lockOn;try{wake&&wake.release()}catch(_){}wake=null;clearGap();state='off';stopRec();ss&&ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];waitQ=null;
+    document.querySelectorAll('.lisnow').forEach(function(x){x.classList.remove('lisnow')});if(bar){bar.remove();bar=null}document.body.classList.remove('listening')}
+  function start(){if(!ss||!window.SpeechSynthesisUtterance){alert('這個瀏覽器不支援朗讀。請點右上角「⋯」選「用預設瀏覽器開啟」，改用 Chrome 開啟。');return}
+    if(state!=='off'){stop();return}
+    pickVoice();pickEn();loadAud();segs=collect();
+    var i=-1;segs.some(function(s,j){if(s.el.getBoundingClientRect().top>=60&&s.el.offsetParent){i=j;return true}});if(i<0)i=0;
+    ensureBar();lockOn();var sv=null;try{sv=localStorage.getItem('nutLisPos'+CH_NO)}catch(_){}
+    var j=-1;if(sv)segs.some(function(s,k){if(s.sig===sv){j=k;return true}});
+    if(j>0&&window.scrollY<400){cur=j;state='card';ui('接著上次聽到的地方念。想從頭開始，按 🎤 說「從頭開始」。');speak('接著上次聽到的地方繼續。',function(){play(j)});return}
+    play(i)}
+  document.getElementById('lisBtn').addEventListener('click',start);
+  window.nutLis={start:start,stop:stop,on:function(){return state!=='off'},answered:answeredBy,speakExp:function(d,p){},_segs:function(){return segs},_cmd:command,_text:function(){return collect().map(function(s){return s.kind==='q'?qIntro(M[s.el.dataset.id])+qText(M[s.el.dataset.id])+' ‖ '+expText(M[s.el.dataset.id]):s.text})}};
+})();
+</script>
+</body></html>

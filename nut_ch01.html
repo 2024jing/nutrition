@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>營養學導讀｜第 1 章　營養科學</title><style>  :root{
+    --ink:#1f2937; --sub:#4b5563; --line:#e5e7eb; --bg:#fafaf9; --card:#ffffff;
+    --rose:#e11d48; --rose-bg:#fff1f2; --blue:#2563eb; --blue-bg:#eff6ff;
+    --amber:#b45309; --amber-bg:#fffbeb; --purple:#7c3aed; --purple-bg:#f5f3ff;
+    --teal:#0f766e; --teal-bg:#f0fdfa; --green:#15803d; --green-bg:#f0fdf4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.85;font-size:17px}
+  header{background:linear-gradient(135deg,#be123c,#7c3aed);color:#fff;padding:28px 18px 22px}
+  header .book{font-size:14px;opacity:.9}
+  header h1{margin:6px 0 4px;font-size:26px;line-height:1.35}
+  header .en{font-size:15px;opacity:.9}
+  main{max-width:820px;margin:0 auto;padding:0 14px 60px}
+  .note{background:var(--amber-bg);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;
+        font-size:15px;margin:18px 0;color:#78350f}
+  nav.toc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0}
+  nav.toc b{display:block;margin-bottom:6px}
+  nav.toc a{display:block;color:var(--blue);text-decoration:none;padding:3px 0}
+  nav.toc a.sub{padding-left:18px;font-size:15px;color:var(--sub)}
+  section.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:26px 0}
+  h2{font-size:22px;margin:0 0 4px;color:#9f1239}
+  h2 .no{display:inline-block;background:#9f1239;color:#fff;border-radius:6px;padding:0 8px;margin-right:6px;font-size:17px}
+  h2 + .en{color:var(--sub);font-size:14px;margin-bottom:10px}
+  h3{font-size:19px;margin:26px 0 6px;color:#1e3a8a;border-bottom:2px solid var(--blue-bg);padding-bottom:3px}
+  h4{font-size:17px;margin:18px 0 4px;color:#374151}
+  .oneline{background:var(--rose-bg);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-weight:600;color:#881337}
+  .oneline::before{content:"一句話先懂　";color:var(--rose);font-weight:700}
+  .think{background:var(--purple-bg);border-radius:10px;padding:10px 14px;margin:12px 0;color:#4c1d95;font-size:16px}
+  .think::before{content:"讀前先想　";font-weight:700;color:var(--purple)}
+  .eg{background:var(--teal-bg);border-left:4px solid var(--teal);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .eg b.t{color:var(--teal)}
+  .nut{background:var(--green-bg);border-left:4px solid var(--green);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .nut b.t{color:var(--green)}
+  .warn{background:#fef2f2;border-left:4px solid #dc2626;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .warn b.t{color:#b91c1c}
+  .en-term{color:var(--sub);font-size:.88em;font-style:normal}
+  .key{background:linear-gradient(transparent 60%,#fde68a 60%)}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px;background:#fff}
+  th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+  th{background:#f3f4f6}
+  .tblwrap{overflow-x:auto}
+  details.stop{border:1px dashed var(--purple);border-radius:10px;padding:8px 12px;margin:14px 0;background:#fff}
+  details.stop summary{cursor:pointer;color:var(--purple);font-weight:600}
+  details.stop summary::before{content:"停下來想一想："}
+  details.stop div{margin-top:8px;color:#374151}
+  .sum{background:#fef9c3;border-radius:10px;padding:10px 14px 4px;margin:18px 0 4px}
+  .sum b.t{color:#854d0e}
+  .sum ul{margin:6px 0 8px;padding-left:22px}
+  .terms{margin-top:14px}
+  .terms summary{cursor:pointer;font-weight:600;color:var(--blue)}
+  figure{margin:14px 0;text-align:center}
+  figure svg{max-width:100%;height:auto}
+  figcaption{font-size:14px;color:var(--sub);margin-top:4px}
+  ol.steps li, ul.dots li{margin:4px 0}
+  /* quiz */
+  .q{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0;background:#fff}
+  .q .qt{font-weight:600;margin-bottom:8px}
+  .q button{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 12px;border:1px solid #d1d5db;
+            border-radius:9px;background:#f9fafb;font-size:16px;font-family:inherit;cursor:pointer;color:var(--ink)}
+  .q button.ok{background:#dcfce7;border-color:#16a34a}
+  .q button.ng{background:#fee2e2;border-color:#dc2626}
+  .q .exp{display:none;margin-top:8px;padding:10px 12px;border-radius:9px;background:var(--blue-bg);font-size:15px}
+  .score{font-weight:700;text-align:center;margin:10px 0;color:#9f1239}
+  footer{text-align:center;color:var(--sub);font-size:13px;padding:20px}
+  .top{position:fixed;right:14px;bottom:16px;background:#9f1239;color:#fff;border-radius:50%;width:44px;height:44px;
+       display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:20px;box-shadow:0 2px 6px #0003}
+  /* 精簡／完整模式 */
+  .modebar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:8px 12px;
+           display:flex;gap:8px;justify-content:center;align-items:center;box-shadow:0 1px 4px #0001}
+  .modebar span{font-size:14px;color:var(--sub)}
+  .modebar button{border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:20px;padding:5px 14px;
+                  font-size:15px;font-family:inherit;cursor:pointer}
+  .modebar button.on{background:#9f1239;color:#fff}
+  .briefhint{display:none;background:var(--blue-bg);border-radius:8px;padding:8px 12px;font-size:14px;color:#1e3a8a;margin:14px 0}
+  body.brief .briefhint{display:block}
+  .core{display:none;background:#f8fafc;border-left:4px solid #94a3b8;border-radius:6px;padding:8px 12px;font-size:16px}
+  body.brief .core{display:block}
+  body.brief .sec.open .core{display:none}
+  body.brief .sec.det:not(.open) p:not(.core), body.brief .sec.det:not(.open) ul.dots, body.brief .sec.det:not(.open) ol.steps,
+  body.brief .sec.det:not(.open) .eg, body.brief .sec.det:not(.open) .nut, body.brief .sec.det:not(.open) .think,
+  body.brief .sec.det:not(.open) details.stop{display:none}
+  .secbtn{display:none;margin:4px 0 10px;border:1px dashed var(--blue);background:var(--blue-bg);color:var(--blue);
+          border-radius:8px;padding:6px 12px;font-size:14px;font-family:inherit;cursor:pointer}
+  body.brief .secbtn{display:inline-block}
+  figure.pic{background:#fff;border-radius:10px;cursor:zoom-in}
+  figure.pic svg{width:100%}
+  figure.pic figcaption{text-align:left;font-size:15px;color:#374151;padding:0 4px}
+  figure.zoom{overflow-x:auto;cursor:zoom-out}
+  figure.zoom svg{width:720px;max-width:none}
+  .pichint{font-size:13px;color:var(--sub);text-align:center;margin:-4px 0 8px}
+  @media (max-width:520px){ main{padding:0 6px 60px} section.sec{padding:14px 10px} }
+  [data-gl]{cursor:pointer}
+  .gl{border-bottom:2px dotted #2563eb;cursor:pointer}
+  .gl::after{content:"ⓘ";font-size:.7em;color:#2563eb;margin-left:2px;vertical-align:super;font-weight:normal}
+  #glsheet{position:fixed;inset:0;background:#0006;display:none;z-index:20;align-items:flex-end;justify-content:center}
+  #glsheet.show{display:flex}
+  .glbox{background:#fff;width:100%;max-width:640px;max-height:75vh;overflow-y:auto;border-radius:16px 16px 0 0;padding:18px 16px 24px;position:relative;font-size:16px;line-height:1.75}
+  .glx{position:absolute;right:10px;top:8px;border:none;background:#f3f4f6;border-radius:50%;width:34px;height:34px;font-size:16px;cursor:pointer}
+  .glt{font-weight:700;font-size:18px;color:#9f1239;margin:0 40px 10px 0}
+  .glrow{display:flex;gap:10px;margin:8px 0}
+  .gllab{flex:0 0 auto;font-size:13px;font-weight:700;border-radius:6px;padding:1px 7px;height:fit-content;margin-top:3px}
+  .l1{background:#eff6ff;color:#1d4ed8}.l2{background:#f0fdfa;color:#0f766e}.l3{background:#fffbeb;color:#b45309}
+  .l4{background:#fff1f2;color:#be123c}.l0{background:#fef3c7;color:#92400e}.l6{background:#ecfdf5;color:#047857}.l5{background:#f5f3ff;color:#6d28d9}
+  .lead{background:#fff7ed;border:2px solid #fb923c;border-radius:12px;padding:10px 14px;margin:10px 0 12px;font-size:16px;line-height:1.8}
+  .lead > div + div{margin-top:6px}
+  .lead .lt{display:inline-block;background:#ea580c;color:#fff;border-radius:6px;padding:0 8px;font-size:14px;font-weight:700;margin-right:6px}
+  .lead .lt2{background:#9a3412}
+  .path{margin:10px 0}
+  .path .step{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #fdba74;border-radius:10px;padding:8px 12px}
+  .path .sn{flex:0 0 auto;background:#9f1239;color:#fff;border-radius:6px;padding:0 8px;font-weight:700;margin-top:3px}
+  .path .sq{font-size:15px;color:#4b5563}
+  .path .arr{color:#c2410c;font-size:14px;padding:4px 0 4px 18px}
+  .chnav{display:flex;justify-content:space-between;gap:8px;margin:24px 0;font-size:15px}
+  .chnav a{color:#9f1239;text-decoration:none;border:1px solid #fecdd3;border-radius:10px;padding:8px 10px;background:#fff}
+/* 章節選單 */
+.modebar .chbtn{background:#9f1239;color:#fff}
+.chfab{position:fixed;right:14px;bottom:70px;background:#fff;color:#9f1239;border:2px solid #9f1239;border-radius:50%;width:44px;height:44px;font-size:20px;box-shadow:0 2px 6px #0003;z-index:6}
+#chsheet{position:fixed;inset:0;background:#0006;display:none;z-index:30;align-items:flex-end;justify-content:center}
+#chsheet.show{display:flex}
+#chsheet .box{background:#fff;width:100%;max-width:640px;max-height:80vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column}
+#chsheet .hd{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #eee}
+#chsheet .x{border:0;background:none;font-size:20px;width:44px;height:44px}
+#chsheet .tabs{display:flex;gap:8px;padding:10px 16px}
+#chsheet .tabs button{flex:1;border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:20px;padding:8px;font-size:15px}
+#chsheet .tabs button.on{background:#9f1239;color:#fff}
+#chsheet .pane{overflow-y:auto;padding:4px 16px 20px}
+#chsheet .pane a,#chsheet .pane span{display:block;padding:11px 4px;border-bottom:1px solid #f1f1f1;color:#1d4ed8;text-decoration:none;font-size:16px;cursor:pointer}
+#chsheet .pane a.sub{padding-left:20px;font-size:15px;color:#4b5563}
+#chsheet .pane .cur{color:#9f1239;font-weight:bold}
+#chsheet .pane .no{color:#9ca3af}
+.modebar button{white-space:nowrap}
+@media(max-width:480px){.modebar span{display:none}.modebar{gap:6px;padding:8px 8px}.modebar button{padding:5px 10px;font-size:14px}}
+  .bio{background:var(--purple-bg);border:1px solid #c4b5fd;border-radius:10px;padding:10px 14px;margin:14px 0}
+  .bio .bh{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .bio .bt{color:var(--purple);font-weight:700;font-size:15px}
+  .lv{display:inline-block;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;font-weight:600;margin:0 2px}
+  .lv.l1{background:#ccfbf1;color:#115e59}.lv.l2{background:#fde68a;color:#78350f}.lv.l3{background:#ddd6fe;color:#4c1d95}
+  .lv.l4{background:#bfdbfe;color:#1e3a8a}.lv.l5{background:#fecdd3;color:#881337}
+  .bio .pg{margin-left:auto;font-size:12px;color:var(--sub)}
+  .bio .b1{margin:6px 0 2px}
+  .bio summary{cursor:pointer;color:var(--purple);font-size:14px;padding:4px 0}
+  .bio .eq{background:#fff;border:1px dashed #a78bfa;border-radius:8px;padding:8px 10px;margin:8px 0;text-align:center;font-size:15px}
+  .bio .eq small{color:var(--sub);font-size:13px}
+  .bt2{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0;background:#fff}
+  .bt2 th{width:30%;text-align:left;vertical-align:top;background:#ede9fe;color:#4c1d95;padding:6px 8px;border:1px solid #ddd6fe;font-weight:600}
+  .bt2 td{padding:6px 8px;border:1px solid #ddd6fe;vertical-align:top}
+  .bex{background:var(--rose-bg);border-radius:8px;padding:6px 10px;font-size:14px;margin-top:6px}
+  .lvkey{font-size:14px}.bnote{font-size:13px;color:var(--sub)}
+  td.nw{white-space:nowrap;font-size:13px}
+  .lv{white-space:nowrap} #biosum td .lv{display:block;width:max-content;margin:2px 0}
+.modebar .srbtn{padding:5px 10px}
+.srfab{bottom:124px}
+.srbar{display:block;width:100%;margin:16px 0 4px;padding:12px 14px;border:2px solid #9f1239;border-radius:12px;background:#fff;color:#9f1239;font-size:16px;text-align:left}
+#srsheet{position:fixed;inset:0;background:#0006;display:none;z-index:30;align-items:flex-end;justify-content:center}
+#srsheet.show{display:flex}
+#srsheet .box{background:#fff;width:100%;max-width:640px;height:85vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column}
+#srsheet .hd{display:flex;gap:6px;align-items:center;padding:10px 12px;border-bottom:1px solid #eee}
+#srsheet input{flex:1;font-size:17px;padding:9px 12px;border:2px solid #9f1239;border-radius:10px;min-width:0}
+#srsheet .x{border:0;background:none;font-size:20px;width:44px;height:44px}
+#srsheet .flt{padding:8px 16px;font-size:14px;background:#fff7ed}
+#srsheet .flt button{border:1px solid #b45309;background:#fff;color:#b45309;border-radius:14px;padding:2px 10px;margin-left:6px}
+#srsheet .res{overflow-y:auto;padding:4px 14px 24px}
+#srsheet .tip{color:var(--sub);font-size:14px}
+#srsheet .grp{display:flex;justify-content:space-between;margin:14px 0 4px;font-weight:700;color:#9f1239;font-size:15px}
+#srsheet .grp span{font-weight:400;color:var(--sub);font-size:13px}
+#srsheet a{display:block;padding:9px 6px;border-bottom:1px solid #f1f1f1;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.6;cursor:pointer}
+#srsheet a small{display:block;color:#2563eb;font-size:12px}
+#srsheet a.more{display:none}
+#srsheet a.glr{color:#1d4ed8}
+#srsheet mark{background:#fde68a;padding:0 1px}
+#srsheet .mr{margin:6px 0;border:1px dashed #9ca3af;background:#fff;border-radius:10px;padding:6px 12px;font-size:14px;color:var(--sub)}
+mark.hit{background:#fde047;padding:0 2px;border-radius:3px}
+.hitblk{outline:3px solid #facc15;outline-offset:3px;border-radius:4px;transition:outline-color 1s}
+.backpill{position:fixed;left:12px;bottom:16px;z-index:25;display:none;align-items:center;background:#1d4ed8;border-radius:24px;box-shadow:0 2px 8px #0004}
+.backpill.show{display:flex}
+.backpill button{border:0;background:none;color:#fff;font-size:15px;padding:10px 6px 10px 14px}
+.backpill .bx{padding:10px 12px 10px 6px;opacity:.8}
+.glsr{display:block;width:100%;margin-top:10px;padding:10px;border:1px solid #2563eb;border-radius:10px;background:#eff6ff;color:#1d4ed8;font-size:15px}
+a.glch{color:#1d4ed8;text-decoration:underline;cursor:pointer}
+.n1{background:#dcfce7;color:#166534}.n2{background:#e0e7ff;color:#3730a3}.n3{background:#ede9fe;color:#5b21b6}
+.n4{background:#fae8ff;color:#86198f}.n5{background:#e0f2fe;color:#075985}.n6{background:#ffe4e6;color:#9f1239}
+.gltag{display:inline-block;font-size:12px;background:#166534;color:#fff;border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:middle}
+.n7{background:#fef9c3;color:#854d0e}
+/* 國考英文＋發音 */
+.gllab.n8{background:#e8eefc;color:#2b4a9a}
+.saybar{display:flex;flex-wrap:wrap;gap:6px}
+.say{display:inline-flex;align-items:baseline;gap:4px;border:1px solid #c9d6f5;background:#f5f8ff;color:#1d2f5e;border-radius:14px;padding:4px 10px;font:inherit;font-size:.92em;cursor:pointer;text-align:left}
+.say:active{background:#dde7ff}
+.say small{color:#5a6a8a;font-weight:400}
+.say .sayzh{color:#777}
+.sayi{font-size:.9em}
+@media (prefers-color-scheme:dark){.say{background:#1f2738;border-color:#34405a;color:#dbe5ff}.say small{color:#9fb0d0}.gllab.n8{background:#25314d;color:#bcd0ff}}
+#foxtip{position:fixed;left:12px;right:12px;bottom:18px;z-index:9999;background:#222;color:#fff;border-radius:12px;padding:12px 14px;font-size:.95em;line-height:1.6;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+/* 手機閱讀改善（2026-11-25） */
+.tblwrap{-webkit-overflow-scrolling:touch;position:relative}
+.tblwrap th,.tblwrap td{min-width:4.2em}
+.tblwrap th:first-child,.tblwrap td:first-child{min-width:7.5em}
+.tblhint{display:none;font-size:13px;color:var(--sub);text-align:right;margin:-6px 0 8px}
+.tblwrap.scroll + .tblhint{display:block}
+h3 .h3en{display:block;font-size:.66em;font-weight:500;color:var(--sub);margin-top:2px;line-height:1.35}
+.modebar .fzbtn{border-color:#64748b;color:#334155;padding-left:10px;padding-right:10px}
+body.fz-s main{zoom:.88} body.fz-l main{zoom:1.12}
+@media(max-width:600px){
+  .chfab{display:none}              /* 章節與搜尋都在上方工具列，手機不再浮在內文上 */
+  .top{width:38px;height:38px;right:10px;bottom:12px;opacity:.85}
+  .backpill{left:8px;bottom:12px;max-width:calc(100% - 70px)}
+  .backpill button{font-size:14px;padding:8px 4px 8px 12px}
+  .backpill .bx{padding:8px 10px 8px 4px}
+  .tblwrap table{font-size:14px}
+  .tblwrap th,.tblwrap td{padding:6px 6px}
+  h2{font-size:20px} h3{font-size:18px}
+  .modebar{overflow-x:auto;justify-content:flex-start;flex-wrap:nowrap}
+  .modebar button{flex:0 0 auto}
+}
+/* 手機字級統一與卡片式表格（2026-11-25 第二版） */
+@media(max-width:600px){
+  body{font-size:16px;line-height:1.75}
+  .core{font-size:15.5px}
+  table.tnum{font-size:13.5px}
+  table.tnum th,table.tnum td{min-width:3.2em}
+  table.tnum th:first-child,table.tnum td:first-child{min-width:6em}
+  .tblwrap.stackwrap{overflow:visible}
+  table.stack,table.stack tbody,table.stack thead,table.stack tr,table.stack td,table.stack th{display:block;width:auto;min-width:0!important}
+  table.stack{border:0;background:none;font-size:15px;margin:8px 0}
+  table.stack tr.thdr{display:none}
+  table.stack tr.tcap{background:none;border:0;padding:0;margin:4px 0 6px}
+  table.stack tr.tcap th{font-weight:700;color:#9f1239;padding:0}
+  table.stack tr:not(.thdr):not(.tcap){background:#fff;border:1px solid var(--line);border-left:4px solid #9f1239;border-radius:8px;margin:0 0 8px;padding:5px 10px;line-height:1.6}
+  table.stack td,table.stack th{border:0;padding:2px 0;text-align:left;background:none}
+  table.stack tr:not(.tcap)>:first-child{font-weight:700;color:#1e3a8a;font-size:15.5px;border-bottom:1px dashed var(--line);padding-bottom:3px;margin-bottom:2px}
+  table.stack td[data-label]:not(:first-child)::before{content:attr(data-label) "｜";font-size:13px;color:#9f1239;font-weight:700}
+  table.stack.two td[data-label]:not(:first-child)::before{display:none}
+}
+@media(max-width:600px){ table.stack td.sh,table.stack th.sh{display:inline-block;margin-right:16px} }
+/* 🎧 聽讀模式 */
+.modebar .lisbtn{border-color:#0f766e;color:#0f766e;font-weight:700}
+.lisnow{background:#fef9c3!important;outline:3px solid #facc15;outline-offset:3px;border-radius:6px;transition:background .2s}
+tr.lisnow td,tr.lisnow th{background:#fef9c3!important}
+#lisbar{position:fixed;left:0;right:0;bottom:0;z-index:9000;background:#0f172a;color:#fff;padding:8px 10px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+#lisbar .lisst{font-size:14px;line-height:1.5;min-height:21px;margin-bottom:6px;color:#e2e8f0}
+#lisbar .lisst b{color:#fde047}
+#lisbar .lisbtns{display:flex;gap:6px;justify-content:space-between}
+#lisbar button{flex:1 1 0;min-width:0;background:#1e293b;color:#fff;border:1px solid #334155;border-radius:10px;padding:6px 2px;font-size:18px;line-height:1.1;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+#lisbar button span{font-size:11.5px;color:#cbd5e1}
+#lisbar .lisgo{background:#0f766e;border-color:#14b8a6;flex:1.4 1 0}
+#lisbar .lismic.on{background:#b91c1c;border-color:#f87171;animation:lispulse 1.2s infinite}
+#lisbar .lismic.off{opacity:.45}
+#lisbar .lisrate{font-size:13px}
+@keyframes lispulse{50%{box-shadow:0 0 0 4px rgba(248,113,113,.35)}}
+body.listening{padding-bottom:120px}
+body.listening .top,body.listening .backpill,body.listening .chfab{display:none!important}
+.glsay{display:block;width:100%;margin:8px 0 0;padding:9px;border:1px solid #14b8a6;background:#f0fdfa;color:#0f766e;border-radius:10px;font:inherit;font-size:15px;cursor:pointer}
+#lisbar .lisset{display:flex;gap:6px;margin-top:6px}
+#lisbar .lisset[hidden]{display:none}
+#lisbar .lisset button{font-size:13px;padding:8px 4px;flex-direction:row;justify-content:center}
+#lisbar .lisset2{display:flex;margin-top:6px}
+#lisbar .lisset2 button{font-size:14px;padding:9px 4px;flex-direction:row;justify-content:center;background:#334155}
+#lisbar .lisset[hidden]+.lisset2{display:none}
+
+/* 生化導讀追加 */
+.core{display:block!important}.modebar,.briefhint,.secbtn{display:none!important}
+header .tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+header .tools button,header .tools a{border:0;background:rgba(255,255,255,.2);color:inherit;border-radius:14px;padding:3px 12px;font-size:14px;text-decoration:none}
+.sp{display:inline-block;border:0;background:none;padding:0 2px;margin:0 1px;font-size:.8em;line-height:1;vertical-align:1px;cursor:pointer;opacity:.7}
+.sp.play,.say.play{opacity:1;filter:drop-shadow(0 0 2px #2563eb)}
+i.en-term{cursor:default}
+.quiz{border-top:3px solid #9f1239;margin-top:22px;padding-top:4px}
+.qhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:#9f1239}
+.qhead .cnt{font-size:13px;color:#6b7280;font-weight:400}
+.qhead button{font-size:13px;border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:12px;padding:1px 10px}
+.qhead button.t{background:#9f1239;color:#fff}
+main .q,#tm .q{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:10px 12px;margin:10px 0}
+.q .lb{font-size:13px;color:#9f1239;font-weight:700}.q .tp{font-size:13px;color:#6b7280}.q .st{margin:4px 0 8px}
+.q .o{display:block;text-align:left;background:#f8fafc;border:1px solid #e5e7eb;border-radius:9px;padding:7px 10px;margin:6px 0;font-size:16px;cursor:pointer}
+.q .o b{color:#9f1239;margin-right:6px}.q .o.ok{background:#dcfce7;border-color:#16a34a}.q .o.no{background:#fee2e2;border-color:#dc2626}
+.q.done .o{cursor:default}
+.q .exp{border-top:1px dashed #d1d5db;margin-top:8px;padding-top:6px;font-size:15.5px}
+.q .exp ul{list-style:none;padding-left:2px;margin:6px 0}.q .exp li{margin:3px 0}
+.v{font-weight:700}.v.ok{color:#16a34a}.v.no{color:#dc2626}
+.fig{background:#f3f4f6;border-radius:8px;padding:6px 10px;font-size:14.5px;color:#4b5563;margin:4px 0 6px}
+.glz{background:#eff6ff;border-radius:8px;padding:6px 10px;margin-top:6px;font-size:14.5px}.glz b{color:#1d4ed8}
+#tm{position:fixed;inset:0;background:#fafaf9;z-index:25;overflow:auto;display:none}#tm.show{display:block}
+#tm .in{max-width:760px;margin:0 auto;padding:12px 14px 120px}
+#tm .top{position:sticky;top:0;background:#9f1239;color:#fff;margin:-12px -14px 12px;padding:8px 14px;display:flex;align-items:center;gap:8px;z-index:2}
+#tm .top b{flex:1}#tm .top button{background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:14px;padding:3px 12px;font-size:14px}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.pick button{border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:14px;padding:4px 12px;font-size:14.5px}
+.pick button.on{background:#9f1239;color:#fff}
+.go{display:block;width:100%;border:0;background:#9f1239;color:#fff;border-radius:12px;padding:10px;font-size:17px;margin:12px 0}.go.gray{background:#6b7280}
+.tprog{height:6px;background:#e5e7eb;border-radius:3px;margin:6px 0 10px;overflow:hidden}.tprog i{display:block;height:100%;background:#16a34a}
+.hist{width:100%;border-collapse:collapse;font-size:14px}.hist td{border-bottom:1px solid #e5e7eb;padding:4px 2px}
+.score{font-size:34px;font-weight:700;color:#9f1239;text-align:center;margin:10px 0 0}
+.redo2{font-size:13px;border:1px solid #6b7280;background:#fff;border-radius:12px;padding:2px 10px}
+.lead2{color:#4b5563}
+.chtest{display:block;width:100%;border:0;background:#9f1239;color:#fff;border-radius:12px;padding:10px;font-size:16px;margin:16px 0}
+.q button.sp,#tm .q button.sp{display:inline-block;width:auto;margin:0 1px;padding:0 2px;border:0;background:none;font-size:.8em;min-height:0}
+.lisfab{position:fixed;right:14px;bottom:18px;z-index:15;border:0;background:#9f1239;color:#fff;border-radius:24px;padding:10px 16px;font-size:16px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+body.listening .lisfab{display:none}
+
+/* 營養學導讀追加 */
+header{background:linear-gradient(135deg,#0f766e,#2563eb)}
+.tw{background:#ecfeff;border:1px solid #67e8f9;border-left:5px solid #0891b2;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+.tw b.t{color:#0e7490}
+.q .lb.self{color:#7c3aed}
+.chnav2{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:18px 0;font-size:15px}.chnav2 a{color:#0f766e;text-decoration:none;border:1px solid #99f6e4;border-radius:14px;padding:4px 12px;background:#f0fdfa}
+main .q .exp,#tm .q .exp{display:block}
+@media (prefers-color-scheme:dark){.tw{background:#083344;border-color:#155e75;color:#e0f2fe}}
+</style></head>
+<body id="top" data-ch="1">
+<header>
+  <div class="book">營養師國考・營養學導讀（依《透視營養學》12 版章節，數值用台灣標準）</div>
+  <h1>第 1 章　營養科學</h1>
+  <div class="en">Chapter 1 The Science of Nutrition</div>
+  <div class="tools"><button id="lisBtn">🎧 聽讀</button><button data-test="all">📝 本章測驗（13 題）</button><a href="#s0">目錄</a><a href="index.html">全部章節</a></div>
+</header>
+<main>
+<nav class="toc"><b>本章目錄</b><a href="#s0">本章地圖：營養學在學什麼？</a><a href="#s1">1.1 營養學概觀：營養素、植化素與動化素</a><a class="sub" href="#h11">六大類營養素</a><a class="sub" href="#h12">必需營養素怎麼判定</a><a class="sub" href="#h13">植化素與動化素</a><a class="sub" href="#h14">發酵食品</a><a href="#s2">1.2 能量的來源與利用</a><a class="sub" href="#h21">大卡與千焦耳</a><a class="sub" href="#h22">每公克提供多少熱量</a><a class="sub" href="#h23">算算看：一餐的熱量與三大營養素比例</a><a href="#s3">1.3 國人的飲食（書上是北美的飲食）</a><a class="sub" href="#h31">影響選擇食物的因素</a><a class="sub" href="#h32">國人飲食的問題在哪裡</a><a href="#s4">1.4 營養健康狀況與營養評估</a><a class="sub" href="#h41">營養狀況的三種結果</a><a class="sub" href="#h42">評估營養狀況：ABCDE</a><a class="sub" href="#h43">營養評估的限制</a><a class="sub" href="#h44">營養照護流程</a><a class="sub" href="#h45">遺傳與營養</a><a href="#s5">1.5 用科學研究決定營養需求</a><a class="sub" href="#h51">科學方法的步驟</a><a class="sub" href="#h52">動物實驗與人體實驗</a><a class="sub" href="#h53">研究設計的證據強弱</a><a href="#s6">1.6 評估營養宣稱與產品</a><a class="sub" href="#h61">怎麼判斷一則營養訊息</a><a class="sub" href="#h62">台灣的健康食品</a><a href="#s7">本章重點整理</a><a class="sub" href="#h71">讀完請自我檢查：我能不能……</a></nav>
+<div class="note">怎麼讀：先看「這節要說明什麼」和粉紅色「一句話先懂」，再往下讀；<span class="gl" data-gl="nutrient">藍色虛線</span>的名詞點一下會跳出小卡；英文旁的 🔊 可以聽發音；每節最後有國考題（111～115 年），選完才會出現解析。<br>本書是美國教科書的翻譯本，<b>數值一律改用台灣的標準</b>（國人膳食營養素參考攝取量第八版、國健署每日飲食指南）；和書上不同的地方用 🇹🇼 框標出來。</div>
+
+<section class="sec" id="s0">
+<h2>本章地圖：營養學在學什麼？</h2>
+<div class="en">Big picture — The Science of Nutrition</div>
+<div class="lead"><b>破題</b> 營養學問三件事：<span class="key">身體需要哪些東西（營養素）、每天要多少（建議量）、吃太少或太多會怎樣（缺乏與過量）。</span>這一章先把「營養素」分好類，學會算熱量，再看兩個工具：怎麼評估一個人的營養狀況、怎麼判斷一則營養訊息可不可信。後面 17 章都是把這些工具用在每一種營養素和每一個年齡層。</div>
+<figure class="pic"><svg viewBox="0 0 480 250" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<rect x="10" y="20" width="140" height="210" rx="14" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+<text x="80" y="48" font-size="16" font-weight="700" text-anchor="middle" fill="#92400e">吃進什麼</text>
+<text x="80" y="80" font-size="14" text-anchor="middle">食物</text><text x="80" y="102" font-size="13" text-anchor="middle" fill="#4b5563">裡面有</text>
+<text x="80" y="128" font-size="14" text-anchor="middle">營養素</text><text x="80" y="152" font-size="14" text-anchor="middle">植化素</text><text x="80" y="176" font-size="14" text-anchor="middle">能量（大卡）</text>
+<text x="80" y="210" font-size="13" text-anchor="middle" fill="#92400e">1.1　1.2</text>
+<rect x="170" y="20" width="140" height="210" rx="14" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="240" y="48" font-size="16" font-weight="700" text-anchor="middle" fill="#115e59">吃得夠不夠</text>
+<text x="240" y="80" font-size="14" text-anchor="middle">飲食習慣</text><text x="240" y="106" font-size="14" text-anchor="middle">營養評估</text><text x="240" y="132" font-size="14" text-anchor="middle">A 人體測量</text><text x="240" y="152" font-size="14" text-anchor="middle">B 生化 C 臨床</text><text x="240" y="172" font-size="14" text-anchor="middle">D 飲食 E 環境</text>
+<text x="240" y="210" font-size="13" text-anchor="middle" fill="#115e59">1.3　1.4</text>
+<rect x="330" y="20" width="140" height="210" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="400" y="48" font-size="16" font-weight="700" text-anchor="middle" fill="#1e40af">怎麼知道</text>
+<text x="400" y="80" font-size="14" text-anchor="middle">科學研究</text><text x="400" y="106" font-size="14" text-anchor="middle">觀察 → 假說</text><text x="400" y="128" font-size="14" text-anchor="middle">→ 實驗</text><text x="400" y="156" font-size="14" text-anchor="middle">判斷營養宣稱</text><text x="400" y="178" font-size="14" text-anchor="middle">健康食品</text>
+<text x="400" y="210" font-size="13" text-anchor="middle" fill="#1e40af">1.5　1.6</text>
+<path d="M150,125 L168,125" stroke="#374151" stroke-width="3"/><path d="M310,125 L328,125" stroke="#374151" stroke-width="3"/>
+</svg><figcaption>這一章分三塊：吃進什麼（營養素與熱量）→ 吃得夠不夠（飲食與營養評估）→ 怎麼知道（科學研究與營養宣稱）。</figcaption></figure>
+<div class="path">
+<div class="step"><span class="sn">1.1</span><div><b>營養學概觀</b><br><span class="sq">六大類營養素、必需營養素的判定、植化素與動化素、發酵食品。</span></div></div>
+<div class="arr">↓ 三大營養素都能「燒」出能量，各給多少？</div>
+<div class="step"><span class="sn">1.2</span><div><b>能量的來源與利用</b><br><span class="sq">大卡與千焦耳、每公克 4／4／9／7 大卡、算一餐的熱量和比例。</span></div></div>
+<div class="arr">↓ 知道食物裡有什麼了，國人實際上吃得怎麼樣？</div>
+<div class="step"><span class="sn">1.3</span><div><b>國人的飲食</b><br><span class="sq">影響選擇食物的因素、國人飲食的常見問題。</span></div></div>
+<div class="arr">↓ 那要怎麼判斷「一個人」吃得夠不夠？</div>
+<div class="step"><span class="sn">1.4</span><div><b>營養健康狀況與營養評估</b><br><span class="sq">營養不良的兩個方向、ABCDE 評估、營養照護流程、遺傳與營養。</span></div></div>
+<div class="arr">↓ 建議量和「某某食物有益健康」的說法，是怎麼來的？</div>
+<div class="step"><span class="sn">1.5</span><div><b>用科學研究決定營養需求</b><br><span class="sq">科學方法、動物與人體實驗、哪一種研究設計證據最強。</span></div></div>
+<div class="arr">↓ 學會看研究，就能判斷廣告和產品</div>
+<div class="step"><span class="sn">1.6</span><div><b>評估營養宣稱與產品</b><br><span class="sq">判斷營養訊息的方法、台灣的健康食品與安全評估四類。</span></div></div>
+</div>
+<div class="nut"><b class="t">考試怎麼考</b>：111～115 年營養學國考，屬於這一章的只有 <b>4 題</b>，集中在<b>植化素</b>（3 題）和<b>健康食品安全評估</b>（1 題）。熱量計算、營養評估、研究設計會在後面各章的題目裡一直用到，所以這一章是「工具章」。每節後面另外附了幾題<b>自編練習</b>（標「自編」，不是國考題）。</div>
+</section>
+
+<section class="sec" id="s1">
+<h2><span class="no">1.1</span>營養學概觀：營養素、植化素與動化素</h2>
+<div class="en">Nutrition Overview: Nutrients, Phytochemicals and Zoochemicals</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>食物裡的成分怎麼分類：六大類<b>營養素</b>、怎樣才算<b>必需</b>營養素，以及不算營養素、卻對健康有益的<b>植化素</b>和<b>動化素</b>。</div><div><span class="lt lt2">為什麼放第一節？</span>整本書就是照這個分類一章一章講下去（第 5～7 章三大營養素、第 12～15 章維生素與礦物質），先把地圖畫好。</div></div>
+<div class="oneline">營養素是身體需要、要靠食物提供的物質，分六大類；植化素是植物裡「不必需、但吃了有好處」的成分。</div>
+<div class="think">黃豆裡有蛋白質、脂肪，也有大豆異黃酮。前兩個不吃會生病，第三個不吃不會生病。這兩種東西有什麼不同？</div>
+
+<h3 id="h11">六大類營養素</h3>
+<p class="core">營養素分六類：醣類、脂質、蛋白質、維生素、礦物質、水。前三類能提供熱量，叫巨量營養素。</p>
+<p><b class="gl" data-gl="nutrient">營養素</b> <i class="en-term">nutrient</i> 是食物裡能讓身體<b>產生能量、建造組織、調節生理功能</b>的物質。六大類可以用兩種方式分組：</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>營養素</th><th>每天需要量</th><th>能不能提供熱量</th><th>主要工作</th></tr>
+<tr><td data-label="營養素"><b>醣類</b><br><i class="en-term">carbohydrate</i></td><td data-label="每天需要量">巨量（公克）</td><td data-label="能不能提供熱量">可以，4 大卡／公克</td><td data-label="主要工作">供應能量，特別是腦和紅血球</td></tr>
+<tr><td data-label="營養素"><b>脂質</b><br><i class="en-term">lipid</i></td><td data-label="每天需要量">巨量（公克）</td><td data-label="能不能提供熱量">可以，9 大卡／公克</td><td data-label="主要工作">儲存能量、細胞膜、荷爾蒙原料</td></tr>
+<tr><td data-label="營養素"><b>蛋白質</b><br><i class="en-term">protein</i></td><td data-label="每天需要量">巨量（公克）</td><td data-label="能不能提供熱量">可以，4 大卡／公克</td><td data-label="主要工作">建造與修補組織、酵素、抗體</td></tr>
+<tr><td data-label="營養素"><b>維生素</b><br><i class="en-term">vitamin</i></td><td data-label="每天需要量">微量（毫克、微克）</td><td data-label="能不能提供熱量">不能</td><td data-label="主要工作">調節代謝，很多是酵素的輔酶</td></tr>
+<tr><td data-label="營養素"><b>礦物質</b><br><i class="en-term">mineral</i></td><td data-label="每天需要量">微量（毫克、微克）</td><td data-label="能不能提供熱量">不能</td><td data-label="主要工作">骨骼結構、體液平衡、酵素輔因子</td></tr>
+<tr><td data-label="營養素"><b>水</b><br><i class="en-term">water</i></td><td data-label="每天需要量">最多（公升）</td><td data-label="能不能提供熱量">不能</td><td data-label="主要工作">溶劑、運送、調節體溫</td></tr>
+</table></div>
+<ul class="dots">
+<li><b class="gl" data-gl="macro">巨量營養素</b> <i class="en-term">macronutrient</i>：醣類、脂質、蛋白質（水的需要量也很大，有的書也算進來）。</li>
+<li><b>微量營養素</b> <i class="en-term">micronutrient</i>：維生素、礦物質，需要量以毫克或微克計。</li>
+<li><b>有機</b>（含碳）：醣類、脂質、蛋白質、維生素；<b>無機</b>：礦物質、水。</li>
+</ul>
+<div class="warn"><b class="t">易混淆</b>：<b>酒精</b>每公克提供 7 大卡，但它<b>不是營養素</b>，因為身體不需要它，也不能用它建造組織。<b>膳食纖維</b>屬於醣類，大部分不被人體酵素消化，但在大腸被細菌發酵後仍可提供少量能量。</div>
+
+<h3 id="h12">必需營養素怎麼判定</h3>
+<p class="core">必需營養素＝身體做不出來（或做不夠）、從飲食拿掉會出現缺乏症、補回來症狀就消失。</p>
+<p>「必需」<i class="en-term">essential</i> 的意思不是「重要」，而是「<b>一定要從食物拿</b>」。判斷方法是三步：</p>
+<ol class="steps">
+<li>從飲食中拿掉這個成分 → 出現特定的健康問題（<b>缺乏症</b>）。</li>
+<li>把它加回飲食 → 問題在不可逆的傷害發生之前消失。</li>
+<li>確認這個改善確實是因為補回了這個成分。</li>
+</ol>
+<p>人體需要的必需營養素大約 40 多種，例如 9 種必需胺基酸、亞麻油酸與次亞麻油酸、所有維生素、必需礦物質和水。</p>
+<div class="eg"><b class="t">例子</b>：維生素 C 不能自己合成，缺乏會得壞血病、補充後會好，所以是必需營養素。膽固醇身體會自己做，所以<b>不是</b>必需營養素。有些營養素平常自己做得夠，但在早產、生病時做不夠，叫「<b>條件式必需</b>」，例如受傷時的精胺酸（第 7 章）。</div>
+
+<h3 id="h13">植化素與動化素</h3>
+<p class="core">植化素是植物裡不屬於營養素、但可能降低慢性病風險的成分；動物性食物裡類似的成分叫動化素。</p>
+<p><b class="gl" data-gl="phyto">植化素</b> <i class="en-term">phytochemical</i>（phyto＝植物）不是必需營養素，缺了不會有缺乏症；但研究顯示它們有<b>抗氧化、抗發炎、調節荷爾蒙、誘導解毒酵素</b>等作用，可能降低心血管疾病和癌症風險。國考最常考「哪種成分在哪種食物」：</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>植化素</th><th>主要食物</th><th>作用重點</th></tr>
+<tr><td data-label="植化素"><b>類胡蘿蔔素</b><br><i class="en-term">carotenoids</i>：β-胡蘿蔔素、茄紅素、葉黃素</td><td data-label="主要食物">紅蘿蔔、番茄、深綠色蔬菜</td><td data-label="作用重點">抗氧化；葉黃素保護視網膜黃斑部（第 12 章）</td></tr>
+<tr><td data-label="植化素"><b>多酚類</b><br><i class="en-term">polyphenols</i>（其中最大宗是<b>類黃酮</b> <i class="en-term">flavonoids</i>）</td><td data-label="主要食物">茶（兒茶素）、洋蔥與蘋果（槲皮素 <i class="en-term">quercetin</i>）、莓果、咖啡（酚酸 <i class="en-term">phenolic acids</i>）</td><td data-label="作用重點">抗氧化、抗發炎；在食物裡多半和糖接在一起，吸收率低</td></tr>
+<tr><td data-label="植化素"><b>植物雌激素</b><br><i class="en-term">phytoestrogens</i>：異黃酮的<b>金雀異黃酮</b> <i class="en-term">genistein</i>、大豆苷元 <i class="en-term">daidzein</i></td><td data-label="主要食物"><b>黃豆與豆製品</b></td><td data-label="作用重點">結構像雌激素，可以和雌激素受體結合</td></tr>
+<tr><td data-label="植化素"><b>硫代葡萄糖苷</b><br><i class="en-term">glucosinolates</i> → 異硫氰酸酯 <i class="en-term">isothiocyanates</i>（如蘿蔔硫素 <i class="en-term">sulforaphane</i>）</td><td data-label="主要食物"><b>十字花科</b>：青花菜、高麗菜、芥藍</td><td data-label="作用重點">誘導第二相解毒酵素，研究最多的「抗癌」成分</td></tr>
+<tr><td data-label="植化素"><b>有機硫化物</b><br><i class="en-term">organosulfur compounds</i>：蒜素 <i class="en-term">allicin</i></td><td data-label="主要食物">大蒜、洋蔥、韭菜</td><td data-label="作用重點">抗菌、可能降血脂</td></tr>
+<tr><td data-label="植化素"><b>白藜蘆醇</b> <i class="en-term">resveratrol</i></td><td data-label="主要食物">葡萄皮、紅酒、花生</td><td data-label="作用重點">多酚類的一種，抗氧化</td></tr>
+<tr><td data-label="植化素"><b>薑黃素</b> <i class="en-term">curcumin</i></td><td data-label="主要食物">薑黃（咖哩）</td><td data-label="作用重點">抗發炎</td></tr>
+<tr><td data-label="植化素"><b>萜類</b> <i class="en-term">terpenes</i>：檸檬烯 <i class="en-term">limonene</i></td><td data-label="主要食物">柑橘類果皮</td><td data-label="作用重點">類胡蘿蔔素其實也屬於萜類</td></tr>
+<tr><td data-label="植化素"><b>植物固醇</b> <i class="en-term">phytosterols</i></td><td data-label="主要食物">植物油、堅果、全穀</td><td data-label="作用重點">在腸道和膽固醇競爭，降低膽固醇吸收（第 6 章）</td></tr>
+</table></div>
+<p><b class="gl" data-gl="zoo">動化素</b> <i class="en-term">zoochemical</i>（zoo＝動物）是動物性食物裡類似的成分，例如魚油裡的 ω-3 脂肪酸、乳製品和牛肉裡的共軛亞麻油酸（CLA）。</p>
+<div class="nut"><b class="t">營養連結</b>：植化素的好處主要來自「吃整個食物」的研究。做成高劑量補充劑不一定有同樣效果，有些還可能有害（例如吸菸者補充高劑量 β-胡蘿蔔素，肺癌風險反而上升，第 12 章）。所以建議是<b>多吃各種顏色的蔬菜水果</b>，而不是吃萃取物。</div>
+<div class="warn"><b class="t">易混淆</b>：多酚類在食物裡<b>大多和糖結合</b>（醣苷）或聚合成大分子，不是游離的，在小腸吸收率很低，很多要到大腸被細菌分解後才吸收。看到「以游離形式存在、能立即被有效吸收」就是錯的。</div>
+
+<h3 id="h14">發酵食品</h3>
+<p class="core">發酵是微生物分解食物中的醣類，產生酸、酒精或氣體；有些發酵食品含有活菌（益生菌）。</p>
+<p>優格、優酪乳、泡菜、味噌、納豆、紅麴、醬油、酒都是<b>發酵食品</b> <i class="en-term">fermented foods</i>。發酵可以延長保存、改變風味，有些還能提高營養（例如納豆含維生素 K₂、優格的乳糖已被部分分解，乳糖不耐的人比較能接受）。含有足量活菌、對健康有益的叫<b>益生菌</b> <i class="en-term">probiotics</i>；給益生菌吃的不消化成分（例如寡醣）叫<b>益生質</b> <i class="en-term">prebiotics</i>，第 4 章會再講。</p>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="1.1">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="112-2-4102-40"></div><div class="q" data-id="114-1-4102-50"></div><div class="q" data-id="114-2-4102-50"></div><div class="q" data-id="x01-1"></div></div></div>
+</section>
+
+<section class="sec" id="s2">
+<h2><span class="no">1.2</span>能量的來源與利用</h2>
+<div class="en">Energy Sources and Uses</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>熱量的單位（<b>大卡、千焦耳</b>）、三大營養素和酒精每公克提供多少熱量，以及怎麼算一份食物的熱量和三大營養素占總熱量的比例。</div><div><span class="lt lt2">為什麼放這裡？</span>營養標示、飲食計畫、減重題都要用這個算法；先學會「4、4、9、7」，後面的計算題才看得懂。</div></div>
+<div class="oneline">醣類和蛋白質每公克 4 大卡，脂肪 9 大卡，酒精 7 大卡；1 大卡 ＝ 4.184 千焦耳。</div>
+<div class="think">一湯匙油（約 5 公克）和一湯匙糖（約 5 公克）一樣重，哪一個熱量比較高？高多少？</div>
+
+<h3 id="h21">大卡與千焦耳</h3>
+<p class="core">營養學說的「卡路里」其實是大卡（kcal）；1 大卡 ＝ 1,000 小卡 ＝ 4.184 千焦耳。</p>
+<p>1 <b class="gl" data-gl="kcal">大卡</b> <i class="en-term">kilocalorie</i>（kcal）是讓 1 公斤水升高 1°C 需要的熱量。國際單位用<b>焦耳</b> <i class="en-term">joule</i>：國健署的 DRIs 總表也註明 1 大卡 ＝ 4.184 千焦耳（kJ）。食物包裝上寫的「熱量 200 大卡」，就是 200 kcal。</p>
+<div class="eg"><b class="t">換算</b>：1,200 大卡 × 4.184 ≈ 5,000 kJ。反過來，kJ ÷ 4.184 ＝ 大卡。</div>
+
+<h3 id="h22">每公克提供多少熱量</h3>
+<p class="core">醣類 4、蛋白質 4、脂肪 9、酒精 7（大卡／公克）；維生素、礦物質、水不提供熱量。</p>
+<figure class="pic"><svg viewBox="0 0 480 210" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<line x1="110" y1="20" x2="110" y2="190" stroke="#9ca3af"/>
+<text x="100" y="45" font-size="15" text-anchor="end">醣類</text><rect x="112" y="28" width="132" height="26" rx="5" fill="#fbbf24"/><text x="252" y="47" font-size="15" font-weight="700">4</text>
+<text x="100" y="85" font-size="15" text-anchor="end">蛋白質</text><rect x="112" y="68" width="132" height="26" rx="5" fill="#fb7185"/><text x="252" y="87" font-size="15" font-weight="700">4</text>
+<text x="100" y="125" font-size="15" text-anchor="end">脂肪</text><rect x="112" y="108" width="297" height="26" rx="5" fill="#a78bfa"/><text x="417" y="127" font-size="15" font-weight="700">9</text>
+<text x="100" y="165" font-size="15" text-anchor="end">酒精</text><rect x="112" y="148" width="231" height="26" rx="5" fill="#94a3b8"/><text x="351" y="167" font-size="15" font-weight="700">7</text>
+<text x="300" y="203" font-size="13" text-anchor="middle" fill="#4b5563">每公克提供的大卡（kcal/g）</text>
+</svg><figcaption>脂肪每公克的熱量是醣類和蛋白質的兩倍多；酒精介於中間，但不是營養素。</figcaption></figure>
+<p>這組數字叫 <b>Atwater 係數</b> <i class="en-term">Atwater factors</i>，是扣掉消化吸收損失後的「生理燃燒值」。用氧彈熱量計直接燒食物，測到的數值會比較高。</p>
+<p>身體把這些能量用在哪裡？大約是：維持生命的<b>基礎代謝</b>（最大宗）、<b>身體活動</b>、消化吸收食物的<b>食物產熱效應</b>。這部分在第 10 章詳細講。</p>
+
+<h3 id="h23">算算看：一餐的熱量與三大營養素比例</h3>
+<p class="core">熱量 ＝ 醣類 g×4 ＋ 蛋白質 g×4 ＋ 脂肪 g×9（＋酒精 g×7）；某營養素占熱量 % ＝ 它的大卡 ÷ 總大卡。</p>
+<div class="eg"><b class="t">算算看</b>：一個便當含醣類 90 g、蛋白質 25 g、脂肪 20 g。<br>醣類 90×4＝360 大卡；蛋白質 25×4＝100 大卡；脂肪 20×9＝180 大卡；合計 <b>640 大卡</b>。<br>醣類占 360÷640 ≈ 56%；蛋白質 100÷640 ≈ 16%；脂肪 180÷640 ≈ 28%。</div>
+<div class="tw"><b class="t">🇹🇼 台灣標準（和書上不同）</b><br>書上用美國的範圍（醣類 45～65%、脂肪 20～35%、蛋白質 10～35%）。台灣請記：<br>・<b>每日飲食指南</b>的規劃原則：醣類 <b>50～60%</b>、蛋白質 <b>10～20%</b>、脂質 <b>20～30%</b>。<br>・<b>DRIs 第八版</b>的 AMDR：醣類 50～65%、脂質 20～30%（DRIs 沒有訂蛋白質的 %）。<br>上面的便當三項都在每日飲食指南的範圍內。題目寫「依每日飲食指南」就用 50～60%；寫「依 DRIs」就用 50～65%。</div>
+<div class="quiz"><h3 class="qhead">本節練習 <span class="cnt"></span><button class="t" data-test="1.2">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="x01-2"></div><div class="q" data-id="x01-3"></div><div class="q" data-id="x01-4"></div></div></div>
+</section>
+
+<section class="sec" id="s3">
+<h2><span class="no">1.3</span>國人的飲食（書上是北美的飲食）</h2>
+<div class="en">What Influences Food Choices — and How Taiwanese Eat</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>人為什麼選這個食物不選那個，以及國人飲食最常見的問題。</div><div><span class="lt lt2">為什麼放這裡？</span>知道問題在哪，才知道營養評估（1.4）要看什麼、衛教要往哪裡改。</div></div>
+<div class="oneline">選食物不只看營養，還受口味、習慣、價格、方便、文化和情緒影響；國人的問題是外食多，鹽、糖、飽和脂肪吃太多，膳食纖維、鈣、維生素 D 吃不夠。</div>
+<div class="think">你今天的午餐為什麼選那一家？如果是因為「近、快、便宜」，那營養排第幾？</div>
+
+<h3 id="h31">影響選擇食物的因素</h3>
+<p class="core">口味是第一名，其次是方便、價格、習慣；另外還有文化、宗教、社交、情緒、健康觀念和廣告。</p>
+<ul class="dots">
+<li><b>生理</b>：飢餓、口味（天生喜歡甜和鹹、排斥苦）、健康狀況。</li>
+<li><b>習慣與方便</b>：上班族外食、時間不夠、附近有什麼。</li>
+<li><b>經濟</b>：價格、收入。</li>
+<li><b>社會文化</b>：家庭、宗教（素食、清真）、節慶（年菜、粽子）、同儕。</li>
+<li><b>心理</b>：壓力、無聊、心情不好就想吃甜的。</li>
+<li><b>資訊</b>：廣告、網路、營養標示、健康觀念。</li>
+</ul>
+
+<h3 id="h32">國人飲食的問題在哪裡</h3>
+<p class="core">國人外食比例高，鹽、糖、飽和脂肪和熱量偏多；膳食纖維、鈣、維生素 D 普遍不足。</p>
+<p>書上這一段是美國人的飲食調查。台灣對應的資料是國健署的<b>國民營養健康調查</b>。衛福部的說明指出，國人外食比例偏高，普遍面臨<b>鹽、糖、飽和脂肪與熱量攝取過多</b>的問題；國健署也把<b>膳食纖維、鈣、維生素 D</b> 列為國人普遍缺乏、需要加強的營養素。</p>
+<div class="tw"><b class="t">🇹🇼 書上 vs 台灣</b><br>・美國的國民健康目標叫 Healthy People；台灣看國健署的國民營養健康調查、國民飲食指標和每日飲食指南。<br>・美國的飲食建議是 MyPlate 和 Dietary Guidelines for Americans；台灣是<b>每日飲食指南</b>（六大類食物）和「<b>我的餐盤</b>」（第 2 章）。</div>
+</section>
+
+<section class="sec" id="s4">
+<h2><span class="no">1.4</span>營養健康狀況與營養評估</h2>
+<div class="en">Nutritional Health Status and Assessment</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>營養狀況可能有哪幾種結果、怎麼用 <b>ABCDE</b> 評估一個人、評估的限制，以及營養師工作時用的<b>營養照護流程</b>。</div><div><span class="lt lt2">為什麼放這裡？</span>前三節講「應該吃什麼、實際吃什麼」，這一節講怎麼檢查「吃了之後身體狀況如何」。這也是「營養評估」這門課的入門。</div></div>
+<div class="oneline">營養不良包含「不足」和「過量」兩個方向；評估要把人體測量、生化、臨床、飲食、環境五方面的資料合起來看。</div>
+<div class="think">一個人看起來很胖，有沒有可能同時缺鐵、缺鈣？</div>
+
+<h3 id="h41">營養狀況的三種結果</h3>
+<p class="core">理想營養、營養不足、營養過量；後兩者都叫營養不良（malnutrition）。</p>
+<ul class="dots">
+<li><b>理想營養</b> <i class="en-term">desirable nutrition</i>：組織裡的營養素足夠，還有一些儲存，可以應付壓力。</li>
+<li><b>營養不足</b> <i class="en-term">undernutrition</i>：攝取低於需要。過程是 <b>儲存量先用完 → 血液、組織裡的濃度和酵素活性改變（生化改變）→ 最後才出現臨床症狀</b>。症狀還沒出現的階段叫<b>次臨床</b> <i class="en-term">subclinical</i>缺乏。</li>
+<li><b>營養過量</b> <i class="en-term">overnutrition</i>：吃太多熱量（肥胖），或長期吃太多某種營養素（例如補充劑過量造成中毒）。</li>
+</ul>
+<div class="warn"><b class="t">易混淆</b>：<b>營養不良</b> <i class="en-term">malnutrition</i> 包括不足和過量兩個方向，不只是「吃不夠」。肥胖的人也可能同時缺乏微量營養素。</div>
+
+<h3 id="h42">評估營養狀況：ABCDE</h3>
+<p class="core">A 人體測量、B 生化檢驗、C 臨床檢查、D 飲食評估、E 環境（社會經濟）評估。</p>
+<figure class="pic"><svg viewBox="0 0 480 230" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<circle cx="240" cy="118" r="44" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/><text x="240" y="114" font-size="15" text-anchor="middle" font-weight="700" fill="#9f1239">營養</text><text x="240" y="134" font-size="15" text-anchor="middle" font-weight="700" fill="#9f1239">狀況</text>
+<rect x="20" y="14" width="150" height="60" rx="10" fill="#fffbeb" stroke="#b45309"/><text x="95" y="38" font-size="15" text-anchor="middle" font-weight="700">A 人體測量</text><text x="95" y="60" font-size="13" text-anchor="middle">身高、體重、腰圍</text>
+<rect x="310" y="14" width="150" height="60" rx="10" fill="#eff6ff" stroke="#2563eb"/><text x="385" y="38" font-size="15" text-anchor="middle" font-weight="700">B 生化</text><text x="385" y="60" font-size="13" text-anchor="middle">血液、尿液檢驗</text>
+<rect x="20" y="160" width="150" height="60" rx="10" fill="#f0fdf4" stroke="#15803d"/><text x="95" y="184" font-size="15" text-anchor="middle" font-weight="700">C 臨床</text><text x="95" y="206" font-size="13" text-anchor="middle">病史、皮膚、眼、指甲</text>
+<rect x="310" y="160" width="150" height="60" rx="10" fill="#f5f3ff" stroke="#7c3aed"/><text x="385" y="184" font-size="15" text-anchor="middle" font-weight="700">D 飲食</text><text x="385" y="206" font-size="13" text-anchor="middle">24 小時回憶、頻率問卷</text>
+<rect x="175" y="186" width="130" height="40" rx="10" fill="#f0fdfa" stroke="#0f766e"/><text x="240" y="211" font-size="14" text-anchor="middle" font-weight="700">E 環境、經濟</text>
+<path d="M170,60 L200,90 M310,60 L280,90 M170,175 L200,150 M310,175 L280,150 M240,162 L240,186" stroke="#6b7280" stroke-width="2"/>
+</svg><figcaption>五種資料合起來看，才能判斷營養狀況；單看一項容易誤判。</figcaption></figure>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>評估</th><th>看什麼</th><th>例子</th></tr>
+<tr><td data-label="評估"><b>A 人體測量</b><br><i class="en-term">anthropometric</i></td><td data-label="看什麼">身體的大小和組成</td><td data-label="例子">身高、體重、BMI、腰圍、皮脂厚度、上臂圍</td></tr>
+<tr><td data-label="評估"><b>B 生化</b><br><i class="en-term">biochemical</i></td><td data-label="看什麼">血液、尿液裡的營養素或代謝物</td><td data-label="例子">血紅素、血清白蛋白、血糖、血脂</td></tr>
+<tr><td data-label="評估"><b>C 臨床</b><br><i class="en-term">clinical</i></td><td data-label="看什麼">病史和身體檢查看得到的徵象</td><td data-label="例子">牙齦出血、皮膚乾燥、指甲凹陷</td></tr>
+<tr><td data-label="評估"><b>D 飲食</b><br><i class="en-term">dietary</i></td><td data-label="看什麼">平常吃了什麼、吃多少</td><td data-label="例子">24 小時飲食回憶、飲食紀錄、食物頻率問卷（FFQ）</td></tr>
+<tr><td data-label="評估"><b>E 環境</b><br><i class="en-term">environmental</i></td><td data-label="看什麼">影響飲食的生活條件</td><td data-label="例子">收入、教育、獨居、能不能自己買菜煮飯</td></tr>
+</table></div>
+<div class="tw"><b class="t">🇹🇼 台灣標準</b>：評估 BMI 和腰圍時用國健署的切點：BMI ≥ 24 過重、≥ 27 肥胖；腰圍男性 ≥ 90 公分、女性 ≥ 80 公分是腹部肥胖。書上的美國切點是 25 和 30，不要背錯（第 10 章）。</div>
+
+<h3 id="h43">營養評估的限制</h3>
+<p class="core">缺乏症狀出現得慢、而且不專一；所以要多種資料一起看，並追蹤變化。</p>
+<ul class="dots">
+<li><b>症狀出現得晚</b>：要等儲存量用完才看得出來，例如缺鈣多年才發現骨質疏鬆。</li>
+<li><b>症狀不專一</b>：疲倦、貧血可能是缺鐵，也可能是缺葉酸、B12，或是疾病造成的。</li>
+<li><b>飲食評估有誤差</b>：記不清楚、低報吃的量、份量估不準。</li>
+</ul>
+
+<h3 id="h44">營養照護流程</h3>
+<p class="core">營養師照顧一個人的四個步驟：評估 → 診斷 → 介入 → 監測與評值，然後再回到評估。</p>
+<figure class="pic"><svg viewBox="0 0 480 200" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="nc" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#0f766e"/></marker></defs>
+<rect x="10" y="70" width="100" height="56" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/><text x="60" y="96" font-size="15" text-anchor="middle" font-weight="700">① 評估</text><text x="60" y="116" font-size="12" text-anchor="middle">收集 ABCDE</text>
+<rect x="130" y="70" width="100" height="56" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/><text x="180" y="96" font-size="15" text-anchor="middle" font-weight="700">② 診斷</text><text x="180" y="116" font-size="12" text-anchor="middle">PES 敘述</text>
+<rect x="250" y="70" width="100" height="56" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/><text x="300" y="96" font-size="15" text-anchor="middle" font-weight="700">③ 介入</text><text x="300" y="116" font-size="12" text-anchor="middle">飲食計畫、衛教</text>
+<rect x="370" y="70" width="100" height="56" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/><text x="420" y="92" font-size="15" text-anchor="middle" font-weight="700">④ 監測</text><text x="420" y="112" font-size="15" text-anchor="middle" font-weight="700">與評值</text>
+<path d="M110,98 L128,98 M230,98 L248,98 M350,98 L368,98" stroke="#0f766e" stroke-width="2.5" marker-end="url(#nc)"/>
+<path d="M420,128 C420,180 60,180 60,130" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#nc)"/>
+<text x="240" y="194" font-size="13" text-anchor="middle" fill="#115e59">沒有達到目標 → 回到評估，修正計畫</text>
+<text x="240" y="28" font-size="13" text-anchor="middle" fill="#4b5563">英文縮寫 ADIME：Assessment、Diagnosis、</text><text x="240" y="48" font-size="13" text-anchor="middle" fill="#4b5563">Intervention、Monitoring and Evaluation</text>
+</svg><figcaption>營養照護流程是一個循環：做完介入要追蹤，沒效就重新評估。</figcaption></figure>
+<p>營養照護流程 <i class="en-term">Nutrition Care Process</i> 的<b>營養診斷</b>常用 <b>PES</b> 格式寫：<b>P</b> 問題（例如「熱量攝取過多」）、<b>E</b> 原因（例如「常喝含糖飲料」）、<b>S</b> 症狀與徵象（例如「一年體重增加 5 公斤」）。這部分在營養評估、膳食療養課會詳細練習。</p>
+
+<h3 id="h45">遺傳與營養</h3>
+<p class="core">基因會影響一個人對營養素的需要和對飲食的反應；家族病史可以幫忙找出高風險的人。</p>
+<p>有些疾病和基因關係很大，例如<b>苯酮尿症</b>（缺少代謝苯丙胺酸的酵素，第 9 章）、家族性高膽固醇血症。研究基因和營養之間關係的學問叫<b>營養基因體學</b> <i class="en-term">nutrigenomics</i>。實際做法上，整理三代的<b>家族病史</b>（書上叫「基因家譜」），就能看出自己是不是心血管疾病、糖尿病、癌症的高風險者，提早調整飲食。</p>
+<div class="quiz"><h3 class="qhead">本節練習 <span class="cnt"></span><button class="t" data-test="1.4">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="x01-5"></div><div class="q" data-id="x01-6"></div></div></div>
+</section>
+
+<section class="sec" id="s5">
+<h2><span class="no">1.5</span>用科學研究決定營養需求</h2>
+<div class="en">Using Scientific Research to Determine Nutritional Needs</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>營養學的知識是怎麼來的：<b>科學方法</b>的步驟、動物實驗和人體實驗各能證明什麼、哪一種<b>研究設計</b>的證據最強。</div><div><span class="lt lt2">為什麼放這裡？</span>DRIs 的建議量、「某某食物降低癌症風險」的說法，都來自研究。下一節要判斷營養宣稱，就要先會看研究。</div></div>
+<div class="oneline">觀察到的「相關」不等於「因果」；要證明因果，最強的是隨機分派、雙盲、有對照組的臨床試驗。</div>
+<div class="think">調查發現「常喝咖啡的人比較少得某種病」。可以直接說「喝咖啡能預防這種病」嗎？</div>
+
+<h3 id="h51">科學方法的步驟</h3>
+<p class="core">觀察現象 → 提出假說 → 設計實驗驗證 → 分析結果 → 同儕審查、發表 → 其他人重複驗證。</p>
+<ol class="steps">
+<li><b>觀察</b>：例如發現某地區的人很少得心臟病。</li>
+<li><b>提出假說</b> <i class="en-term">hypothesis</i>：例如「他們吃很多魚，魚油可能保護心臟」。</li>
+<li><b>做實驗</b>驗證假說。</li>
+<li><b>分析結果</b>：支持或推翻假說。</li>
+<li><b>同儕審查</b> <i class="en-term">peer review</i>：投稿到期刊，由其他專家審查後才發表。</li>
+<li><b>重複驗證</b>：不同團隊做出一樣的結果，才會慢慢變成<b>理論</b>，被放進建議量或飲食指南。</li>
+</ol>
+
+<h3 id="h52">動物實驗與人體實驗</h3>
+<p class="core">動物實驗可以做人身上不能做的研究，但結果不一定能直接套到人；人體研究分成「觀察」和「介入」兩大類。</p>
+<ul class="dots">
+<li><b>動物實驗</b>：可以控制飲食、給很高的劑量、解剖看組織；但動物的代謝和人不同（例如大鼠自己會做維生素 C，人不會）。</li>
+<li><b>流行病學研究</b> <i class="en-term">epidemiology</i>（觀察性）：觀察族群的飲食和疾病，找出<b>相關</b>。
+  <ul class="dots"><li><b>病例對照研究</b> <i class="en-term">case-control study</i>：找一群有病的人和一群沒病的人，回頭比較過去的飲食。</li>
+  <li><b>世代研究</b> <i class="en-term">cohort study</i>：先記錄一大群健康的人的飲食，往後追蹤多年，看誰得病。</li></ul></li>
+<li><b>介入研究</b> <i class="en-term">intervention study</i>（實驗性）：研究者主動給一組人某種飲食或補充劑，另一組當<b>對照組</b> <i class="en-term">control group</i>，比較結果，可以推論<b>因果</b>。</li>
+</ul>
+<div class="eg"><b class="t">雙盲與安慰劑</b>：<b>隨機分派</b> <i class="en-term">randomized</i> 讓兩組的人條件相近；對照組吃外觀一樣、但沒有有效成分的<b>安慰劑</b> <i class="en-term">placebo</i>，排除「以為自己吃了有效的東西就覺得變好」的<b>安慰劑效應</b>；<b>雙盲</b> <i class="en-term">double-blind</i> 是受試者和研究人員都不知道誰在哪一組，避免主觀影響。</div>
+
+<h3 id="h53">研究設計的證據強弱</h3>
+<p class="core">個案報告、動物與細胞實驗 ＜ 病例對照 ＜ 世代研究 ＜ 隨機分派雙盲對照試驗 ＜ 整合多個試驗的系統性回顧與統合分析。</p>
+<figure class="pic"><svg viewBox="0 0 480 230" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<path d="M240,12 L300,62 L180,62 Z" fill="#15803d"/><text x="240" y="54" font-size="12" text-anchor="middle" fill="#fff" font-weight="700">統合分析</text>
+<path d="M178,64 L302,64 L350,104 L130,104 Z" fill="#22c55e"/><text x="240" y="90" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">隨機分派雙盲對照試驗</text>
+<path d="M128,106 L352,106 L400,146 L80,146 Z" fill="#86efac"/><text x="240" y="132" font-size="14" text-anchor="middle" font-weight="700">世代研究</text>
+<path d="M78,148 L402,148 L440,182 L40,182 Z" fill="#bbf7d0"/><text x="240" y="171" font-size="14" text-anchor="middle" font-weight="700">病例對照研究</text>
+<path d="M38,184 L442,184 L470,218 L10,218 Z" fill="#dcfce7"/><text x="240" y="206" font-size="14" text-anchor="middle">個案報告、動物與細胞實驗、專家意見</text>
+<text x="472" y="30" font-size="13" text-anchor="end" fill="#15803d">證據越強 ↑</text>
+</svg><figcaption>越上面證據越強。觀察性研究（世代、病例對照）只能說「有相關」，介入試驗才能說「有因果」。</figcaption></figure>
+<div class="warn"><b class="t">易混淆</b>：<b>相關不等於因果</b>。喝咖啡的人比較少得某病，可能是因為喝咖啡的人剛好比較常運動。要證明因果，要做介入試驗。</div>
+<div class="quiz"><h3 class="qhead">本節練習 <span class="cnt"></span><button class="t" data-test="1.5">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="x01-7"></div><div class="q" data-id="x01-8"></div></div></div>
+</section>
+
+<section class="sec" id="s6">
+<h2><span class="no">1.6</span>評估營養宣稱與產品</h2>
+<div class="en">Evaluating Nutrition Claims and Products</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>怎麼判斷一則營養訊息或一個產品的說法可不可信，以及台灣的<b>健康食品</b>制度和<b>安全評估四類</b>。</div><div><span class="lt lt2">為什麼放這裡？</span>1.5 學會看研究的強弱，這一節就用來檢驗廣告。國考考的是台灣的健康食品法規，書上講的是美國的補充劑制度，要換成台灣的。</div></div>
+<div class="oneline">台灣的健康食品要經過衛福部審查，有「小綠人」標章；安全評估依原料分四類，類別越後面要做的毒性試驗越多，致癌性試驗只有第四類要做。</div>
+<div class="think">「吃了三天就瘦五公斤」「醫生都不告訴你的祕方」，這種說法哪裡不對勁？</div>
+
+<h3 id="h61">怎麼判斷一則營養訊息</h3>
+<p class="core">看是誰說的、根據什麼研究、有沒有同儕審查、是不是在賣東西、是不是好得不像真的。</p>
+<ul class="dots">
+<li><b>來源</b>：說話的人有沒有專業資格（營養師、醫師）？還是賣產品的人？</li>
+<li><b>證據</b>：有沒有人體研究？是一個小研究，還是很多研究的共識？</li>
+<li><b>說法</b>：保證快速見效、一種食物治百病、只用見證不用數據、說「醫生都不告訴你」的，都要小心。</li>
+<li><b>對照基本原則</b>：均衡、適量、多樣化的飲食，比單一「神奇食物」可靠。</li>
+</ul>
+
+<h3 id="h62">台灣的健康食品</h3>
+<p class="core">健康食品依《健康食品管理法》審查，要證明安全和保健功效；安全評估依原料分四類。</p>
+<p>在台灣，一般食品不能宣稱醫療效能；想宣稱保健功效（例如「調節血脂」），必須申請<b>健康食品</b>認證，通過後才能使用「<b>小綠人</b>」標章。健康食品的<b>安全評估</b>依原料是不是傳統食用、怎麼加工，分成四類：</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>類別</th><th>什麼產品</th><th>要做的安全評估試驗</th></tr>
+<tr><td data-label="類別"><b>第一類</b></td><td data-label="什麼產品">原料是傳統食用，而且用一般加工食品的形式吃；或已有完整毒理文獻和長期食用紀錄</td><td data-label="要做的安全評估試驗"><b>免做</b>安全評估試驗</td></tr>
+<tr><td data-label="類別"><b>第二類</b></td><td data-label="什麼產品">原料是傳統食用，但產品不是一般加工方式（例如做成膠囊、濃縮萃取）</td><td data-label="要做的安全評估試驗">基因毒性、<b>28 天</b>餵食毒性</td></tr>
+<tr><td data-label="類別"><b>第三類</b></td><td data-label="什麼產品">原料<b>不是</b>傳統食用</td><td data-label="要做的安全評估試驗">基因毒性、<b>90 天</b>餵食毒性、致畸胎</td></tr>
+<tr><td data-label="類別"><b>第四類</b></td><td data-label="什麼產品">原料不是傳統食用，<b>而且含有致癌物的類似物</b></td><td data-label="要做的安全評估試驗">基因毒性、90 天餵食毒性、致畸胎、<b>致癌性</b>、繁殖</td></tr>
+</table></div>
+<div class="eg"><b class="t">記法</b>：一類免做；二類「基因＋28 天」；三類升級成「90 天」並加「致畸胎」；四類再加「致癌、繁殖」。<b>致癌性試驗只有第四類要做</b>。</div>
+<div class="tw"><b class="t">🇹🇼 書上 vs 台灣</b>：書上講的是美國的膳食補充劑（上市前不必經過 FDA 核准）和美國的健康宣稱。國考考的是台灣衛福部的<b>健康食品</b>制度，以上表為準。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="1.6">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="113-2-4102-50"></div><div class="q" data-id="x01-9"></div></div></div>
+</section>
+
+<section class="sec" id="s7">
+<h2>本章重點整理</h2>
+<div class="sum"><b class="t">必背</b><ul>
+<li>六大類營養素：醣類、脂質、蛋白質、維生素、礦物質、水；前三類是巨量營養素，提供熱量。</li>
+<li>必需營養素：身體做不出來（或做不夠）、拿掉會缺乏、補回會恢復；膽固醇不是必需營養素。</li>
+<li>熱量：醣類 4、蛋白質 4、脂肪 9、酒精 7 大卡／公克；酒精不是營養素；1 大卡 ＝ 4.184 kJ。</li>
+<li>🇹🇼 每日飲食指南：醣類 50～60%、蛋白質 10～20%、脂質 20～30%；DRIs 醣類 AMDR 50～65%。</li>
+<li>植化素：金雀異黃酮（黃豆）是植物雌激素；硫代葡萄糖苷（十字花科）抗癌；多酚以類黃酮最多，在食物裡多和糖結合、吸收率低。</li>
+<li>營養評估 ABCDE；缺乏的順序：儲存用完 → 生化改變 → 臨床症狀。營養照護流程：評估 → 診斷 → 介入 → 監測與評值。</li>
+<li>研究：相關不等於因果；隨機分派雙盲對照試驗可推論因果。</li>
+<li>🇹🇼 健康食品安全評估：一類免做；二類基因毒性＋28 天；三類基因毒性＋90 天＋致畸胎；四類再加致癌性、繁殖。</li>
+</ul></div>
+<h3 id="h71">讀完請自我檢查：我能不能……</h3>
+<ul class="dots">
+<li>說出六大類營養素，並分出哪些提供熱量？</li>
+<li>用 4、4、9、7 算出一份食物的熱量和三大營養素比例？</li>
+<li>說出 3 種植化素和它們的食物來源？</li>
+<li>說出 ABCDE 各代表什麼，並各舉一個例子？</li>
+<li>說明為什麼流行病學研究不能證明因果？</li>
+<li>說出健康食品安全評估四類各要做哪些試驗？</li>
+</ul>
+</section>
+
+<button class="chtest" data-test="all">📝 做本章測驗（13 題，可選範圍、記錄成績）</button>
+<nav class="chnav2"><span></span><a href="index.html">全部章節</a><a href="nut_ch02.html">第 2 章 健康飲食的工具 →</a></nav><footer>本章依《透視營養學》（Wardlaw's Perspectives in Nutrition 12/e，藝軒）第 1 章的架構整理，用自己的話說明；數值改用台灣標準：衛福部國民健康署「國人膳食營養素參考攝取量」第八版總表（111 年）、每日飲食指南；健康食品安全評估依食藥署「健康食品安全評估方法」。國考題與答案來自考選部試題及標準答案。標「自編」的是練習題，不是國考題。</footer>
+
+</main>
+<button class="lisfab" onclick="document.getElementById('lisBtn').click()" aria-label="從這裡開始聽讀">🎧 從這裡聽</button>
+<script>var CH_NO="01",CH_TITLE="第 1 章",D=[{"id": "112-2-4102-40", "s": "1.1", "l": "112-2 第 40 題", "t": "植物雌激素", "q": "下列何者普遍存於豆類或豆類製品中，且扮演植物雌激素的角色？", "o": ["genistein", "quercetin", "terpenes", "phenolic acids"], "a": "A", "e": "金雀異黃酮（genistein）是黃豆裡的異黃酮，結構和雌激素很像，可以和雌激素受體結合，所以叫植物雌激素。黃豆和豆製品（豆腐、豆漿、味噌）是主要來源。", "x": ["A ✓ 金雀異黃酮：黃豆的異黃酮，植物雌激素", "B ✕ 槲皮素：類黃酮，洋蔥、蘋果、茶", "C ✕ 萜類：柑橘果皮的檸檬烯等", "D ✕ 酚酸：咖啡的綠原酸等"], "w": "", "g": [["genistein", "金雀異黃酮"], ["quercetin", "槲皮素"], ["terpenes", "萜類"], ["phenolic acids", "酚酸"]]}, {"id": "114-1-4102-50", "s": "1.1", "l": "114-1 第 50 題", "t": "十字花科的抗癌成分", "q": "十字花科蔬菜被認為具有抗癌的作用，主要與其含有的何種成分有關？", "o": ["resveratrol", "glucosinolates", "curcumin", "phytosterol"], "a": "B", "e": "十字花科蔬菜（青花菜、高麗菜、芥藍）含硫代葡萄糖苷，切碎或咀嚼時被芥子酶分解成異硫氰酸酯（例如蘿蔔硫素），可以誘導身體的第二相解毒酵素，是研究最多的抗癌成分。", "x": ["A ✕ 白藜蘆醇：葡萄皮、紅酒", "B ✓ 硫代葡萄糖苷：十字花科", "C ✕ 薑黃素：薑黃", "D ✕ 植物固醇：植物油、堅果，降膽固醇"], "w": "", "g": [["resveratrol", "白藜蘆醇"], ["glucosinolates", "硫代葡萄糖苷"], ["curcumin", "薑黃素"], ["phytosterol", "植物固醇"]]}, {"id": "114-2-4102-50", "s": "1.1", "l": "114-2 第 50 題", "t": "多酚類的吸收", "q": "有關多酚物質（polyphenols）的敘述，下列何者錯誤？", "o": ["包含許多種類，其中flavonoid占最大的比例", "綠茶或紅茶內的主要活性組成分，皆屬於多酚類", "其具有降低心血管疾病及癌症發生的作用，這可能與其抗氧化及抗發炎活性有關", "在食物內主要以游離的形式存在，可在胃腸道立即被有效的吸收"], "a": "D", "e": "多酚類在食物裡大多和糖接在一起（醣苷），或是聚合成大分子，不是游離的形式；在小腸的吸收率很低，很多要到大腸被細菌分解後才吸收。所以 D「以游離形式存在、可立即被有效吸收」是錯的。", "x": ["A ✕ 正確：類黃酮是多酚中最大的一類", "B ✕ 正確：綠茶的兒茶素、紅茶的茶黃素都是多酚", "C ✕ 正確：可能和抗氧化、抗發炎有關", "D ✓ 錯誤：多為結合態，吸收率低"], "w": "", "g": [["flavonoid", "類黃酮"]]}, {"id": "x01-1", "s": "1.1", "l": "自編練習", "t": "必需營養素", "q": "下列何者不是必需營養素？", "o": ["維生素 C", "亞麻油酸（linoleic acid）", "膽固醇（cholesterol）", "離胺酸（lysine）"], "a": "C", "e": "必需營養素是身體做不出來或做不夠、一定要從食物拿的。膽固醇肝臟可以自己合成，所以不是必需營養素。人不能合成維生素 C；亞麻油酸是必需脂肪酸；離胺酸是必需胺基酸。", "x": ["A ✕ 人不能合成，是必需", "B ✕ 必需脂肪酸", "C ✓ 肝臟會自己做", "D ✕ 必需胺基酸"], "w": "", "g": [["linoleic acid", "亞麻油酸"], ["cholesterol", "膽固醇"], ["lysine", "離胺酸"]]}, {"id": "x01-2", "s": "1.2", "l": "自編練習", "t": "熱量計算", "q": "一份點心含醣類 30 公克、蛋白質 10 公克、脂肪 10 公克，約提供多少大卡？", "o": ["200", "250", "290", "340"], "a": "B", "e": "30×4＋10×4＋10×9＝120＋40＋90＝250 大卡。", "x": ["A ✕", "B ✓ 250 大卡", "C ✕", "D ✕"], "w": "", "g": []}, {"id": "x01-3", "s": "1.2", "l": "自編練習", "t": "不提供熱量的營養素", "q": "下列何者不能提供熱量？", "o": ["酒精", "蛋白質", "維生素 C", "醣類"], "a": "C", "e": "醣類、蛋白質各 4 大卡／公克；酒精 7 大卡／公克（但不是營養素）。維生素、礦物質和水都不提供熱量。", "x": ["A ✕ 7 大卡／公克", "B ✕ 4 大卡／公克", "C ✓ 維生素不提供熱量", "D ✕ 4 大卡／公克"], "w": "", "g": []}, {"id": "x01-4", "s": "1.2", "l": "自編練習", "t": "三大營養素占熱量比例", "q": "一天吃 2,000 大卡，其中脂肪 80 公克，脂肪約占總熱量的多少？是否符合國人 DRIs 脂質 AMDR？", "o": ["16%，太低", "28%，符合", "36%，超過", "40%，超過"], "a": "C", "e": "80×9＝720 大卡；720÷2,000＝36%。國人 DRIs 第八版脂質 AMDR 是 20～30%，36% 超過。（書上美國的範圍是 20～35%，台灣比較嚴。）", "x": ["A ✕ 算錯：用了 4 大卡", "B ✕", "C ✓ 36%，超過 30%", "D ✕"], "w": "", "g": [["AMDR", "巨量營養素可接受範圍"], ["DRIs", "膳食營養素參考攝取量"]]}, {"id": "x01-5", "s": "1.4", "l": "自編練習", "t": "營養評估 ABCDE", "q": "測量上臂圍與三頭肌皮脂厚度，屬於營養評估的哪一類？", "o": ["人體測量（anthropometric）", "生化（biochemical）", "臨床（clinical）", "飲食（dietary）"], "a": "A", "e": "身高、體重、腰圍、上臂圍、皮脂厚度都是量身體大小與組成，屬於人體測量。生化是血液、尿液檢驗；臨床是病史與身體徵象；飲食是吃了什麼。", "x": ["A ✓ 人體測量", "B ✕ 血液、尿液檢驗", "C ✕ 病史、身體徵象", "D ✕ 飲食回憶、紀錄"], "w": "", "g": [["anthropometric", "人體測量"], ["biochemical", "生化"], ["clinical", "臨床"], ["dietary", "飲食"]]}, {"id": "x01-6", "s": "1.4", "l": "自編練習", "t": "營養缺乏的順序", "q": "營養素攝取長期不足時，最先發生的是下列何者？", "o": ["出現臨床症狀", "血液中濃度或酵素活性改變", "體內儲存量減少", "組織結構受損"], "a": "C", "e": "順序是：儲存量先用完 → 血液、組織的濃度和酵素活性改變（生化改變，次臨床期）→ 最後才出現臨床症狀。所以單看症狀，常常發現得太晚。", "x": ["A ✕ 最後才出現", "B ✕ 第二步", "C ✓ 先動用儲存", "D ✕ 在症狀階段"], "w": "", "g": []}, {"id": "x01-7", "s": "1.5", "l": "自編練習", "t": "研究設計與因果", "q": "要證明「補充某營養素可以降低某疾病」的因果關係，下列何種研究設計證據最強？", "o": ["病例對照研究", "世代研究", "隨機分派雙盲安慰劑對照試驗", "動物實驗"], "a": "C", "e": "病例對照和世代研究是觀察性研究，只能看出相關。隨機分派讓兩組條件相近、安慰劑和雙盲排除心理與主觀影響，才能推論因果。動物實驗不一定能套用到人。", "x": ["A ✕ 觀察性，只有相關", "B ✕ 觀察性，只有相關", "C ✓ 可推論因果", "D ✕ 不一定適用於人"], "w": "", "g": []}, {"id": "x01-8", "s": "1.5", "l": "自編練習", "t": "雙盲", "q": "臨床試驗中的「雙盲（double-blind）」是指什麼？", "o": ["受試者與研究人員都不知道誰在哪一組", "兩組都吃安慰劑", "只有受試者不知道自己在哪一組", "實驗重複做兩次"], "a": "A", "e": "雙盲是受試者和執行研究的人都不知道分組，避免期待心理和研究者的主觀影響結果。只有受試者不知道叫單盲。", "x": ["A ✓", "B ✕ 只有對照組吃安慰劑", "C ✕ 這是單盲", "D ✕"], "w": "", "g": [["double-blind", "雙盲"]]}, {"id": "113-2-4102-50", "s": "1.6", "l": "113-2 第 50 題", "t": "健康食品安全評估分類", "q": "申請健康食品認證，如屬第三類非傳統食用食品，可以不用進行下列何種安全性評估？", "o": ["90日餵食試驗", "基因毒性試驗", "致畸試驗", "致癌性試驗"], "a": "D", "e": "依食藥署「健康食品安全評估方法」，第三類（原料非傳統食用）要做基因毒性、90 天餵食毒性、致畸胎試驗；致癌性試驗只有第四類（非傳統食用且含致癌物類似物）才要做。", "x": ["A ✕ 第三類要做 90 天餵食", "B ✕ 第三類要做基因毒性", "C ✕ 第三類要做致畸胎", "D ✓ 致癌性試驗只有第四類要做"], "w": "", "g": []}, {"id": "x01-9", "s": "1.6", "l": "自編練習", "t": "健康食品安全評估分類", "q": "健康食品原料為傳統食用，但做成膠囊等非一般加工形式，屬於安全評估第幾類？需做哪些試驗？", "o": ["第一類，免做試驗", "第二類，基因毒性與 28 天餵食毒性", "第三類，基因毒性、90 天餵食毒性與致畸胎", "第四類，另加致癌性與繁殖試驗"], "a": "B", "e": "原料是傳統食用、但不是一般加工食品形式 → 第二類，要做基因毒性和 28 天餵食毒性試驗。", "x": ["A ✕ 第一類要用一般加工形式", "B ✓", "C ✕ 第三類是原料非傳統食用", "D ✕ 第四類還含致癌物類似物"], "w": "", "g": []}];
+var GL={"nutrient": {"t": "營養素 nutrient", "d": "食物裡身體需要的成分：能產生能量、建造組織、調節生理功能。", "f": "分六類：醣類、脂質、蛋白質、維生素、礦物質、水。", "e": "米飯裡的澱粉、魚肉裡的蛋白質、蔬菜裡的維生素 C。", "m": "「醣脂蛋、維礦水」六個字。", "en": "nutrient|營養素;essential nutrient|必需營養素"}, "macro": {"t": "巨量營養素 macronutrient", "d": "每天需要好幾公克以上的營養素。", "f": "醣類、脂質、蛋白質，能提供熱量。", "e": "一碗飯約含 60 公克醣類。", "n": "macro＝大；micro＝小。", "en": "macronutrient|巨量營養素;micronutrient|微量營養素"}, "phyto": {"t": "植化素 phytochemical", "d": "植物裡不屬於營養素、但可能對健康有益的化學成分。", "f": "抗氧化、抗發炎、調節荷爾蒙、誘導解毒酵素。", "e": "番茄的茄紅素、黃豆的異黃酮、青花菜的硫代葡萄糖苷。", "n": "phyto 是希臘文「植物」。", "m": "缺了不會有缺乏症，所以不是必需營養素。", "en": "phytochemical|植化素;phytoestrogen|植物雌激素;glucosinolates|硫代葡萄糖苷;polyphenols|多酚類"}, "zoo": {"t": "動化素 zoochemical", "d": "動物性食物裡、類似植化素的有益成分。", "e": "魚油的 ω-3 脂肪酸、乳製品的共軛亞麻油酸（CLA）。", "n": "zoo 是希臘文「動物」。", "en": "zoochemical|動化素"}, "kcal": {"t": "大卡 kilocalorie（kcal）", "d": "熱量的單位：讓 1 公斤水升高 1°C 的熱量。", "f": "食物標示上的「大卡」就是 kcal。", "e": "1 大卡 ＝ 4.184 千焦耳（kJ）。", "m": "醣 4、蛋白 4、脂肪 9、酒精 7。", "en": "kilocalorie|大卡;kilojoule|千焦耳"}};
+var IDX={"abcde": "2ecdde3959", "adime": "a27da86673", "amdr": "16fdc4a429", "amdr 50": "932b6f0f05", "assessment": "29a9929895", "atwater": "be621b4e8b", "atwater factors": "72a57b89bb", "bmi": "2c31b3cd52", "big picture": "e5e6084ff9", "cla": "5f7c86228b", "dris": "e66cbde2ef", "diagnosis": "523223d6c6", "dietary guidelines for americans": "439d448a30", "energy sources and uses": "5416c60315", "evaluating nutrition claims and products": "864f9a96f9", "fda": "274c68ab49", "ffq": "2c1318686f", "healthy people": "99c95457da", "intervention": "c143a24309", "monitoring and evaluation": "414b5a7f85", "myplate": "7c85277e5e", "nutrition care process": "07b37795fb", "nutrition overview: nutrients, phytochemicals and zoochemicals": "6f79c2eeea", "nutritional health status and assessment": "2e12161040", "pes": "a6af64e497", "the science of nutrition": "7620490d98", "using scientific research to determine nutritional needs": "258b37e1ff", "wardlaw's perspectives in nutrition 12/e": "0966ec06c0", "what influences food choices": "479f6d9e34", "allicin": "1ac54e6637", "and how taiwanese eat": "ce2d094985", "anthropometric": "5253e55c8a", "biochemical": "846e2bd742", "carbohydrate": "70e6ae09fa", "carotenoids": "631d9660d9", "case-control study": "d98cfde26a", "cholesterol": "6b2aa5ed34", "clinical": "f1f3954646", "cohort study": "66efaaae45", "control group": "388d5c23eb", "curcumin": "f6a40f8549", "daidzein": "c61672e59b", "desirable nutrition": "8febd46fcd", "dietary": "1432e81036", "double-blind": "d63efc0cd4", "environmental": "3bbfdace1e", "epidemiology": "5e0d9fac06", "essential": "47027e2750", "essential nutrient": "cec7e2e0f7", "fermented foods": "b2022f6bbc", "flavonoid": "6a1b43c517", "flavonoids": "8de3588802", "genistein": "dcef3a7ae4", "glucosinolates": "149295a105", "hypothesis": "dddf81e9a2", "intervention study": "3f82ad18d5", "isothiocyanates": "31fb94f062", "joule": "a0a4e31137", "kj": "1675c2746b", "kcal": "7bf6fc1d56", "kcal/g": "8c2cd5b389", "kilocalorie": "caf8043752", "kilojoule": "a2d69b9cf8", "limonene": "5bcd02e661", "linoleic acid": "6f5d040603", "lipid": "347bdaddcc", "lysine": "183c564fc4", "macro": "eb320f0c2b", "macronutrient": "e87ecba091", "malnutrition": "081538f986", "micro": "1c21d9b192", "micronutrient": "a3ea94a174", "mineral": "08b4b82c5e", "nutrient": "4254f9e671", "nutrigenomics": "e42b35e8c2", "organosulfur compounds": "655cc908d5", "overnutrition": "b41db9e529", "peer review": "93d5e3f410", "phenolic acids": "b23cae05f0", "phyto": "55a88f14bd", "phytochemical": "e7055a4a17", "phytoestrogen": "25cfcada15", "phytoestrogens": "bbdbf1c505", "phytosterol": "ee3083fe92", "phytosterols": "14b872c376", "placebo": "6b6693d75a", "polyphenols": "7e97a11467", "prebiotics": "96596e612b", "probiotics": "0c961694ff", "protein": "6e6941c17e", "quercetin": "ee4c1293b0", "randomized": "268331366c", "resveratrol": "81b744a593", "subclinical": "bc64bdd338", "sulforaphane": "1ef5981c6d", "terpenes": "be92f86bbb", "undernutrition": "ea240adb68", "vitamin": "b34c018582", "vs": "f4842dcb68", "water": "9460370bb0", "zoo": "d2cbe65f53", "zoochemical": "c280884747"};
+var SECN={"1.1": "營養學概觀", "1.2": "能量的來源與利用", "1.4": "營養評估", "1.5": "科學研究", "1.6": "營養宣稱與健康食品"};
+/* 營養學導讀（沿用生化導讀引擎）：名詞小卡、英文發音、每節國考題（作答＋紀錄）、本章測驗 */
+var L='ABCD',M={};D.forEach(function(d){M[d.id]=d});
+var KEY='nut-'+CH_NO,S={},W={},H=[];
+try{S=JSON.parse(localStorage.getItem(KEY)||'{}');W=JSON.parse(localStorage.getItem(KEY+'-last')||'{}');H=JSON.parse(localStorage.getItem(KEY+'-tests')||'[]')}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));localStorage.setItem(KEY+'-last',JSON.stringify(W));localStorage.setItem(KEY+'-tests',JSON.stringify(H))}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+/* ---------- 英文發音（預錄音檔，第一次用時才下載） ---------- */
+var RUN=/[A-Za-zα-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*(?:\s[A-Za-z0-9α-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*)*/g;
+function trimRun(w){return w.replace(/^[\s,.:\/\-]+|[\s,.:\/\-]+$/g,'')}
+function enw(s){s=String(s);var out='',last=0;s.replace(RUN,function(m,i){var w=trimRun(m),j=i+m.indexOf(w),k=IDX[w.toLowerCase()];
+  if(!k||!w)return m;out+=esc(s.slice(last,j+w.length))+'<button class="sp" data-k="'+k+'" aria-label="發音">🔊<\/button>';last=j+w.length;return m});return out+esc(s.slice(last))}
+var audState=0,audWait=[],curA=null;
+function loadAud(cb){if(window.NUT_AUD&&NUT_AUD[CH_NO])return cb&&cb();if(cb)audWait.push(cb);if(audState)return;audState=1;var sc=document.createElement('script');sc.src='nut_aud_'+CH_NO+'.js';
+  sc.onload=function(){var w=audWait;audWait=[];w.forEach(function(f){f()})};sc.onerror=function(){audState=0;var w=audWait;audWait=[];w.forEach(function(f){f(true)})};document.head.appendChild(sc)}
+function playKey(k,btn,done){loadAud(function(){var A=window.NUT_AUD&&NUT_AUD[CH_NO],b=A&&A[k];
+  if(!b){var w=String(k).indexOf('tts:')===0?k.slice(4):'';if(w&&btn&&window.speechSynthesis){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(w);u.lang='en-US';var vv=speechSynthesis.getVoices().filter(function(x){return /^en[-_]US/i.test(x.lang)});if(vv.length)u.voice=vv[0];btn.classList.add('play');u.onend=u.onerror=function(){btn.classList.remove('play');if(done)done()};speechSynthesis.speak(u)}catch(e){if(done)done()}return}if(done)done();return}try{if(curA)curA.pause()}catch(e){}var a=new Audio('data:audio/mpeg;base64,'+b);curA=a;if(btn)btn.classList.add('play');
+  var fin=function(){if(btn)btn.classList.remove('play');if(done){var d=done;done=null;d()}};a.onended=a.onerror=fin;var p=a.play();if(p&&p.catch)p.catch(fin)})}
+/* 內文的 <i class="en-term"> 和 名詞小卡英文：加上 🔊 */
+function addSay(root){(root||document).querySelectorAll('i.en-term').forEach(function(el){if(el.dataset.done)return;el.dataset.done=1;el.innerHTML=enw(el.textContent)})}
+
+/* ---------- 名詞小卡 ---------- */
+var sheet=document.createElement('div');sheet.id='glsheet';sheet.innerHTML='<div class="glbox"><button class="glx" aria-label="關閉">✕<\/button><div class="glin"><\/div><\/div>';document.body.appendChild(sheet);
+var GLAB=[['d','白話','n1'],['w','在哪裡','n2'],['f','做什麼','n3'],['e','例子','n4'],['n','名稱由來','n5'],['m','記法','n7']];
+function openGl(id){var g=GL[id];if(!g)return;var h='<div class="glt">'+esc(g.t)+'<\/div>';
+  GLAB.forEach(function(x){if(g[x[0]])h+='<div class="glrow"><span class="gllab '+x[2]+'">'+x[1]+'<\/span><div>'+enw(g[x[0]])+'<\/div><\/div>'});
+  if(g.en){h+='<div class="glrow"><span class="gllab n8">國考英文<\/span><div class="saybar">'+g.en.split(';').map(function(p){var a=p.split('|'),k=IDX[a[0].toLowerCase()];
+    return '<button class="say"'+(k?' data-k="'+k+'"':'')+'>'+esc(a[0])+(k?' 🔊':'')+' <small class="sayzh">'+esc(a[1]||'')+'<\/small><\/button>'}).join('')+'<\/div><\/div>'}
+  sheet.querySelector('.glin').innerHTML=h;sheet.classList.add('show');sheet.dataset.id=id}
+function closeGl(){sheet.classList.remove('show')}
+
+/* ---------- 每節國考題 ---------- */
+function expHtml(d,p){var ok=d.a.indexOf(p)>=0;
+  return '<div class="exp"><div class="v '+(ok?'ok':'no')+'">'+(ok?'答對了':'答錯了，正確答案是 '+d.a.split('').join('、'))+'<\/div><p>'+enw(d.e)+'<\/p><ul>'+d.x.map(function(s){return '<li>'+enw(s)+'<\/li>'}).join('')+'<\/ul>'
+   +(d.g&&d.g.length?'<div class="glz"><b>英文中譯<\/b>：'+d.g.map(function(g){return enw(g[0])+' ＝ '+esc(g[1])}).join('；')+'<\/div>':'')
+   +(d.w?'<div class="warn">註：'+enw(d.w)+'<\/div>':'')+'<\/div>'}
+function qHtml(d,p){var h='<div class="lb'+(/^自編/.test(d.l)?' self':'')+'">'+esc(d.l)+'<\/div><div class="tp">考點：'+esc(d.t)+'<\/div><div class="st">'+enw(d.q)+'<\/div>'+(d.fig?'<div class="fig">附圖說明（原卷是圖，改寫成文字）：'+enw(d.fig)+'<\/div>':'');
+  d.o.forEach(function(o,i){var c='';if(p!==undefined){if(d.a.indexOf(L[i])>=0)c=' ok';else if(L[i]===p)c=' no'}h+='<div class="o'+c+'" role="button" tabindex="0" data-i="'+i+'"><b>'+L[i]+'<\/b>'+enw(o)+'<\/div>'});
+  if(p!==undefined)h+=expHtml(d,p);return h}
+function draw(el){var d=M[el.dataset.id],p=S[d.id];el.innerHTML=qHtml(d,p);el.classList.toggle('done',p!==undefined);el.classList.toggle('wrong',W[d.id]===false)}
+function secCount(){document.querySelectorAll('.qs').forEach(function(box){var qs=box.querySelectorAll('.q'),n=0,c=0;qs.forEach(function(q){var p=S[q.dataset.id];if(p!==undefined){n++;if(M[q.dataset.id].a.indexOf(p)>=0)c++}});
+  var t=box.parentElement.querySelector('.qhead .cnt');if(t)t.textContent=n?'已做 '+n+'／'+qs.length+'，答對 '+c:'共 '+qs.length+' 題'})}
+function answer(el,i){var id=el.dataset.id;if(S[id]!==undefined)return;var d=M[id];S[id]=L[i];W[id]=d.a.indexOf(L[i])>=0;save();draw(el);secCount();if(window.nutLis)nutLis.answered(el)}
+document.querySelectorAll('main .q').forEach(draw);secCount();addSay();
+
+document.addEventListener('click',function(e){
+  var sp=e.target.closest('.sp,.say[data-k]');if(sp){e.preventDefault();e.stopPropagation();playKey(sp.dataset.k,sp);return}
+  var g=e.target.closest('[data-gl]');if(g&&!e.target.closest('#tm')){e.preventDefault();openGl(g.dataset.gl);return}
+  if(e.target.closest('.glx')||e.target===sheet){closeGl();return}
+  var o=e.target.closest('main .q .o');if(o){answer(o.closest('.q'),+o.dataset.i);return}
+  var r=e.target.closest('.redo');if(r){r.closest('.quiz').querySelectorAll('.q').forEach(function(el){delete S[el.dataset.id];draw(el)});save();secCount();return}
+  var tb=e.target.closest('[data-test]');if(tb){Test.open(tb.dataset.test);return}
+},true);
+
+/* ---------- 📝 本章測驗 ---------- */
+var Test=(function(){var box=document.createElement('div');box.id='tm';box.innerHTML='<div class="in"><\/div>';document.body.appendChild(box);var inn=box.firstChild,cfg={r:'all',n:10},list=[],k=0,ans={};
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+  function pool(){var r=cfg.r;return D.filter(function(d){if(r==='all')return true;if(r==='wrong')return W[d.id]===false;if(r==='todo')return S[d.id]===undefined;return d.s===r})}
+  function rname(r){if(r==='all')return '本章全部';if(r==='wrong')return '答錯過的';if(r==='todo')return '還沒做過的';return r+' '+(SECN[r]||'')}
+  function top(t){return '<div class="top"><b>'+t+'<\/b><button data-x="close">✕ 關閉<\/button><\/div>'}
+  function setup(){var h=top('📝 '+CH_TITLE+' 測驗')+'<p class="lead2">一題一題作答，答錯會馬上看到說明；做完會記錄分數。<\/p><h4>範圍<\/h4><div class="pick" data-g="r">';
+    [['all','本章全部'],['wrong','只考答錯過的'],['todo','還沒做過的']].forEach(function(x){h+='<button data-v="'+x[0]+'"'+(cfg.r===x[0]?' class="on"':'')+'>'+x[1]+'<\/button>'});
+    h+='<\/div><div class="pick" data-g="r">';Object.keys(SECN).forEach(function(s){h+='<button data-v="'+s+'"'+(cfg.r===s?' class="on"':'')+'>'+s+' '+SECN[s]+'<\/button>'});
+    h+='<\/div><h4>題數<\/h4><div class="pick" data-g="n">';[10,20,0].forEach(function(n){h+='<button data-v="'+n+'"'+(cfg.n===n?' class="on"':'')+'>'+(n?n+' 題':'全部')+'<\/button>'});
+    var P=pool().length;h+='<\/div><p class="lead2">這個範圍有 <b>'+P+'<\/b> 題，順序會打亂。<\/p><button class="go" data-x="start"'+(P?'':' disabled')+'>開始測驗<\/button>';
+    if(H.length){h+='<h4>成績紀錄<\/h4><table class="hist">';H.slice(-20).reverse().forEach(function(x){h+='<tr><td>'+x.d+'<\/td><td>'+esc(x.r)+'<\/td><td><b>'+x.c+'／'+x.n+'<\/b>（'+Math.round(x.c/x.n*100)+' 分）<\/td><\/tr>'});h+='<\/table><p><button class="redo2" data-x="clrh">清除成績紀錄<\/button><\/p>'}
+    inn.innerHTML=h}
+  function show(){var d=list[k],p=ans[d.id];var h=top('第 '+(k+1)+'／'+list.length+' 題')+'<div class="tprog"><i style="width:'+(k/list.length*100)+'%"><\/i><\/div><div class="q" data-id="'+d.id+'">'+qHtml(d,p)+'<\/div>';
+    if(p!==undefined)h+='<button class="go" data-x="next">'+(k+1<list.length?'下一題 →':'看成績')+'<\/button>';inn.innerHTML=h;box.scrollTop=0}
+  function finish(){var c=0,wr=[];list.forEach(function(d){if(d.a.indexOf(ans[d.id])>=0)c++;else wr.push(d)});var t=new Date(),ds=(t.getMonth()+1)+'/'+t.getDate()+' '+('0'+t.getHours()).slice(-2)+':'+('0'+t.getMinutes()).slice(-2);
+    H.push({d:ds,r:rname(cfg.r),n:list.length,c:c});if(H.length>100)H=H.slice(-100);save();
+    var h=top('測驗結果')+'<div class="score">'+c+'／'+list.length+'<\/div><p style="text-align:center">'+Math.round(c/list.length*100)+' 分　'+esc(rname(cfg.r))+'<\/p>';
+    if(wr.length)h+='<h4>答錯的題目（點一下看說明）<\/h4><ol class="wl">'+wr.map(function(d){return '<li><a href="#" data-w="'+d.id+'">'+esc(d.l)+'：'+esc(d.t)+'<\/a><\/li>'}).join('')+'<\/ol><button class="go" data-x="retry">只重考這 '+wr.length+' 題<\/button>';
+    else h+='<p style="text-align:center">全部答對！<\/p>';h+='<button class="go gray" data-x="setup">回到測驗設定<\/button>';inn.innerHTML=h;box.scrollTop=0;list._wr=wr}
+  box.addEventListener('click',function(e){var b=e.target.closest('button,a,.o');if(!b||b.classList.contains('sp'))return;
+    var g=b.parentElement&&b.parentElement.dataset.g;if(g){cfg[g]=g==='n'?+b.dataset.v:b.dataset.v;setup();return}
+    var x=b.dataset.x;
+    if(x==='close'){box.classList.remove('show');document.body.style.overflow='';document.querySelectorAll('main .q').forEach(draw);secCount();return}
+    if(x==='start'){list=shuffle(pool().slice());if(cfg.n)list=list.slice(0,cfg.n);k=0;ans={};show();return}
+    if(x==='next'){k++;if(k<list.length)show();else finish();return}
+    if(x==='retry'){list=shuffle(list._wr.slice());k=0;ans={};show();return}
+    if(x==='setup'){setup();return}
+    if(x==='clrh'){if(confirm('清除這一章的測驗成績紀錄？')){H=[];save();setup()}return}
+    if(b.dataset.w){e.preventDefault();var d=M[b.dataset.w],div=b.parentElement.querySelector('.q');if(div){div.remove();return}div=document.createElement('div');div.className='q';div.innerHTML=qHtml(d,ans[d.id]);b.parentElement.appendChild(div);return}
+    if(b.classList.contains('o')){var d2=list[k];if(ans[d2.id]!==undefined)return;var p=L[+b.dataset.i];ans[d2.id]=p;W[d2.id]=d2.a.indexOf(p)>=0;if(S[d2.id]===undefined)S[d2.id]=p;save();show()}});
+  return {open:function(r){cfg.r=r||'all';box.classList.add('show');document.body.style.overflow='hidden';setup()}}})();
+
+/* 🎧 聽讀：參考《人體生理學導讀》的聽讀模式。整頁連續念；按 🎤 可以打斷說指令；國考題照原文念（英文用英文發音）。 */
+(function(){
+  var ss=window.speechSynthesis,SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  var segs=[],cur=-1,state='off',rate=1,voice=null,voiceName='',cont=true,qmode='auto',micOn=true,rec=null,recTries=0,queue=[],afterSpeak=null,gapT=null,asked=false,wake=null,bar=null,waitQ=null;
+  try{rate=+localStorage.getItem('nutLisRate')||1;cont=localStorage.getItem('nutLisCont')!=='0';qmode=localStorage.getItem('nutLisQ')||'auto';voiceName=localStorage.getItem('nutLisVoice')||'';micOn=localStorage.getItem('nutLisMic')!=='0'}catch(_){}
+  function st(k,v){try{localStorage.setItem(k,v)}catch(_){}}
+
+  /* ---------- 文字轉成念的句子 ---------- */
+  var MAP=[[/NADH\s*[＋+]\s*H\+/g,'NADH 加氫離子'],[/NADP\+/g,'NADP'],[/NAD\+/g,'NAD'],[/Na\+/g,'鈉離子'],[/K\+/g,'鉀離子'],[/H\+/g,'氫離子'],[/NAD⁺/g,'NAD'],[/NADP⁺/g,'NADP'],[/Na⁺\/K⁺/g,'鈉鉀'],[/Na⁺/g,'鈉離子'],[/K⁺/g,'鉀離子'],[/Ca²⁺/g,'鈣離子'],[/Mg²⁺/g,'鎂離子'],[/Fe²⁺/g,'亞鐵離子'],[/Zn²⁺/g,'鋅離子'],[/Mn²⁺/g,'錳離子'],[/Cu²⁺/g,'銅離子'],[/Fe³⁺/g,'三價鐵離子'],[/Cl⁻/g,'氯離子'],[/H⁺/g,'氫離子'],[/HCO₃⁻/g,'碳酸氫根'],
+    [/CO₂/g,'二氧化碳'],[/H₂O₂/g,'過氧化氫'],[/H₂O/g,'水'],[/PO₂/g,'氧分壓'],[/O₂/g,'氧氣'],[/NH₃/g,'氨'],[/COO⁻/g,'羧酸根'],[/–COOH|-COOH/g,'羧基'],[/–OH|-OH/g,'羥基'],[/–SH|-SH/g,'硫醇基'],
+    [/M⁻¹s⁻¹/g,'每莫耳每秒'],[/s⁻¹|sec⁻¹/g,'每秒'],[/mol\/L/g,'莫耳每公升'],[/kJ\/mol/g,'千焦耳每莫耳'],[/mmHg/g,'毫米汞柱'],[/\bmL\b/g,'毫升'],[/°C/g,'度'],
+    [/⇌/g,'可逆變成'],[/→/g,'，變成'],[/←/g,'，來自'],[/↑/g,'增加'],[/↓/g,'減少'],[/≈|≒/g,'約'],[/≥/g,'大於等於'],[/≤/g,'小於等於'],[/＞|>/g,'大於'],[/＜|<\/g,'小於'],[/(\d)\s*[–\-～~]\s*(\d)/g,'$1到$2'],[/×/g,'乘以'],[/÷/g,'除以'],[/＋/g,'加'],[/＝|=/g,'等於'],[/／/g,'或'],[/\bvs\.?\b/gi,'相對於'],
+    [/α/g,'阿法'],[/β/g,'貝塔'],[/γ/g,'伽瑪'],[/δ/g,'德爾塔'],[/ω/g,'歐米伽'],[/Δ/g,'德爾塔'],[/′/g,'撇'],
+    [/[₀-₉]/g,function(c){return '0123456789'['₀₁₂₃₄₅₆₇₈₉'.indexOf(c)]}],[/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g,function(c){return '0123456789'['⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)]}],[/[⁺⁻]/g,''],
+    [/[✓]/g,'對，'],[/[✕]/g,'錯，'],[/💡|📌|⚠|🔊|🇹🇼|•|·/g,''],[/[|｜]/g,'，']];
+  // 講義（非考題）：括號裡全是英文就略過，其他括號改成逗號
+  function sayNote(t){for(var g=0;g<3;g++)t=t.replace(/[（(]([^（）()]*)[）)]/g,function(m,x){x=x.trim();if(!/[一-鿿]/.test(x))return '';return '，'+x+'，'});
+    return fix(t)}
+  // 考題：照原文念，括號改成停頓
+  function sayExam(t){t=t.replace(/[（(]/g,'，').replace(/[）)]/g,'，');return fix(t)}
+  function fix(t){MAP.forEach(function(p){t=t.replace(p[0],p[1])});
+    t=t.replace(/[，、]\s*。/g,'。').replace(/([？！。；])\s*[。，]/g,'$1');return t.replace(/，\s*([。；：！？、」])/g,'$1').replace(/(，\s*){2,}/g,'，').replace(/^[，、\s]+/,'').replace(/\s+/g,' ').trim()}
+  function tidy(t){return t.replace(/[，、]\s*。/g,'。').replace(/([？！。；])\s*[。，]+/g,'$1').replace(/。{2,}/g,'。')}
+  function plain(el){var c=el.cloneNode(true);c.querySelectorAll('.sp,.en-term,.en,button,svg').forEach(function(x){x.remove()});c.querySelectorAll('br').forEach(function(x){x.replaceWith(plain.br||' ')});return c.textContent}
+
+  /* ---------- 把整頁切成一段一段（參考人體生理學導讀） ---------- */
+  var NUM='一二三四五六七八九十';
+  var SEL='h2,.lead>div,.lead,.oneline,.think,h3,p,li,.eg,.nut,.warn,.tw,tr,figcaption,.path .step,.path .arr,.q';
+  function rowText(tr){var cs=tr.cells;if(!cs.length||[].every.call(cs,function(c){return c.tagName==='TH'}))return '';var tb=tr.closest('table'),hd=tb.rows[0],lab=[].map.call(hd.cells,function(c){return sayNote(plain(c).replace(/[（(][^）)]*[）)]/g,''))});
+    var first=tr===tb.rows[1];return (first?'我們用表格整理一下。':'')+[].map.call(cs,function(c,i){var v=sayNote(plain(c)).replace(/[。，\s]+$/,'');if(!v||v==='—')return '';return i===0?v+'，':(lab[i]&&cs.length>2?lab[i]+'是':'')+v+'。'}).join('').replace(/。，/g,'，').replace(/。{2,}/g,'。')}
+  function collect(){var out=[],main=document.querySelector('main'),h3n=0,pn=0;
+    var all=[].slice.call(main.querySelectorAll(SEL)).filter(function(el){return !el.closest('nav.toc,.qhead,.sum ~ ul,#tm')&&!(el.closest('.q')&&!el.classList.contains('q'))&&!(el.tagName==='P'&&el.closest('li,td,.eg,.nut,.warn,.lead,.sum'))&&!(el.tagName==='LI'&&el.closest('.q'))});
+    all=all.filter(function(el){return !(el.matches('.lead')&&el.querySelector('div'))});var set=new Set(all);
+    all=all.filter(function(el){var inner=el.querySelectorAll(SEL);for(var i=0;i<inner.length;i++)if(set.has(inner[i])&&inner[i]!==el&&!el.classList.contains('q'))return false;return true});
+    all.forEach(function(el,idx){var t='',kind='n',tag=el.tagName;
+      if(tag==='H2'){var no=el.querySelector('.no');var c=el.cloneNode(true);var n0=c.querySelector('.no');if(n0)n0.remove();var ti=sayNote(plain(c));
+        if(/本章地圖/.test(ti))t='我們先看這一章的地圖。';else if(/重點整理/.test(ti))t='最後，我們把這一章的重點整理一下。';else t=no?'好，我們進入第 '+no.textContent.trim()+' 節，'+ti+'。':'我們來看，'+ti+'。'}
+      else if(el.matches('.lead>div')){var c2=el.cloneNode(true);c2.querySelectorAll('.lt').forEach(function(x){var q=x.textContent.trim();x.textContent=/^這節要說明什麼/.test(q)?'這一節要講什麼呢？':/^為什麼/.test(q)?q.replace(/？?$/,'？'):q+'，'});t=sayNote(c2.textContent)}
+      else if(el.matches('.lead'))t=sayNote(plain(el).replace(/^破題\s*/,''));
+      else if(el.matches('.oneline'))t='簡單講一句話，'+sayNote(plain(el));
+      else if(el.matches('.think'))t='先想一個問題喔，'+sayNote(plain(el));
+      else if(tag==='H3'){var ti3=sayNote(plain(el));t=['接下來看「'+ti3+'」。','再來講「'+ti3+'」。','下一個重點，「'+ti3+'」。','我們來看「'+ti3+'」。'][h3n++%4]}
+      else if(el.matches('p.core'))t='先講重點，'+sayNote(plain(el));
+      else if(tag==='P'){t=sayNote(plain(el));if(/^V₀|^1\/V₀|^E ＋/.test(plain(el).trim()))t='公式是，'+t}
+      else if(tag==='LI'){var list=el.parentElement,items=[].filter.call(list.children,function(x){return x.tagName==='LI'}),k=items.indexOf(el),n=items.length;
+        t=(n<2?'':k===0?(n>=3?'分幾點來說。首先，':''):k===n-1?'最後，':['再來，','另外，','還有，'][k%3])+sayNote(plain(el))}
+      else if(el.matches('.eg,.nut,.warn,.tw')){var bt=el.querySelector('b.t'),lb=bt?bt.textContent.replace(/🇹🇼/g,'').trim():'',c3=el.cloneNode(true);var b3=c3.querySelector('b.t');if(b3)b3.remove();
+        t=(/易混淆/.test(lb)?'這裡很容易搞混喔，':/營養連結/.test(lb)?'跟營養學連起來看，':/算算看/.test(lb)?'我們來算算看，':/考試/.test(lb)?'考試怎麼考呢？':lb?lb+(/[？?]$/.test(lb)?'':'，'):'')+sayNote(plain(c3).replace(/^[：:]\s*/,''))}
+      else if(tag==='TR')t=rowText(el);
+      else if(tag==='FIGCAPTION')t='我們看一下圖，'+sayNote(plain(el));
+      else if(el.matches('.path .step')){plain.br='。';t=sayNote(plain(el).replace(/^(\d\.\d)/,'第 $1 節，'));plain.br=''}
+      else if(el.matches('.path .arr'))t='接著，'+sayNote(plain(el).replace(/^[\s↓]+/,''));
+      else if(el.classList.contains('q'))kind='q';
+      if(kind==='q'||t.replace(/[，。\s]/g,'').length>1)out.push({el:el,kind:kind,text:t,sig:el.dataset.id||(tag+'|'+plain(el).replace(/\s/g,'').slice(0,24))})});
+    return out}
+  function qIntro(d){var m=d.l.match(/^(\d+)-(\d)\s*(營養學)?\s*第\s*(\d+)\s*題/);if(/^自編/.test(d.l))return '我們來做一題自編練習。';return '我們來做國考題。'+(m?m[1]+' 年第'+NUM[+m[2]-1]+'次'+(m[3]?'營養學':'')+'，第 '+m[4]+' 題。':'')}
+  function qText(d){var t=sayExam(d.q)+'。';if(d.fig)t+='附圖說明，'+sayNote(d.fig)+'。';d.o.forEach(function(o,i){t+='選項 '+'ABCD'[i]+'，'+sayExam(o)+'。'});return tidy(t)}
+  function expText(d,p){var ok=p===undefined?null:d.a.indexOf(p)>=0;var t=(ok===null?'':(ok?'答對了！':'答錯了喔。'))+'正確答案是 '+d.a.split('').join('、')+'。'+sayNote(d.e)+'。';
+    d.x.forEach(function(x){var m=x.match(/^([ABCD])\s*([✓✕])\s*(.*)$/);if(m)t+='選項 '+m[1]+(m[2]==='✓'?'，對，':'，錯，')+sayNote(m[3])+'。'});
+    if(d.w)t+='特別注意，'+sayNote(d.w)+'。';return tidy(t)}
+
+  /* ---------- 說話（中文用中文聲音，英文優先用錄好的發音） ---------- */
+  function zhVoices(){var v=(ss&&ss.getVoices())||[];var tw=v.filter(function(x){return /zh[-_]TW|cmn[-_]Hant|zh[-_]Hant/i.test(x.lang)}),ot=v.filter(function(x){return /^(zh|cmn)/i.test(x.lang)&&tw.indexOf(x)<0});
+    var g=function(x){return /Natural|Neural|Online|Premium|Enhanced/i.test(x.name)?0:/Google/i.test(x.name)?1:2};return tw.sort(function(a,b){return g(a)-g(b)}).concat(ot.sort(function(a,b){return g(a)-g(b)}))}
+  function pickVoice(){var z=zhVoices();voice=(voiceName&&z.filter(function(x){return x.name===voiceName})[0])||z[0]||null}
+  var enV=null;function pickEn(){var v=(ss&&ss.getVoices())||[];enV=v.filter(function(x){return /^en[-_]US/i.test(x.lang)&&/Google|Samantha|Aria|Jenny/i.test(x.name)})[0]||v.filter(function(x){return /^en[-_]US/i.test(x.lang)})[0]||v.filter(function(x){return /^en/i.test(x.lang)})[0]||null}
+  if(ss){pickVoice();if(ss.addEventListener)ss.addEventListener('voiceschanged',pickVoice);else ss.onvoiceschanged=pickVoice}
+  var RUN=/[A-Za-zα-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*(?:\s[A-Za-z0-9α-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*)*/g;
+  function spell(w){return w.split(/\s+/).map(function(x){var up=(x.match(/[A-Z]/g)||[]).length;return (up>=2||(/\d/.test(x)&&up>=1))&&x.length<=8?x.replace(/-/g,'').split('').join(' '):x}).join(' ')}
+  function pieces(t){var out=[];t.split(/(?<=[。！？；])/).forEach(function(p){p=p.trim();if(!p)return;
+      while(p.length>110){var k=p.lastIndexOf('，',110);if(k<20)k=110;out.push(p.slice(0,k+1));p=p.slice(k+1)}if(p)out.push(p)});
+    var res=[];out.forEach(function(c){var last=0;c.replace(RUN,function(m,i){var w=m.replace(/^[\s,.:\/\-]+|[\s,.:\/\-]+$/g,'');if(w.replace(/[^A-Za-z]/g,'').length<2)return m;var j=i+m.indexOf(w);
+        if(j>last)res.push({t:c.slice(last,j)});res.push({t:w,en:true,k:IDX[w.toLowerCase()]});last=j+w.length;return m});if(last<c.length)res.push({t:c.slice(last)})});
+    return res.filter(function(x){return x.en||/[一-鿿0-9]/.test(x.t)})}
+  function speak(text,done){stopRec();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=pieces(text);afterSpeak=done;next()}
+  function busy(){return state==='speaking'||state==='card'}
+  function next(){if(!busy())return;if(!queue.length){var d=afterSpeak;afterSpeak=null;d&&d();return}
+    var it=queue.shift();
+    if(it.en&&it.k&&window.NUT_AUD&&NUT_AUD[CH_NO]&&NUT_AUD[CH_NO][it.k]){playKey(it.k,null,function(){setTimeout(function(){if(busy())next()},60)});return}
+    var u=new SpeechSynthesisUtterance(it.en?spell(it.t):it.t.replace(/、/g,'，'));
+    if(it.en){if(!enV)pickEn();if(enV){u.voice=enV;u.lang=enV.lang}u.rate=Math.max(.6,rate*.9)}else{if(voice){u.voice=voice;u.lang=voice.lang}else u.lang='zh-TW';u.rate=rate}
+    u.onend=function(){setTimeout(function(){if(busy())next()},80)};
+    u.onerror=function(e){if(e.error!=='interrupted'&&e.error!=='canceled'){ui('語音播放失敗（'+e.error+'），請改用 Chrome 開啟。');setTimeout(function(){if(busy())next()},300)}};
+    window._nutU=u;ss.speak(u)}
+
+  /* ---------- 流程 ---------- */
+  function mark(){document.querySelectorAll('.lisnow').forEach(function(x){x.classList.remove('lisnow')});var s=segs[cur];if(!s)return;
+    var det=s.el.closest('details');if(det)det.open=true;
+    s.el.classList.add('lisnow');var r=s.el.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight-180)s.el.scrollIntoView({block:'center',behavior:'smooth'})}
+  function savePos(){var s=segs[cur];if(s)st('nutLisPos'+CH_NO,s.sig)}
+  function clearGap(){if(gapT){clearTimeout(gapT);gapT=null}}
+  function after(){if(cont){var nx=segs[cur+1];gapT=setTimeout(function(){gapT=null;if(state==='speaking')play(cur+1)},nx&&/^H[23]$/.test(nx.el.tagName)?1000:450)}else{state='wait';ui();listen()}}
+  function play(i){clearGap();asked=false;waitQ=null;if(i<0)i=0;
+    if(i>=segs.length){try{localStorage.removeItem('nutLisPos'+CH_NO)}catch(_){}state='card';ui();speak('這一章念完囉，辛苦了！',function(){stop()});return}
+    cur=i;mark();state='speaking';ui();savePos();var s=segs[cur];
+    if(s.kind!=='q')return speak(s.text,after);
+    var d=M[s.el.dataset.id],p=S[d.id];
+    speak(qIntro(d)+qText(d),function(){
+      if(p!==undefined)return speak('你之前選的是 '+p+'。'+expText(d,p),after);
+      if(qmode==='wait'){state='wait';waitQ=s.el;ui('請點選答案，或按 🎤 說「選 A」。');speak0('想好了就選答案。');listen();return}
+      state='card';ui('想一想答案…');gapT=setTimeout(function(){gapT=null;state='speaking';ui();speak(expText(d),after)},3500)})}
+  function speak0(t){var keep=state;state='card';speak(t,function(){state=keep;ui()})}
+  function answeredBy(el){if(state==='off')return;var s=segs[cur];if(!s||s.el!==el)return;var d=M[el.dataset.id];clearGap();waitQ=null;stopRec();state='speaking';ui();speak(expText(d,S[d.id]),after)}
+  function interrupt(){clearGap();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];afterSpeak=null;state='wait';asked=true;ui();if(SR&&micOn)listen();else ui('沒有麥克風可用，按 ▶ 繼續。')}
+  function resume(){if(waitQ)return play(cur);play(asked?cur:cur+1)}
+  function nextSection(){for(var i=cur+1;i<segs.length;i++)if(/^H[23]$/.test(segs[i].el.tagName))return play(i);play(segs.length)}
+  function nextQ(){for(var i=cur+1;i<segs.length;i++)if(segs[i].kind==='q')return play(i)}
+  function setRate(r){rate=Math.round(r*100)/100;st('nutLisRate',rate)}
+  function command(raw){var t=raw.replace(/\s/g,'').toUpperCase();ui('聽到：「'+raw+'」');
+    var m=t.match(/(?:選|答案是?|我選)?([ABCD])$/)||t.match(/^(?:選|答案是?|我選)([ABCD]|[一二三四])/);
+    if(m&&waitQ){var i='ABCD'.indexOf(m[1]);if(i<0)i='一二三四'.indexOf(m[1]);var el=waitQ;waitQ=null;answer(el,i);return}
+    var mm=raw.replace(/\s/g,'').match(/(?:什麼是|甚麼是|小卡|解釋)(.+)/)||raw.replace(/\s/g,'').match(/(.+?)(?:是什麼|是甚麼|的意思)/);
+    if(mm){var id=findCard(mm[1]);if(id)return readCard(id);ui('找不到「'+mm[1]+'」的小卡。');return speak0('找不到這張小卡。')}
+    if(/停止|停|結束|關掉|不聽/.test(t))return stop();
+    if(/從頭|重頭|第一段/.test(t))return play(0);
+    if(/上一段|前一段|上一個|回去/.test(t))return play(cur-1);
+    if(/重複|再一次|再念|重念|沒聽清楚|再說一次/.test(t))return play(cur);
+    if(/下一題|跳到題目|做題/.test(t))return nextQ();
+    if(/下一節|下一個標題|跳過/.test(t))return nextSection();
+    if(/快一點|快點|加快/.test(t)){setRate(Math.min(1.6,rate+.15));return play(cur)}
+    if(/慢一點|慢點|放慢/.test(t)){setRate(Math.max(.6,rate-.15));return play(cur)}
+    if(/公布答案|看答案|答案/.test(t)&&waitQ){var s=segs[cur];waitQ=null;state='speaking';return speak(expText(M[s.el.dataset.id]),after)}
+    if(/繼續|下一段|下一個|好|可以|OK|往下|沒事/.test(t))return resume();
+    ui('沒聽懂「'+raw+'」。可以說：繼續、重複、上一段、下一節、下一題、選 A、什麼是○○、停');speak0('沒聽懂，請再說一次。');setTimeout(listen,1800)}
+
+  function findCard(q){var best=null,bl=0;for(var id in GL){var n=GL[id].t.split(/\s/)[0].replace(/[（(].*$/,'');if(n.length>=2&&(q.indexOf(n)>=0||n.indexOf(q)>=0)&&n.length>bl){bl=n.length;best=id}}return best}
+  function readCard(id){var g=GL[id];if(window.openGl)openGl(id);var t='小卡，'+sayNote(g.t.split(/\s/)[0])+'。'+sayNote(g.d)+'。'+(g.f?'它的作用是，'+sayNote(g.f)+'。':'')+(g.m?'記法，'+sayNote(g.m)+'。':'');
+    clearGap();state='card';ui('正在念小卡');speak(t,function(){try{closeGl()}catch(_){}if(cont&&segs.length){speak('好，我們接著剛剛的地方。',function(){state='speaking';play(cur)})}else{state='wait';ui();listen()}})}
+  /* ---------- 語音指令 ---------- */
+  function stopRec(){if(rec){rec.onend=null;try{rec.abort()}catch(_){}rec=null}}
+  function listen(){if(!SR||!micOn||state!=='wait')return ui();recTries=0;startRec()}
+  function startRec(){stopRec();if(state!=='wait')return;try{rec=new SR();rec.lang='zh-TW';rec.interimResults=false;rec.maxAlternatives=3;rec.continuous=false}catch(_){return}
+    var got=false;rec.onresult=function(e){got=true;var r=e.results[0],alts=[];for(var i=0;i<r.length;i++)alts.push(r[i].transcript);command(alts.filter(function(a){return /繼續|下一|重複|上一|停|選|答案|[ABCDabcd]|快|慢|從頭|什麼|小卡/.test(a)})[0]||alts[0])};
+    rec.onerror=function(e){if(e.error==='not-allowed'||e.error==='service-not-allowed'){micOn=false;ui('麥克風沒有開放，請用下面的按鈕操作。')}};
+    rec.onend=function(){rec=null;if(!got&&state==='wait'&&micOn){var lim=(cont&&asked&&!waitQ)?3:25;if(++recTries<lim)setTimeout(startRec,250);else if(cont&&asked&&!waitQ){ui('沒聽到指令，接著念。');resume()}else ui('等太久了，麥克風先關掉。按 ▶ 繼續。')}else ui()};
+    try{rec.start();ui()}catch(_){}}
+
+  /* ---------- 播放列 ---------- */
+  function ensureBar(){if(bar)return;bar=document.createElement('div');bar.id='lisbar';
+    bar.innerHTML='<div class="lisst"><\/div><div class="lisbtns"><button data-a="prev">⏮<span>上一段<\/span><\/button><button data-a="go" class="lisgo">⏸<span>暫停<\/span><\/button><button data-a="sec">⏭<span>下一節<\/span><\/button><button data-a="mic" class="lismic">🎤<span>發問<\/span><\/button><button data-a="set">⚙<span>設定<\/span><\/button><button data-a="stop">✕<span>結束<\/span><\/button><\/div>'
+      +'<div class="lisset" hidden><button data-a="cont" class="liscont"><\/button><button data-a="qm" class="lisq"><\/button><button data-a="rate" class="lisrate"><\/button><button data-a="voice" class="lisvoice"><\/button><\/div>';
+    document.body.appendChild(bar);document.body.classList.add('listening');
+    bar.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var a=b.dataset.a;
+      if(a==='go'){if(busy()){clearGap();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];afterSpeak=null;state='wait';asked=true;stopRec();ui('已暫停。按 ▶ 從這段接著念。')}else resume()}
+      else if(a==='prev')play(cur-1);else if(a==='sec')nextSection();else if(a==='stop')stop();
+      else if(a==='mic'){if(busy()||(state==='wait'&&!rec))interrupt();else{stopRec();ui()}}
+      else if(a==='set'){var p=bar.querySelector('.lisset');p.hidden=!p.hidden;ui()}
+      else if(a==='cont'){cont=!cont;st('nutLisCont',cont?'1':'0');ui()}
+      else if(a==='qm'){qmode=qmode==='auto'?'wait':'auto';st('nutLisQ',qmode);ui()}
+      else if(a==='rate'){setRate(rate>=1.3?0.8:Math.round((rate+0.1)*10)/10);ui()}
+      else if(a==='voice'){var z=zhVoices();if(z.length<2){alert('這支手機只有一個中文聲音。可到手機「設定 → 文字轉語音」安裝其他中文（台灣）聲音。');return}
+        var i=0;z.forEach(function(x,j){if(voice&&x.name===voice.name)i=j});voice=z[(i+1)%z.length];voiceName=voice.name;st('nutLisVoice',voiceName);ui();speak0('你好，這是現在的聲音。')}})}
+  function ui(msg){if(!bar)return;var s=bar.querySelector('.lisst'),pos=segs.length?(cur+1)+'／'+segs.length:'';
+    bar.querySelector('.lisgo').innerHTML=busy()?'⏸<span>暫停<\/span>':'▶<span>繼續<\/span>';
+    var mic=bar.querySelector('.lismic');mic.classList.toggle('on',!!rec);mic.style.display=SR?'':'none';
+    bar.querySelector('.liscont').textContent=cont?'▶▶ 連續念':'⏯ 逐段停';
+    bar.querySelector('.lisq').textContent=qmode==='auto'?'題目：自動公布答案':'題目：等我作答';
+    bar.querySelector('.lisrate').textContent='速度 '+rate.toFixed(1)+'x';
+    bar.querySelector('.lisvoice').textContent='聲音：'+(voice?voice.name.replace(/Google|Microsoft|\(.*?\)|-.*$/g,'').trim().slice(0,10)||voice.name:'預設');
+    s.innerHTML=msg||(state==='speaking'?'🔊 '+pos+'　念讀中… 想說指令按 🎤':state==='card'?'🔊 '+pos:state==='wait'?(waitQ?'✋ 請點選答案，或按 🎤 說「選 A」「公布答案」':rec?'🎤 請說：繼續、重複、上一段、下一節、選 A…':'⏸ '+pos+'　已暫停'):'')}
+  function lockOn(){try{if(navigator.wakeLock&&!wake)navigator.wakeLock.request('screen').then(function(w){wake=w}).catch(function(){})}catch(_){}}
+  function stop(){lockOn=lockOn;try{wake&&wake.release()}catch(_){}wake=null;clearGap();state='off';stopRec();ss&&ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];waitQ=null;
+    document.querySelectorAll('.lisnow').forEach(function(x){x.classList.remove('lisnow')});if(bar){bar.remove();bar=null}document.body.classList.remove('listening')}
+  function start(){if(!ss||!window.SpeechSynthesisUtterance){alert('這個瀏覽器不支援朗讀。請點右上角「⋯」選「用預設瀏覽器開啟」，改用 Chrome 開啟。');return}
+    if(state!=='off'){stop();return}
+    pickVoice();pickEn();loadAud();segs=collect();
+    var i=-1;segs.some(function(s,j){if(s.el.getBoundingClientRect().top>=60&&s.el.offsetParent){i=j;return true}});if(i<0)i=0;
+    ensureBar();lockOn();var sv=null;try{sv=localStorage.getItem('nutLisPos'+CH_NO)}catch(_){}
+    var j=-1;if(sv)segs.some(function(s,k){if(s.sig===sv){j=k;return true}});
+    if(j>0&&window.scrollY<400){cur=j;state='card';ui('接著上次聽到的地方念。想從頭開始，按 🎤 說「從頭開始」。');speak('接著上次聽到的地方繼續。',function(){play(j)});return}
+    play(i)}
+  document.getElementById('lisBtn').addEventListener('click',start);
+  window.nutLis={start:start,stop:stop,on:function(){return state!=='off'},answered:answeredBy,speakExp:function(d,p){},_segs:function(){return segs},_cmd:command,_text:function(){return collect().map(function(s){return s.kind==='q'?qIntro(M[s.el.dataset.id])+qText(M[s.el.dataset.id])+' ‖ '+expText(M[s.el.dataset.id]):s.text})}};
+})();
+</script>
+</body></html>

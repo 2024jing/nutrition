@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>營養學導讀｜第 6 章　脂質</title><style>  :root{
+    --ink:#1f2937; --sub:#4b5563; --line:#e5e7eb; --bg:#fafaf9; --card:#ffffff;
+    --rose:#e11d48; --rose-bg:#fff1f2; --blue:#2563eb; --blue-bg:#eff6ff;
+    --amber:#b45309; --amber-bg:#fffbeb; --purple:#7c3aed; --purple-bg:#f5f3ff;
+    --teal:#0f766e; --teal-bg:#f0fdfa; --green:#15803d; --green-bg:#f0fdf4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.85;font-size:17px}
+  header{background:linear-gradient(135deg,#be123c,#7c3aed);color:#fff;padding:28px 18px 22px}
+  header .book{font-size:14px;opacity:.9}
+  header h1{margin:6px 0 4px;font-size:26px;line-height:1.35}
+  header .en{font-size:15px;opacity:.9}
+  main{max-width:820px;margin:0 auto;padding:0 14px 60px}
+  .note{background:var(--amber-bg);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;
+        font-size:15px;margin:18px 0;color:#78350f}
+  nav.toc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0}
+  nav.toc b{display:block;margin-bottom:6px}
+  nav.toc a{display:block;color:var(--blue);text-decoration:none;padding:3px 0}
+  nav.toc a.sub{padding-left:18px;font-size:15px;color:var(--sub)}
+  section.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:26px 0}
+  h2{font-size:22px;margin:0 0 4px;color:#9f1239}
+  h2 .no{display:inline-block;background:#9f1239;color:#fff;border-radius:6px;padding:0 8px;margin-right:6px;font-size:17px}
+  h2 + .en{color:var(--sub);font-size:14px;margin-bottom:10px}
+  h3{font-size:19px;margin:26px 0 6px;color:#1e3a8a;border-bottom:2px solid var(--blue-bg);padding-bottom:3px}
+  h4{font-size:17px;margin:18px 0 4px;color:#374151}
+  .oneline{background:var(--rose-bg);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-weight:600;color:#881337}
+  .oneline::before{content:"一句話先懂　";color:var(--rose);font-weight:700}
+  .think{background:var(--purple-bg);border-radius:10px;padding:10px 14px;margin:12px 0;color:#4c1d95;font-size:16px}
+  .think::before{content:"讀前先想　";font-weight:700;color:var(--purple)}
+  .eg{background:var(--teal-bg);border-left:4px solid var(--teal);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .eg b.t{color:var(--teal)}
+  .nut{background:var(--green-bg);border-left:4px solid var(--green);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .nut b.t{color:var(--green)}
+  .warn{background:#fef2f2;border-left:4px solid #dc2626;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .warn b.t{color:#b91c1c}
+  .en-term{color:var(--sub);font-size:.88em;font-style:normal}
+  .key{background:linear-gradient(transparent 60%,#fde68a 60%)}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px;background:#fff}
+  th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+  th{background:#f3f4f6}
+  .tblwrap{overflow-x:auto}
+  details.stop{border:1px dashed var(--purple);border-radius:10px;padding:8px 12px;margin:14px 0;background:#fff}
+  details.stop summary{cursor:pointer;color:var(--purple);font-weight:600}
+  details.stop summary::before{content:"停下來想一想："}
+  details.stop div{margin-top:8px;color:#374151}
+  .sum{background:#fef9c3;border-radius:10px;padding:10px 14px 4px;margin:18px 0 4px}
+  .sum b.t{color:#854d0e}
+  .sum ul{margin:6px 0 8px;padding-left:22px}
+  .terms{margin-top:14px}
+  .terms summary{cursor:pointer;font-weight:600;color:var(--blue)}
+  figure{margin:14px 0;text-align:center}
+  figure svg{max-width:100%;height:auto}
+  figcaption{font-size:14px;color:var(--sub);margin-top:4px}
+  ol.steps li, ul.dots li{margin:4px 0}
+  /* quiz */
+  .q{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0;background:#fff}
+  .q .qt{font-weight:600;margin-bottom:8px}
+  .q button{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 12px;border:1px solid #d1d5db;
+            border-radius:9px;background:#f9fafb;font-size:16px;font-family:inherit;cursor:pointer;color:var(--ink)}
+  .q button.ok{background:#dcfce7;border-color:#16a34a}
+  .q button.ng{background:#fee2e2;border-color:#dc2626}
+  .q .exp{display:none;margin-top:8px;padding:10px 12px;border-radius:9px;background:var(--blue-bg);font-size:15px}
+  .score{font-weight:700;text-align:center;margin:10px 0;color:#9f1239}
+  footer{text-align:center;color:var(--sub);font-size:13px;padding:20px}
+  .top{position:fixed;right:14px;bottom:16px;background:#9f1239;color:#fff;border-radius:50%;width:44px;height:44px;
+       display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:20px;box-shadow:0 2px 6px #0003}
+  /* 精簡／完整模式 */
+  .modebar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:8px 12px;
+           display:flex;gap:8px;justify-content:center;align-items:center;box-shadow:0 1px 4px #0001}
+  .modebar span{font-size:14px;color:var(--sub)}
+  .modebar button{border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:20px;padding:5px 14px;
+                  font-size:15px;font-family:inherit;cursor:pointer}
+  .modebar button.on{background:#9f1239;color:#fff}
+  .briefhint{display:none;background:var(--blue-bg);border-radius:8px;padding:8px 12px;font-size:14px;color:#1e3a8a;margin:14px 0}
+  body.brief .briefhint{display:block}
+  .core{display:none;background:#f8fafc;border-left:4px solid #94a3b8;border-radius:6px;padding:8px 12px;font-size:16px}
+  body.brief .core{display:block}
+  body.brief .sec.open .core{display:none}
+  body.brief .sec.det:not(.open) p:not(.core), body.brief .sec.det:not(.open) ul.dots, body.brief .sec.det:not(.open) ol.steps,
+  body.brief .sec.det:not(.open) .eg, body.brief .sec.det:not(.open) .nut, body.brief .sec.det:not(.open) .think,
+  body.brief .sec.det:not(.open) details.stop{display:none}
+  .secbtn{display:none;margin:4px 0 10px;border:1px dashed var(--blue);background:var(--blue-bg);color:var(--blue);
+          border-radius:8px;padding:6px 12px;font-size:14px;font-family:inherit;cursor:pointer}
+  body.brief .secbtn{display:inline-block}
+  figure.pic{background:#fff;border-radius:10px;cursor:zoom-in}
+  figure.pic svg{width:100%}
+  figure.pic figcaption{text-align:left;font-size:15px;color:#374151;padding:0 4px}
+  figure.zoom{overflow-x:auto;cursor:zoom-out}
+  figure.zoom svg{width:720px;max-width:none}
+  .pichint{font-size:13px;color:var(--sub);text-align:center;margin:-4px 0 8px}
+  @media (max-width:520px){ main{padding:0 6px 60px} section.sec{padding:14px 10px} }
+  [data-gl]{cursor:pointer}
+  .gl{border-bottom:2px dotted #2563eb;cursor:pointer}
+  .gl::after{content:"ⓘ";font-size:.7em;color:#2563eb;margin-left:2px;vertical-align:super;font-weight:normal}
+  #glsheet{position:fixed;inset:0;background:#0006;display:none;z-index:20;align-items:flex-end;justify-content:center}
+  #glsheet.show{display:flex}
+  .glbox{background:#fff;width:100%;max-width:640px;max-height:75vh;overflow-y:auto;border-radius:16px 16px 0 0;padding:18px 16px 24px;position:relative;font-size:16px;line-height:1.75}
+  .glx{position:absolute;right:10px;top:8px;border:none;background:#f3f4f6;border-radius:50%;width:34px;height:34px;font-size:16px;cursor:pointer}
+  .glt{font-weight:700;font-size:18px;color:#9f1239;margin:0 40px 10px 0}
+  .glrow{display:flex;gap:10px;margin:8px 0}
+  .gllab{flex:0 0 auto;font-size:13px;font-weight:700;border-radius:6px;padding:1px 7px;height:fit-content;margin-top:3px}
+  .l1{background:#eff6ff;color:#1d4ed8}.l2{background:#f0fdfa;color:#0f766e}.l3{background:#fffbeb;color:#b45309}
+  .l4{background:#fff1f2;color:#be123c}.l0{background:#fef3c7;color:#92400e}.l6{background:#ecfdf5;color:#047857}.l5{background:#f5f3ff;color:#6d28d9}
+  .lead{background:#fff7ed;border:2px solid #fb923c;border-radius:12px;padding:10px 14px;margin:10px 0 12px;font-size:16px;line-height:1.8}
+  .lead > div + div{margin-top:6px}
+  .lead .lt{display:inline-block;background:#ea580c;color:#fff;border-radius:6px;padding:0 8px;font-size:14px;font-weight:700;margin-right:6px}
+  .lead .lt2{background:#9a3412}
+  .path{margin:10px 0}
+  .path .step{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #fdba74;border-radius:10px;padding:8px 12px}
+  .path .sn{flex:0 0 auto;background:#9f1239;color:#fff;border-radius:6px;padding:0 8px;font-weight:700;margin-top:3px}
+  .path .sq{font-size:15px;color:#4b5563}
+  .path .arr{color:#c2410c;font-size:14px;padding:4px 0 4px 18px}
+  .chnav{display:flex;justify-content:space-between;gap:8px;margin:24px 0;font-size:15px}
+  .chnav a{color:#9f1239;text-decoration:none;border:1px solid #fecdd3;border-radius:10px;padding:8px 10px;background:#fff}
+/* 章節選單 */
+.modebar .chbtn{background:#9f1239;color:#fff}
+.chfab{position:fixed;right:14px;bottom:70px;background:#fff;color:#9f1239;border:2px solid #9f1239;border-radius:50%;width:44px;height:44px;font-size:20px;box-shadow:0 2px 6px #0003;z-index:6}
+#chsheet{position:fixed;inset:0;background:#0006;display:none;z-index:30;align-items:flex-end;justify-content:center}
+#chsheet.show{display:flex}
+#chsheet .box{background:#fff;width:100%;max-width:640px;max-height:80vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column}
+#chsheet .hd{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #eee}
+#chsheet .x{border:0;background:none;font-size:20px;width:44px;height:44px}
+#chsheet .tabs{display:flex;gap:8px;padding:10px 16px}
+#chsheet .tabs button{flex:1;border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:20px;padding:8px;font-size:15px}
+#chsheet .tabs button.on{background:#9f1239;color:#fff}
+#chsheet .pane{overflow-y:auto;padding:4px 16px 20px}
+#chsheet .pane a,#chsheet .pane span{display:block;padding:11px 4px;border-bottom:1px solid #f1f1f1;color:#1d4ed8;text-decoration:none;font-size:16px;cursor:pointer}
+#chsheet .pane a.sub{padding-left:20px;font-size:15px;color:#4b5563}
+#chsheet .pane .cur{color:#9f1239;font-weight:bold}
+#chsheet .pane .no{color:#9ca3af}
+.modebar button{white-space:nowrap}
+@media(max-width:480px){.modebar span{display:none}.modebar{gap:6px;padding:8px 8px}.modebar button{padding:5px 10px;font-size:14px}}
+  .bio{background:var(--purple-bg);border:1px solid #c4b5fd;border-radius:10px;padding:10px 14px;margin:14px 0}
+  .bio .bh{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .bio .bt{color:var(--purple);font-weight:700;font-size:15px}
+  .lv{display:inline-block;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;font-weight:600;margin:0 2px}
+  .lv.l1{background:#ccfbf1;color:#115e59}.lv.l2{background:#fde68a;color:#78350f}.lv.l3{background:#ddd6fe;color:#4c1d95}
+  .lv.l4{background:#bfdbfe;color:#1e3a8a}.lv.l5{background:#fecdd3;color:#881337}
+  .bio .pg{margin-left:auto;font-size:12px;color:var(--sub)}
+  .bio .b1{margin:6px 0 2px}
+  .bio summary{cursor:pointer;color:var(--purple);font-size:14px;padding:4px 0}
+  .bio .eq{background:#fff;border:1px dashed #a78bfa;border-radius:8px;padding:8px 10px;margin:8px 0;text-align:center;font-size:15px}
+  .bio .eq small{color:var(--sub);font-size:13px}
+  .bt2{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0;background:#fff}
+  .bt2 th{width:30%;text-align:left;vertical-align:top;background:#ede9fe;color:#4c1d95;padding:6px 8px;border:1px solid #ddd6fe;font-weight:600}
+  .bt2 td{padding:6px 8px;border:1px solid #ddd6fe;vertical-align:top}
+  .bex{background:var(--rose-bg);border-radius:8px;padding:6px 10px;font-size:14px;margin-top:6px}
+  .lvkey{font-size:14px}.bnote{font-size:13px;color:var(--sub)}
+  td.nw{white-space:nowrap;font-size:13px}
+  .lv{white-space:nowrap} #biosum td .lv{display:block;width:max-content;margin:2px 0}
+.modebar .srbtn{padding:5px 10px}
+.srfab{bottom:124px}
+.srbar{display:block;width:100%;margin:16px 0 4px;padding:12px 14px;border:2px solid #9f1239;border-radius:12px;background:#fff;color:#9f1239;font-size:16px;text-align:left}
+#srsheet{position:fixed;inset:0;background:#0006;display:none;z-index:30;align-items:flex-end;justify-content:center}
+#srsheet.show{display:flex}
+#srsheet .box{background:#fff;width:100%;max-width:640px;height:85vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column}
+#srsheet .hd{display:flex;gap:6px;align-items:center;padding:10px 12px;border-bottom:1px solid #eee}
+#srsheet input{flex:1;font-size:17px;padding:9px 12px;border:2px solid #9f1239;border-radius:10px;min-width:0}
+#srsheet .x{border:0;background:none;font-size:20px;width:44px;height:44px}
+#srsheet .flt{padding:8px 16px;font-size:14px;background:#fff7ed}
+#srsheet .flt button{border:1px solid #b45309;background:#fff;color:#b45309;border-radius:14px;padding:2px 10px;margin-left:6px}
+#srsheet .res{overflow-y:auto;padding:4px 14px 24px}
+#srsheet .tip{color:var(--sub);font-size:14px}
+#srsheet .grp{display:flex;justify-content:space-between;margin:14px 0 4px;font-weight:700;color:#9f1239;font-size:15px}
+#srsheet .grp span{font-weight:400;color:var(--sub);font-size:13px}
+#srsheet a{display:block;padding:9px 6px;border-bottom:1px solid #f1f1f1;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.6;cursor:pointer}
+#srsheet a small{display:block;color:#2563eb;font-size:12px}
+#srsheet a.more{display:none}
+#srsheet a.glr{color:#1d4ed8}
+#srsheet mark{background:#fde68a;padding:0 1px}
+#srsheet .mr{margin:6px 0;border:1px dashed #9ca3af;background:#fff;border-radius:10px;padding:6px 12px;font-size:14px;color:var(--sub)}
+mark.hit{background:#fde047;padding:0 2px;border-radius:3px}
+.hitblk{outline:3px solid #facc15;outline-offset:3px;border-radius:4px;transition:outline-color 1s}
+.backpill{position:fixed;left:12px;bottom:16px;z-index:25;display:none;align-items:center;background:#1d4ed8;border-radius:24px;box-shadow:0 2px 8px #0004}
+.backpill.show{display:flex}
+.backpill button{border:0;background:none;color:#fff;font-size:15px;padding:10px 6px 10px 14px}
+.backpill .bx{padding:10px 12px 10px 6px;opacity:.8}
+.glsr{display:block;width:100%;margin-top:10px;padding:10px;border:1px solid #2563eb;border-radius:10px;background:#eff6ff;color:#1d4ed8;font-size:15px}
+a.glch{color:#1d4ed8;text-decoration:underline;cursor:pointer}
+.n1{background:#dcfce7;color:#166534}.n2{background:#e0e7ff;color:#3730a3}.n3{background:#ede9fe;color:#5b21b6}
+.n4{background:#fae8ff;color:#86198f}.n5{background:#e0f2fe;color:#075985}.n6{background:#ffe4e6;color:#9f1239}
+.gltag{display:inline-block;font-size:12px;background:#166534;color:#fff;border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:middle}
+.n7{background:#fef9c3;color:#854d0e}
+/* 國考英文＋發音 */
+.gllab.n8{background:#e8eefc;color:#2b4a9a}
+.saybar{display:flex;flex-wrap:wrap;gap:6px}
+.say{display:inline-flex;align-items:baseline;gap:4px;border:1px solid #c9d6f5;background:#f5f8ff;color:#1d2f5e;border-radius:14px;padding:4px 10px;font:inherit;font-size:.92em;cursor:pointer;text-align:left}
+.say:active{background:#dde7ff}
+.say small{color:#5a6a8a;font-weight:400}
+.say .sayzh{color:#777}
+.sayi{font-size:.9em}
+@media (prefers-color-scheme:dark){.say{background:#1f2738;border-color:#34405a;color:#dbe5ff}.say small{color:#9fb0d0}.gllab.n8{background:#25314d;color:#bcd0ff}}
+#foxtip{position:fixed;left:12px;right:12px;bottom:18px;z-index:9999;background:#222;color:#fff;border-radius:12px;padding:12px 14px;font-size:.95em;line-height:1.6;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+/* 手機閱讀改善（2026-11-25） */
+.tblwrap{-webkit-overflow-scrolling:touch;position:relative}
+.tblwrap th,.tblwrap td{min-width:4.2em}
+.tblwrap th:first-child,.tblwrap td:first-child{min-width:7.5em}
+.tblhint{display:none;font-size:13px;color:var(--sub);text-align:right;margin:-6px 0 8px}
+.tblwrap.scroll + .tblhint{display:block}
+h3 .h3en{display:block;font-size:.66em;font-weight:500;color:var(--sub);margin-top:2px;line-height:1.35}
+.modebar .fzbtn{border-color:#64748b;color:#334155;padding-left:10px;padding-right:10px}
+body.fz-s main{zoom:.88} body.fz-l main{zoom:1.12}
+@media(max-width:600px){
+  .chfab{display:none}              /* 章節與搜尋都在上方工具列，手機不再浮在內文上 */
+  .top{width:38px;height:38px;right:10px;bottom:12px;opacity:.85}
+  .backpill{left:8px;bottom:12px;max-width:calc(100% - 70px)}
+  .backpill button{font-size:14px;padding:8px 4px 8px 12px}
+  .backpill .bx{padding:8px 10px 8px 4px}
+  .tblwrap table{font-size:14px}
+  .tblwrap th,.tblwrap td{padding:6px 6px}
+  h2{font-size:20px} h3{font-size:18px}
+  .modebar{overflow-x:auto;justify-content:flex-start;flex-wrap:nowrap}
+  .modebar button{flex:0 0 auto}
+}
+/* 手機字級統一與卡片式表格（2026-11-25 第二版） */
+@media(max-width:600px){
+  body{font-size:16px;line-height:1.75}
+  .core{font-size:15.5px}
+  table.tnum{font-size:13.5px}
+  table.tnum th,table.tnum td{min-width:3.2em}
+  table.tnum th:first-child,table.tnum td:first-child{min-width:6em}
+  .tblwrap.stackwrap{overflow:visible}
+  table.stack,table.stack tbody,table.stack thead,table.stack tr,table.stack td,table.stack th{display:block;width:auto;min-width:0!important}
+  table.stack{border:0;background:none;font-size:15px;margin:8px 0}
+  table.stack tr.thdr{display:none}
+  table.stack tr.tcap{background:none;border:0;padding:0;margin:4px 0 6px}
+  table.stack tr.tcap th{font-weight:700;color:#9f1239;padding:0}
+  table.stack tr:not(.thdr):not(.tcap){background:#fff;border:1px solid var(--line);border-left:4px solid #9f1239;border-radius:8px;margin:0 0 8px;padding:5px 10px;line-height:1.6}
+  table.stack td,table.stack th{border:0;padding:2px 0;text-align:left;background:none}
+  table.stack tr:not(.tcap)>:first-child{font-weight:700;color:#1e3a8a;font-size:15.5px;border-bottom:1px dashed var(--line);padding-bottom:3px;margin-bottom:2px}
+  table.stack td[data-label]:not(:first-child)::before{content:attr(data-label) "｜";font-size:13px;color:#9f1239;font-weight:700}
+  table.stack.two td[data-label]:not(:first-child)::before{display:none}
+}
+@media(max-width:600px){ table.stack td.sh,table.stack th.sh{display:inline-block;margin-right:16px} }
+/* 🎧 聽讀模式 */
+.modebar .lisbtn{border-color:#0f766e;color:#0f766e;font-weight:700}
+.lisnow{background:#fef9c3!important;outline:3px solid #facc15;outline-offset:3px;border-radius:6px;transition:background .2s}
+tr.lisnow td,tr.lisnow th{background:#fef9c3!important}
+#lisbar{position:fixed;left:0;right:0;bottom:0;z-index:9000;background:#0f172a;color:#fff;padding:8px 10px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+#lisbar .lisst{font-size:14px;line-height:1.5;min-height:21px;margin-bottom:6px;color:#e2e8f0}
+#lisbar .lisst b{color:#fde047}
+#lisbar .lisbtns{display:flex;gap:6px;justify-content:space-between}
+#lisbar button{flex:1 1 0;min-width:0;background:#1e293b;color:#fff;border:1px solid #334155;border-radius:10px;padding:6px 2px;font-size:18px;line-height:1.1;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+#lisbar button span{font-size:11.5px;color:#cbd5e1}
+#lisbar .lisgo{background:#0f766e;border-color:#14b8a6;flex:1.4 1 0}
+#lisbar .lismic.on{background:#b91c1c;border-color:#f87171;animation:lispulse 1.2s infinite}
+#lisbar .lismic.off{opacity:.45}
+#lisbar .lisrate{font-size:13px}
+@keyframes lispulse{50%{box-shadow:0 0 0 4px rgba(248,113,113,.35)}}
+body.listening{padding-bottom:120px}
+body.listening .top,body.listening .backpill,body.listening .chfab{display:none!important}
+.glsay{display:block;width:100%;margin:8px 0 0;padding:9px;border:1px solid #14b8a6;background:#f0fdfa;color:#0f766e;border-radius:10px;font:inherit;font-size:15px;cursor:pointer}
+#lisbar .lisset{display:flex;gap:6px;margin-top:6px}
+#lisbar .lisset[hidden]{display:none}
+#lisbar .lisset button{font-size:13px;padding:8px 4px;flex-direction:row;justify-content:center}
+#lisbar .lisset2{display:flex;margin-top:6px}
+#lisbar .lisset2 button{font-size:14px;padding:9px 4px;flex-direction:row;justify-content:center;background:#334155}
+#lisbar .lisset[hidden]+.lisset2{display:none}
+
+/* 生化導讀追加 */
+.core{display:block!important}.modebar,.briefhint,.secbtn{display:none!important}
+header .tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+header .tools button,header .tools a{border:0;background:rgba(255,255,255,.2);color:inherit;border-radius:14px;padding:3px 12px;font-size:14px;text-decoration:none}
+.sp{display:inline-block;border:0;background:none;padding:0 2px;margin:0 1px;font-size:.8em;line-height:1;vertical-align:1px;cursor:pointer;opacity:.7}
+.sp.play,.say.play{opacity:1;filter:drop-shadow(0 0 2px #2563eb)}
+i.en-term{cursor:default}
+.quiz{border-top:3px solid #9f1239;margin-top:22px;padding-top:4px}
+.qhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:#9f1239}
+.qhead .cnt{font-size:13px;color:#6b7280;font-weight:400}
+.qhead button{font-size:13px;border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:12px;padding:1px 10px}
+.qhead button.t{background:#9f1239;color:#fff}
+main .q,#tm .q{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:10px 12px;margin:10px 0}
+.q .lb{font-size:13px;color:#9f1239;font-weight:700}.q .tp{font-size:13px;color:#6b7280}.q .st{margin:4px 0 8px}
+.q .o{display:block;text-align:left;background:#f8fafc;border:1px solid #e5e7eb;border-radius:9px;padding:7px 10px;margin:6px 0;font-size:16px;cursor:pointer}
+.q .o b{color:#9f1239;margin-right:6px}.q .o.ok{background:#dcfce7;border-color:#16a34a}.q .o.no{background:#fee2e2;border-color:#dc2626}
+.q.done .o{cursor:default}
+.q .exp{border-top:1px dashed #d1d5db;margin-top:8px;padding-top:6px;font-size:15.5px}
+.q .exp ul{list-style:none;padding-left:2px;margin:6px 0}.q .exp li{margin:3px 0}
+.v{font-weight:700}.v.ok{color:#16a34a}.v.no{color:#dc2626}
+.fig{background:#f3f4f6;border-radius:8px;padding:6px 10px;font-size:14.5px;color:#4b5563;margin:4px 0 6px}
+.glz{background:#eff6ff;border-radius:8px;padding:6px 10px;margin-top:6px;font-size:14.5px}.glz b{color:#1d4ed8}
+#tm{position:fixed;inset:0;background:#fafaf9;z-index:25;overflow:auto;display:none}#tm.show{display:block}
+#tm .in{max-width:760px;margin:0 auto;padding:12px 14px 120px}
+#tm .top{position:sticky;top:0;background:#9f1239;color:#fff;margin:-12px -14px 12px;padding:8px 14px;display:flex;align-items:center;gap:8px;z-index:2}
+#tm .top b{flex:1}#tm .top button{background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:14px;padding:3px 12px;font-size:14px}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.pick button{border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:14px;padding:4px 12px;font-size:14.5px}
+.pick button.on{background:#9f1239;color:#fff}
+.go{display:block;width:100%;border:0;background:#9f1239;color:#fff;border-radius:12px;padding:10px;font-size:17px;margin:12px 0}.go.gray{background:#6b7280}
+.tprog{height:6px;background:#e5e7eb;border-radius:3px;margin:6px 0 10px;overflow:hidden}.tprog i{display:block;height:100%;background:#16a34a}
+.hist{width:100%;border-collapse:collapse;font-size:14px}.hist td{border-bottom:1px solid #e5e7eb;padding:4px 2px}
+.score{font-size:34px;font-weight:700;color:#9f1239;text-align:center;margin:10px 0 0}
+.redo2{font-size:13px;border:1px solid #6b7280;background:#fff;border-radius:12px;padding:2px 10px}
+.lead2{color:#4b5563}
+.chtest{display:block;width:100%;border:0;background:#9f1239;color:#fff;border-radius:12px;padding:10px;font-size:16px;margin:16px 0}
+.q button.sp,#tm .q button.sp{display:inline-block;width:auto;margin:0 1px;padding:0 2px;border:0;background:none;font-size:.8em;min-height:0}
+.lisfab{position:fixed;right:14px;bottom:18px;z-index:15;border:0;background:#9f1239;color:#fff;border-radius:24px;padding:10px 16px;font-size:16px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+body.listening .lisfab{display:none}
+
+/* 營養學導讀追加 */
+header{background:linear-gradient(135deg,#0f766e,#2563eb)}
+.tw{background:#ecfeff;border:1px solid #67e8f9;border-left:5px solid #0891b2;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+.tw b.t{color:#0e7490}
+.q .lb.self{color:#7c3aed}
+.chnav2{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:18px 0;font-size:15px}.chnav2 a{color:#0f766e;text-decoration:none;border:1px solid #99f6e4;border-radius:14px;padding:4px 12px;background:#f0fdfa}
+main .q .exp,#tm .q .exp{display:block}
+@media (prefers-color-scheme:dark){.tw{background:#083344;border-color:#155e75;color:#e0f2fe}}
+</style></head>
+<body id="top" data-ch="6">
+<header>
+  <div class="book">營養師國考・營養學導讀（依《透視營養學》12 版章節，數值用台灣標準）</div>
+  <h1>第 6 章　脂質</h1>
+  <div class="en">Chapter 6 Lipids</div>
+  <div class="tools"><button id="lisBtn">🎧 聽讀</button><button data-test="all">📝 本章測驗（52 題）</button><a href="#s0">目錄</a><a href="index.html">全部章節</a></div>
+</header>
+<main>
+<nav class="toc"><b>本章目錄</b><a href="#s0">本章地圖</a><a href="#s1">6.1 三酸甘油酯與脂肪酸</a><a href="#s2">6.2 食物來源與油脂酸敗</a><a href="#s3">6.3 三酸甘油酯的功能、類二十碳酸</a><a href="#s4">6.4 磷脂質</a><a href="#s5">6.5 固醇類</a><a href="#s6">6.6 油脂攝取量的建議</a><a href="#s7">6.7 消化與吸收</a><a href="#s8">6.8 血液中的脂質運送</a><a href="#s9">6.9 脂肪與心血管疾病</a><a href="#s10">本章重點整理</a></nav>
+<div class="note">脂肪酸的氧化與合成、膽固醇合成路徑在第 9 章和《生化導讀》第 3 章。這一章抓營養學重點：<b>脂肪酸命名、哪種油含哪種脂肪酸、消化吸收、脂蛋白、心血管健康</b>。</div>
+<section class="sec" id="s0">
+<h2>本章地圖：油脂從盤子到血管</h2>
+<div class="en">Big picture — Lipids</div>
+<div class="lead"><b>破題</b> <span class="key">脂質包括三酸甘油酯（食物與體脂肪的主角）、磷脂質（細胞膜、乳化劑）、固醇類（膽固醇）。脂肪不溶於水，所以消化要靠膽汁乳化、吸收要靠微膠粒、運送要靠脂蛋白。</span></div>
+<figure class="pic"><svg viewBox="0 0 480 170" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="a6" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<rect x="4" y="40" width="84" height="70" rx="10" fill="#f5f3ff" stroke="#7c3aed"/><text x="46" y="68" font-weight="700">食物油脂</text><text x="46" y="88">三酸甘油酯</text>
+<rect x="100" y="40" width="84" height="70" rx="10" fill="#f5f3ff" stroke="#7c3aed"/><text x="142" y="68" font-weight="700">膽汁乳化</text><text x="142" y="88">胰脂解酶</text>
+<rect x="196" y="40" width="84" height="70" rx="10" fill="#f5f3ff" stroke="#7c3aed"/><text x="238" y="68" font-weight="700">微膠粒</text><text x="238" y="88">進小腸細胞</text>
+<rect x="292" y="40" width="84" height="70" rx="10" fill="#f5f3ff" stroke="#7c3aed"/><text x="334" y="68" font-weight="700">乳糜微粒</text><text x="334" y="88">走淋巴</text>
+<rect x="388" y="40" width="88" height="70" rx="10" fill="#f5f3ff" stroke="#7c3aed"/><text x="432" y="62" font-weight="700">組織使用</text><text x="432" y="82">或脂肪儲存</text><text x="432" y="100">殘餘回肝臟</text>
+<path d="M88,75 L98,75 M184,75 L194,75 M280,75 L290,75 M376,75 L386,75" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#a6)"/>
+<text x="240" y="150" fill="#5b21b6">肝臟再把脂肪做成 VLDL → IDL → LDL；HDL 把多餘膽固醇送回肝臟</text>
+</g></svg><figcaption>脂肪不溶於水，每一步都需要「幫手」把它包起來。</figcaption></figure>
+<div class="nut"><b class="t">考試怎麼考</b>：111～115 年 52 題，是營養學最常考的章節之一。最多的是<b>食物油脂的脂肪酸組成</b>（13 題）、<b>消化吸收</b>（8 題）、<b>脂蛋白</b>（8 題）、<b>功能與 ω-3</b>（7 題）。</div>
+</section>
+
+<section class="sec" id="s1">
+<h2><span class="no">6.1</span>三酸甘油酯與脂肪酸</h2>
+<div class="en">Triglycerides and Fatty Acids</div>
+<div class="oneline">脂肪酸依碳數（短、中、長鏈）、雙鍵數（飽和、單元、多元不飽和）、第一個雙鍵的位置（ω-3、ω-6、ω-9）、順式或反式分類。</div>
+<ul class="dots">
+<li><b class="gl" data-gl="tg">三酸甘油酯</b>：甘油＋3 個脂肪酸，占食物脂質約 95%。</li>
+<li><b>鏈長</b>：短鏈（&lt; 6 碳，奶油）、中鏈（6～12 碳，椰子油、棕櫚仁油）、長鏈（≥ 14 碳，大部分油脂）。</li>
+<li><b>寫法</b>：18:2 n-6 ＝ 18 碳、2 個雙鍵、第一個雙鍵在甲基端第 6 碳；Δ9 表示從<b>羧基端</b>數第 9 碳。</li>
+<li><b>反式脂肪</b>：部分氫化油（已禁用）會產生；反芻動物的乳、肉（牛油、奶油）天然含少量。</li>
+</ul>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>脂肪酸</th><th>寫法</th><th>重點</th></tr>
+<tr><td data-label="脂肪酸"><b>硬脂酸</b> <i class="en-term">stearic acid</i></td><td data-label="寫法">18:0</td><td data-label="重點">人體用 <b>Δ9 去飽和酶</b>轉成油酸</td></tr>
+<tr><td data-label="脂肪酸"><b>油酸</b> <i class="en-term">oleic acid</i></td><td data-label="寫法">18:1 n-9</td><td data-label="重點">橄欖油、芥花油最多</td></tr>
+<tr><td data-label="脂肪酸"><b class="gl" data-gl="efa">亞麻油酸</b> <i class="en-term">linoleic acid</i></td><td data-label="寫法">18:2 n-6</td><td data-label="重點">必需；葵花油、紅花籽油、玉米油、大豆油</td></tr>
+<tr><td data-label="脂肪酸"><b>α-次亞麻油酸</b> <i class="en-term">alpha-linolenic acid</i></td><td data-label="寫法">18:3 n-3</td><td data-label="重點">必需；亞麻仁油、奇亞籽、核桃、芥花油、大豆油</td></tr>
+<tr><td data-label="脂肪酸"><b>花生四烯酸</b> <i class="en-term">arachidonic acid</i></td><td data-label="寫法">20:4 n-6</td><td data-label="重點">由亞麻油酸轉來；做 2 系列前列腺素</td></tr>
+<tr><td data-label="脂肪酸"><b>EPA</b></td><td data-label="寫法">20:5 n-3</td><td data-label="重點">魚油；做 3 系列前列腺素</td></tr>
+<tr><td data-label="脂肪酸"><b>DHA</b></td><td data-label="寫法">22:6 n-3（Δ4,7,10,13,16,19）</td><td data-label="重點">魚油；集中在視網膜和腦</td></tr>
+</table></div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="6.1">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="111-1-4102-14"></div><div class="q" data-id="112-1-4102-12"></div><div class="q" data-id="111-2-4102-14"></div><div class="q" data-id="112-2-4102-14"></div><div class="q" data-id="115-2-4102-28"></div></div></div>
+</section>
+
+<section class="sec" id="s2">
+<h2><span class="no">6.2</span>食物來源與油脂酸敗</h2>
+<div class="en">Food Sources of Triglycerides and Rancidity</div>
+<div class="oneline">飽和：動物油、椰子油、棕櫚油；單元不飽和：橄欖油、芥花油、苦茶油、花生油；n-6 多：葵花、紅花籽、玉米、大豆油；n-3 多：亞麻仁油、奇亞籽、核桃、魚油。</div>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>油脂</th><th>最多的脂肪酸</th><th>考點</th></tr>
+<tr><td data-label="油脂"><b>椰子油、棕櫚仁油</b></td><td data-label="最多的脂肪酸">月桂酸（12:0）等中鏈飽和</td><td data-label="考點">富含中鏈脂肪酸；亞麻油酸最少；不是反式脂肪</td></tr>
+<tr><td data-label="油脂"><b>奶油</b></td><td data-label="最多的脂肪酸">飽和（棕櫚酸）</td><td data-label="考點">含<b>短鏈</b>脂肪酸（丁酸）；天然含少量反式脂肪</td></tr>
+<tr><td data-label="油脂"><b>牛油、豬油、雞油</b></td><td data-label="最多的脂肪酸">飽和＋油酸</td><td data-label="考點">牛油（反芻動物）天然含反式脂肪</td></tr>
+<tr><td data-label="油脂"><b>橄欖油</b></td><td data-label="最多的脂肪酸">油酸（18:1）</td><td data-label="考點">單元不飽和；n-3 很少</td></tr>
+<tr><td data-label="油脂"><b>芥花油</b></td><td data-label="最多的脂肪酸">油酸</td><td data-label="考點">亞麻油酸約 20%、次亞麻油酸約 10%；<b>n-6/n-3 最低</b>；不含 EPA、DHA</td></tr>
+<tr><td data-label="油脂"><b>葵花油、紅花籽油、玉米油</b></td><td data-label="最多的脂肪酸">亞麻油酸</td><td data-label="考點">n-3 很少</td></tr>
+<tr><td data-label="油脂"><b>大豆油</b></td><td data-label="最多的脂肪酸">亞麻油酸</td><td data-label="考點">次亞麻油酸約 7%</td></tr>
+<tr><td data-label="油脂"><b>亞麻仁油（亞麻籽油）</b></td><td data-label="最多的脂肪酸">α-次亞麻油酸（約 50%）</td><td data-label="考點">植物油中 n-3 最多</td></tr>
+<tr><td data-label="油脂"><b>魚油</b></td><td data-label="最多的脂肪酸">EPA、DHA</td><td data-label="考點">多元不飽和；冷水魚多</td></tr>
+</table></div>
+<p><b>酸敗</b> <i class="en-term">rancidity</i>：不飽和脂肪酸的雙鍵被氧化，產生難聞的味道。光、熱、氧氣、金屬離子會加速。預防：抗氧化劑（維生素 E、BHA、BHT）、密封、充氮或真空、避光、低溫、氫化（減少雙鍵）。<b>脂肪替代物</b>：澱粉衍生物、纖維、蛋白質微粒等。</p>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="6.2">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="113-1-4102-13"></div><div class="q" data-id="113-2-4102-13"></div><div class="q" data-id="112-1-4102-11"></div><div class="q" data-id="113-1-4102-17"></div><div class="q" data-id="111-1-4102-13"></div><div class="q" data-id="114-1-4102-16"></div><div class="q" data-id="111-2-4102-10"></div><div class="q" data-id="115-1-4102-34"></div><div class="q" data-id="115-2-4102-11"></div><div class="q" data-id="115-1-4102-2"></div><div class="q" data-id="112-1-4102-13"></div><div class="q" data-id="115-2-4102-27"></div><div class="q" data-id="114-2-4102-13"></div></div></div>
+</section>
+
+<section class="sec" id="s3">
+<h2><span class="no">6.3</span>三酸甘油酯的功能、類二十碳酸</h2>
+<div class="en">Functions of Triglycerides and Essential Fatty Acids</div>
+<div class="oneline">脂肪提供最多熱量、儲存能量、保溫與保護器官、幫助脂溶性維生素吸收；必需脂肪酸做細胞膜和類二十碳酸。</div>
+<ul class="dots">
+<li>9 大卡／公克；體脂肪是最大的能量儲存。膽固醇、磷脂質不當能量用。</li>
+<li><b class="gl" data-gl="eico">類二十碳酸</b>：n-6 的花生四烯酸 → 2 系列前列腺素與血栓素、4 系列白三烯（較促發炎、促凝血）；n-3 的 EPA → 3 系列前列腺素與血栓素、5 系列白三烯（較抗發炎、抗凝血）。</li>
+<li><b>ω-3 的作用</b>：降三酸甘油酯、抗發炎、抑制血小板凝集；DHA 集中在視網膜感光細胞和突觸膜。</li>
+<li>必需脂肪酸缺乏：皮膚乾燥脫屑、生長遲緩、傷口癒合不良。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="6.3">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="111-1-4102-15"></div><div class="q" data-id="114-1-4102-17"></div><div class="q" data-id="113-2-4102-15"></div><div class="q" data-id="113-1-4102-14"></div><div class="q" data-id="114-2-4102-17"></div><div class="q" data-id="114-1-4102-14"></div><div class="q" data-id="115-1-4102-32"></div></div></div>
+</section>
+
+<section class="sec" id="s4">
+<h2><span class="no">6.4</span>磷脂質</h2>
+<div class="en">Phospholipids</div>
+<div class="oneline">磷脂質一頭親水、一頭親油，是細胞膜的骨架和乳化劑；卵磷脂（磷脂醯膽鹼）最常見，蛋黃、黃豆多。</div>
+<p>甘油磷脂：甘油＋2 個脂肪酸＋磷酸＋含氮基團（如膽鹼）。<b>鞘脂類</b> <i class="en-term">sphingolipids</i>：以鞘胺醇代替甘油，再接一個脂肪酸，有的接磷酸膽鹼（鞘磷脂），有的接醣類（醣鞘脂）。人體會自己合成磷脂質，所以不是必需營養素。</p>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="6.4">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="112-2-4102-11"></div><div class="q" data-id="115-2-4102-10"></div></div></div>
+</section>
+
+<section class="sec" id="s5">
+<h2><span class="no">6.5</span>固醇類</h2>
+<div class="en">Sterols</div>
+<div class="oneline">膽固醇只在動物性食物，人體大多自己合成；它是細胞膜、膽酸、固醇類荷爾蒙、維生素 D 的原料；植物固醇可降低膽固醇吸收。</div>
+<ul class="dots">
+<li>由膽固醇做成：膽酸、雌二醇、睪固酮、可體松、醛固酮、維生素 D₃（皮膚的 7-去氫膽固醇）。<b>植物固醇不是</b>由膽固醇合成。</li>
+<li>植物固醇：植物油、堅果種子最多，穀類豆類次之，新鮮葉菜最少；機能性食品另外添加。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="6.5">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="113-1-4102-15"></div><div class="q" data-id="113-2-4102-17"></div><div class="q" data-id="112-2-4102-15"></div></div></div>
+</section>
+
+<section class="sec" id="s6">
+<h2><span class="no">6.6</span>油脂攝取量的建議</h2>
+<div class="en">Recommendations for Fat Intake</div>
+<div class="oneline">國人脂質 AMDR 20～30%；飽和 &lt; 10%；n-6 4～8%；n-3 0.6～1.2%；反式 &lt; 1%。</div>
+<div class="tw"><b class="t">🇹🇼 國人 DRIs 第八版（脂質 111 年新增）</b><br>・脂質 AMDR：成人 20～30%（1～3 歲 30～40%；嬰兒 AI 0～6 月 50%、7～12 月 40%）。<br>・飽和脂肪酸 &lt; 10%；n-6 多元不飽和（亞麻油酸）4～8%；n-3（次亞麻油酸、EPA、DHA）0.6～1.2%；反式脂肪酸 &lt; 1%。<br>・書上美國的脂肪 AMDR 20～35% 不要背。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="6.6">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-1-4102-33"></div></div></div>
+</section>
+
+<section class="sec" id="s7">
+<h2><span class="no">6.7</span>油脂的消化和吸收</h2>
+<div class="en">Lipid Digestion and Absorption</div>
+<div class="oneline">口腔（舌脂解酶）和胃（胃脂解酶）消化少量；主要在小腸：CCK 讓膽囊釋出膽汁乳化，胰脂解酶切成 2-單酸甘油酯＋2 個脂肪酸，膽鹽包成微膠粒送進小腸細胞。</div>
+<ul class="dots">
+<li><b>膽汁</b>：肝臟製造、膽囊儲存；只乳化、不分解。膽酸接甘胺酸或牛磺酸成為膽鹽（雙親性），約 95% 在迴腸回收（腸肝循環）。</li>
+<li><b>微膠粒</b> <i class="en-term">micelles</i>：膽鹽包著脂肪酸、單酸甘油酯、膽固醇、脂溶性維生素，送到小腸細胞表面。</li>
+<li>小腸細胞內重組成三酸甘油酯 → 包成<b>乳糜微粒</b> → 淋巴 → 血液。正常約 95% 的脂肪被吸收。</li>
+<li><b>中鏈三酸甘油酯（MCT）</b>不需膽鹽和微膠粒，直接經門靜脈到肝臟，適合脂肪吸收不良（短腸症、克隆氏症、胰臟功能不全）；但容易生成酮體。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="6.7">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="114-2-4102-16"></div><div class="q" data-id="111-2-4102-13"></div><div class="q" data-id="112-1-4102-15"></div><div class="q" data-id="113-1-4102-16"></div><div class="q" data-id="112-1-4102-14"></div><div class="q" data-id="114-1-4102-12"></div><div class="q" data-id="115-2-4102-26"></div><div class="q" data-id="114-1-4102-15"></div></div></div>
+</section>
+
+<section class="sec" id="s8">
+<h2><span class="no">6.8</span>血液中的脂質運送</h2>
+<div class="en">Transporting Lipids in the Blood</div>
+<div class="oneline">乳糜微粒運膳食脂肪；VLDL 運肝臟做的脂肪，變成 IDL、LDL；LDL 送膽固醇到組織；HDL 把膽固醇送回肝臟（逆向運輸）。</div>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>脂蛋白</th><th>從哪裡來、運什麼</th><th>主要脂蛋白元</th></tr>
+<tr><td data-label="脂蛋白"><b class="gl" data-gl="lpo">乳糜微粒</b></td><td data-label="從哪裡來、運什麼">小腸；膳食三酸甘油酯（飯後出現，空腹 12 小時後消失）</td><td data-label="主要脂蛋白元">B-48（只在這裡）、C-II、E</td></tr>
+<tr><td data-label="脂蛋白"><b>VLDL</b></td><td data-label="從哪裡來、運什麼">肝臟；肝臟合成的三酸甘油酯（吃太多糖也會增加）</td><td data-label="主要脂蛋白元">B-100、C-II、E</td></tr>
+<tr><td data-label="脂蛋白"><b>LDL</b></td><td data-label="從哪裡來、運什麼">VLDL 變來；把膽固醇送到組織（「壞」膽固醇）</td><td data-label="主要脂蛋白元">B-100（LDL 受體認它）</td></tr>
+<tr><td data-label="脂蛋白"><b>HDL</b></td><td data-label="從哪裡來、運什麼">肝臟、小腸；把膽固醇送回肝臟（膽固醇逆向運輸）</td><td data-label="主要脂蛋白元">A-I（活化 LCAT）</td></tr>
+</table></div>
+<ul class="dots">
+<li><b>脂蛋白脂解酶</b>在微血管內皮，被 Apo C-II 活化，把乳糜微粒、VLDL 的三酸甘油酯切成脂肪酸給組織。</li>
+<li>Apo E 讓乳糜微粒殘餘物、IDL 被肝臟回收。</li>
+<li>細胞內膽固醇多 → SREBP 不活化 → <b>LDL 受體轉錄降低</b>、HMG-CoA 還原酶被抑制。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="6.8">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="112-2-4102-12"></div><div class="q" data-id="114-1-4102-18"></div><div class="q" data-id="113-2-4102-14"></div><div class="q" data-id="113-2-4102-18"></div><div class="q" data-id="111-2-4102-12"></div><div class="q" data-id="115-1-4102-31"></div><div class="q" data-id="114-2-4102-15"></div><div class="q" data-id="115-2-4102-25"></div></div></div>
+</section>
+
+<section class="sec" id="s9">
+<h2><span class="no">6.9</span>脂肪與心血管疾病</h2>
+<div class="en">Fat Intake and Cardiovascular Disease</div>
+<div class="oneline">LDL（特別是氧化型、小而緻密的 LDL）越多、HDL 越少，動脈粥狀硬化風險越高；飲食上減少飽和與反式脂肪、多吃可溶性纖維、植物固醇、n-3。</div>
+<ul class="dots">
+<li>動脈粥狀硬化：LDL 進入血管壁被氧化 → 巨噬細胞吞入成泡沫細胞 → 斑塊。</li>
+<li>會升高 LDL：飽和脂肪、反式脂肪、椰子油等；會降低 LDL：以不飽和脂肪取代飽和脂肪、可溶性纖維、植物固醇（每天約 2 公克）、黃豆蛋白。</li>
+<li>堅果護心成分：植物固醇、α-次亞麻油酸、單元不飽和脂肪、多酚、精胺酸、纖維。</li>
+</ul>
+<div class="tw"><b class="t">🇹🇼 台灣標準</b>：代謝症候群用國健署定義，五項中三項以上：腰圍男 ≥ 90、女 ≥ 80 公分；血壓 ≥ 130/85 mmHg；空腹血糖 ≥ 100 mg/dL；三酸甘油酯 ≥ 150 mg/dL；HDL 男 &lt; 40、女 &lt; 50 mg/dL。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="6.9">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="111-1-4102-12"></div><div class="q" data-id="115-1-4102-35"></div><div class="q" data-id="112-2-4102-13"></div><div class="q" data-id="113-2-4102-16"></div><div class="q" data-id="111-1-4102-16"></div></div></div>
+</section>
+
+<section class="sec" id="s10">
+<h2>本章重點整理</h2>
+<div class="sum"><b class="t">必背</b><ul>
+<li>ω 從甲基端數、Δ 從羧基端數；亞麻油酸 18:2 n-6、次亞麻油酸 18:3 n-3、EPA 20:5、DHA 22:6；人體有 Δ9（硬脂酸→油酸），缺 Δ12、Δ15。</li>
+<li>中鏈：椰子油、棕櫚仁油；短鏈：奶油；n-3：亞麻仁油、芥花油（n-6/n-3 最低）、魚油；天然反式：牛油、奶油。</li>
+<li>膽固醇不提供熱量、只在動物性食物、多數自己合成；做膽酸、固醇荷爾蒙、維生素 D。</li>
+<li>🇹🇼 脂質 20～30%、飽和 &lt; 10%、n-6 4～8%、n-3 0.6～1.2%、反式 &lt; 1%。</li>
+<li>CCK → 膽囊釋出膽汁；膽鹽＝膽酸＋甘胺酸／牛磺酸，95% 腸肝循環；微膠粒幫助吸收；MCT 走門靜脈、易生酮。</li>
+<li>乳糜微粒（B-48，空腹消失）、VLDL、LDL（B-100）、HDL（A-I，逆向運輸）；C-II 活化脂蛋白脂解酶。</li>
+<li>氧化型 LDL、小而緻密 LDL 最能預測心血管風險；ω-3 降三酸甘油酯、抗發炎、抗凝血。</li>
+</ul></div>
+</section>
+<button class="chtest" data-test="all">📝 做本章測驗（52 題，可選範圍、記錄成績）</button>
+<nav class="chnav2"><a href="nut_ch05.html">← 第 5 章 碳水化合物</a><a href="index.html">全部章節</a><a href="nut_ch07.html">第 7 章 蛋白質 →</a></nav><footer>依《透視營養學》第 6 章架構整理；數值用國人 DRIs 第八版、國健署代謝症候群判定標準。國考題與答案來自考選部，部分參考解析沿用本專案題庫。</footer>
+
+</main>
+<button class="lisfab" onclick="document.getElementById('lisBtn').click()" aria-label="從這裡開始聽讀">🎧 從這裡聽</button>
+<script>var CH_NO="06",CH_TITLE="第 6 章",D=[{"id": "111-1-4102-14", "s": "6.1", "l": "111-1 第 14 題", "t": "食物油脂的主要成分", "q": "動物油中含量最多的脂質成分是：", "o": ["三酸甘油酯", "磷脂質", "膽固醇", "游離脂肪酸"], "a": "A", "e": "食物中的脂質約 95% 是三酸甘油酯（甘油＋3 個脂肪酸），動物油、植物油都一樣；磷脂質、膽固醇只占一小部分。", "x": ["A ✓ 約 95%", "B ✕ 少量", "C ✕ 少量", "D ✕ 少量"], "w": "", "g": []}, {"id": "112-1-4102-12", "s": "6.1", "l": "112-1 第 12 題", "t": "ω-3 與 ω-6 的命名", "q": "下列有關必需脂肪酸的敘述，何者錯誤？", "o": ["必需從食物中獲得，才能維持身體健康", "亞麻油酸（Linoleic acid）是主要的 ω-3 脂肪酸", "如果第一個雙鍵始於甲基端的第三個碳，就是 ω-3 脂肪酸", "α-次亞麻油酸（Alpha-linolenic acid）第一個雙鍵位於 n 端數過來第三個碳上"], "a": "B", "e": "從甲基端（ω 端、n 端）數，第一個雙鍵在第 3 個碳是 ω-3，在第 6 個碳是 ω-6。亞麻油酸（18:2）是 ω-6；α-次亞麻油酸（18:3）是 ω-3。", "x": ["A ✕ 正確", "B ✓ 錯：亞麻油酸是 ω-6", "C ✕ 正確", "D ✕ 正確"], "w": "", "g": []}, {"id": "111-2-4102-14", "s": "6.1", "l": "111-2 第 14 題", "t": "必需脂肪酸的功能", "q": "有關必需脂肪酸的敘述，下列何者正確？", "o": ["能讓細胞膜保持流動而有彈性", "只有 ω-3 脂肪酸可以組成類二十碳", "胎兒和嬰兒視網膜的發育需要 ω-6 脂肪酸", "ω-6 組合而成的 α-次亞麻油酸屬於必需脂肪酸"], "a": "A", "e": "必需脂肪酸（亞麻油酸 ω-6、α-次亞麻油酸 ω-3）是細胞膜磷脂質的成分，讓膜保持流動與彈性。ω-6 和 ω-3 都能做成類二十碳酸；視網膜和腦發育需要的是 ω-3 的 DHA；α-次亞麻油酸是 ω-3。", "x": ["A ✓ 正確", "B ✕ ω-6 也可以", "C ✕ 是 ω-3 的 DHA", "D ✕ 它是 ω-3"], "w": "", "g": []}, {"id": "112-2-4102-14", "s": "6.1", "l": "112-2 第 14 題", "t": "DHA 的結構", "q": "下列何者為 docosahexaenoic acid（DHA）？", "o": ["20：5 n-3, △ =5, 8, 11, 14, 17", "20：4 n-6, △ =5, 8, 11, 14", "18：3 n-3, △ =9, 12, 15", "22：6 n-3, △ =4, 7, 10, 13, 16, 19"], "a": "D", "e": "DHA＝二十二碳六烯酸：22 個碳、6 個雙鍵、ω-3，雙鍵從羧基端數在第 4、7、10、13、16、19 碳。A 是 EPA（20:5 n-3）；B 是花生四烯酸（20:4 n-6）；C 是 α-次亞麻油酸（18:3 n-3）。", "x": ["A ✕ EPA", "B ✕ 花生四烯酸", "C ✕ α-次亞麻油酸", "D ✓ DHA"], "w": "", "g": [["docosahexaenoic acid", "二十二碳六烯酸"], ["DHA", "二十二碳六烯酸"]]}, {"id": "115-2-4102-28", "s": "6.1", "l": "115-2 第 28 題", "t": "Δ9 去飽和酶", "q": "人體可由膳食攝取的硬脂酸（stearic acid, C18：0）轉化為油酸（oleic acid, C18：1），其主要機制為何？", "o": ["體內具有Δ3去飽和酶，可在硬脂酸的第9個碳引入一個雙鍵", "體內具有Δ6去飽和酶，可在硬脂酸的第3個碳引入一個雙鍵", "體內具有Δ12去飽和酶，可在硬脂酸的第6個碳引入一個雙鍵", "體內具有Δ9去飽和酶，可在硬脂酸的第9個碳引入一個雙鍵"], "a": "D", "e": "人體有 Δ9 去飽和酶，可以在硬脂酸（18:0）從羧基端數第 9 個碳加一個雙鍵，變成油酸（18:1 n-9）。人體沒有 Δ12、Δ15 去飽和酶，所以不能自己做亞麻油酸和次亞麻油酸，它們才是必需脂肪酸。", "x": ["A ✕ ", "B ✕ Δ6 用在延長多元不飽和脂肪酸", "C ✕ 人體沒有 Δ12", "D ✓ 正確"], "w": "", "g": []}, {"id": "113-1-4102-13", "s": "6.2", "l": "113-1 第 13 題", "t": "中鏈脂肪酸的來源", "q": "下列何者富含中鏈脂肪酸？", "o": ["可可脂（cocoa butter）", "奶油（butter）", "棕櫚仁油（palm kernel oil）", "亞麻籽油（linseed (flax) oil）"], "a": "C", "e": "棕櫚仁油和椰子油富含中鏈和中短鏈飽和脂肪酸（月桂酸、辛酸、癸酸）。可可脂主要是硬脂酸、棕櫚酸、油酸；奶油有一些短鏈脂肪酸但不算富含中鏈；亞麻籽油富含 α-次亞麻油酸。", "x": ["A ✕ 長鏈為主", "B ✕ 短鏈較特別", "C ✓ 中鏈多", "D ✕ n-3 多"], "w": "", "g": [["linseed", "亞麻籽"], ["flax", "亞麻"]]}, {"id": "113-2-4102-13", "s": "6.2", "l": "113-2 第 13 題", "t": "短鏈脂肪酸的來源", "q": "下列何者含較多短鏈脂肪酸？", "o": ["葵花油", "奶油", "氫化油", "花生油"], "a": "B", "e": "乳脂肪（奶油）含丁酸等短鏈脂肪酸，是飲食中少數的短鏈脂肪酸來源。植物油以長鏈脂肪酸為主。", "x": ["A ✕", "B ✓", "C ✕", "D ✕"], "w": "", "g": []}, {"id": "112-1-4102-11", "s": "6.2", "l": "112-1 第 11 題", "t": "亞麻油酸含量最少的油", "q": "下列油脂，何者 linoleic acid 含量最少？", "o": ["椰子油", "雞油", "玉米油", "芥花籽油"], "a": "A", "e": "椰子油大部分是飽和脂肪酸（月桂酸等中鏈脂肪酸），亞麻油酸只有約 2%；雞油、玉米油、芥花油都含較多亞麻油酸。", "x": ["A ✓ 飽和脂肪為主", "B ✕ 約 20%", "C ✕ 約 50%", "D ✕ 約 20%"], "w": "", "g": [["linoleic acid", "亞麻油酸"]]}, {"id": "113-1-4102-17", "s": "6.2", "l": "113-1 第 17 題", "t": "油脂的主要脂肪酸", "q": "有關膳食油脂的脂肪酸組成，下列何者正確？", "o": ["椰子油中最大量脂肪酸為中鏈脂肪酸的辛酸（caprylic acid, C8:0）", "橄欖油中最大量脂肪酸為單元不飽和脂肪酸的芥酸（erucic acid, C22:1）", "亞麻籽油（linseed (flax) oil）中最大量脂肪酸為α-次亞麻油酸（α-linolenic acid, C18:3 n-3）", "芥花油（canola oil）含有EPA與DHA"], "a": "C", "e": "亞麻籽油最多的是 α-次亞麻油酸（約 50%）。椰子油最多的是月桂酸（C12:0），不是辛酸；橄欖油最多的是油酸（C18:1），芥酸在傳統菜籽油；芥花油是植物油，不含 EPA、DHA（它們主要在魚油）。", "x": ["A ✕ 最多的是月桂酸", "B ✕ 最多的是油酸", "C ✓ 正確", "D ✕ EPA、DHA 在魚油"], "w": "", "g": [["linseed", "亞麻籽"], ["flax", "亞麻"], ["EPA", "二十碳五烯酸"], ["DHA", "二十二碳六烯酸"]]}, {"id": "111-1-4102-13", "s": "6.2", "l": "111-1 第 13 題", "t": "n-6/n-3 比最低的油", "q": "下列何種植物油的 n-6/n-3 比最低？", "o": ["葵花油", "大豆油", "橄欖油", "芥花油"], "a": "D", "e": "芥花油的次亞麻油酸（n-3）約占 9～10%，n-6/n-3 約 2:1，是常見植物油中最低的。葵花油、大豆油的 n-6 很多；橄欖油主要是油酸（n-9），n-3 很少，比值也高。", "x": ["A ✕ n-6 非常多", "B ✕ n-6 多", "C ✕ n-3 很少", "D ✓ 約 2:1，最低"], "w": "", "g": []}, {"id": "114-1-4102-16", "s": "6.2", "l": "114-1 第 16 題", "t": "同時富含亞麻油酸和次亞麻油酸的油", "q": "下列植物油何者富含亞麻油酸（18:2 n-6）與次亞麻油酸（18:3 n-3）？", "o": ["橄欖油", "芥花油", "葵花油", "玉米油"], "a": "B", "e": "芥花油含亞麻油酸約 20%、次亞麻油酸約 10%，兩種必需脂肪酸都豐富。橄欖油以油酸為主；葵花油、玉米油亞麻油酸多但次亞麻油酸很少。", "x": ["A ✕ 油酸為主", "B ✓ 兩者都多", "C ✕ n-3 很少", "D ✕ n-3 很少"], "w": "", "g": []}, {"id": "111-2-4102-10", "s": "6.2", "l": "111-2 第 10 題", "t": "α-次亞麻油酸的來源", "q": "下列食物何者含的 alpha-linolenic acid 最少？", "o": ["Walnuts", "Chia seed", "Soybean oil", "Safflow oil"], "a": "D", "e": "核桃、奇亞籽、大豆油都含不少 α-次亞麻油酸；紅花籽油幾乎全是亞麻油酸（n-6）或油酸，n-3 最少。", "x": ["A ✕ 含量多", "B ✕ 含量很多", "C ✕ 約 7%", "D ✓ 最少"], "w": "", "g": [["alpha-linolenic acid", "α-次亞麻油酸"], ["Walnuts", "核桃"]]}, {"id": "115-1-4102-34", "s": "6.2", "l": "115-1 第 34 題", "t": "α-次亞麻油酸含量高的油", "q": "下列何種油的α-linolenic acid含量相對最高？", "o": ["玉米油（corn oil）", "大豆油（soybean oil）", "亞麻仁油（flaxseed oil）", "葵花籽油（sunflower oil）"], "a": "C", "e": "亞麻仁油的脂肪酸有一半以上是 α-次亞麻油酸，是常見食用油中最高的。大豆油約 7%；玉米油、葵花籽油以 n-6 的亞麻油酸為主，α-次亞麻油酸很少。", "x": ["A ✕", "B ✕", "C ✓", "D ✕"], "w": "", "g": [["α-linolenic acid", "α-次亞麻油酸"]]}, {"id": "115-2-4102-11", "s": "6.2", "l": "115-2 第 11 題", "t": "食物與主要脂肪型態", "q": "下列那一組食物與其主要脂質型態的配對正確？", "o": ["花生－飽和脂肪酸", "魚油－多元不飽和脂肪酸", "奶油－單元不飽和脂肪酸", "椰子－反式脂肪酸"], "a": "B", "e": "魚油富含 EPA、DHA，屬於多元不飽和脂肪酸。花生油以單元（油酸）和多元不飽和為主；奶油以飽和為主；椰子以飽和為主，天然不含反式脂肪。", "x": ["A ✕ 不飽和為主", "B ✓ 正確", "C ✕ 飽和為主", "D ✕ 飽和為主"], "w": "", "g": []}, {"id": "115-1-4102-2", "s": "6.2", "l": "115-1 第 2 題", "t": "天然反式脂肪", "q": "下列何者含有反式脂肪酸？", "o": ["葵花油", "牛油", "豬油", "花生油"], "a": "B", "e": "反芻動物（牛、羊）瘤胃裡的細菌會對不飽和脂肪酸進行生物氫化，產生少量天然反式脂肪酸，所以牛油、羊油與乳脂含有反式脂肪酸。豬不是反芻動物；葵花油、花生油等未經氫化的植物油幾乎不含反式脂肪酸。", "x": ["A ✕", "B ✓", "C ✕", "D ✕"], "w": "", "g": []}, {"id": "112-1-4102-13", "s": "6.2", "l": "112-1 第 13 題", "t": "防止油脂酸敗", "q": "下列有關防止油脂酸敗的方法，何者錯誤？", "o": ["添加抗氧化劑", "添加 BHA 或 BHT", "儘量避免油脂氧化", "密封保存，並放置在光線充足的地方"], "a": "D", "e": "光、熱、氧氣、金屬離子會加速不飽和脂肪酸氧化酸敗。防止方法：加抗氧化劑（BHA、BHT、維生素 E）、隔絕氧氣、密封、避光、低溫保存。放在光線充足處反而加速酸敗。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✕ 正確", "D ✓ 錯：要避光"], "w": "", "g": [["BHA", "丁基羥基甲氧苯（抗氧化劑）"], ["BHT", "二丁基羥基甲苯（抗氧化劑）"]]}, {"id": "115-2-4102-27", "s": "6.2", "l": "115-2 第 27 題", "t": "抑制油脂酸敗", "q": "下列何種方式無法抑制食物中多元不飽和脂肪酸被氧化所造成的酸敗現象？", "o": ["添加維生素E", "以真空或充氧方式包裝", "將油脂進行氫化作用", "將儲存溫度降至4℃以下"], "a": "B", "e": "氧氣是油脂氧化的原料：真空包裝可以，但「充氧」包裝反而加速酸敗（要充氮）。加維生素 E、氫化（減少雙鍵）、低溫都能減少酸敗。", "x": ["A ✕ 抗氧化", "B ✓ 充氧會加速氧化", "C ✕ 減少雙鍵", "D ✕ 低溫"], "w": "", "g": []}, {"id": "114-2-4102-13", "s": "6.2", "l": "114-2 第 13 題", "t": "脂肪替代物", "q": "下列何者不是製造商用來取代脂肪的油脂替代物？", "o": ["starch derivatives", "fiber", "protein", "alcohol"], "a": "D", "e": "脂肪替代物可分為以醣類為基礎（澱粉衍生物、纖維、膠類）、以蛋白質為基礎（微粒化蛋白）與以脂肪為基礎（如蔗糖聚酯）。酒精不是脂肪替代物。", "x": ["A ✕", "B ✕", "C ✕", "D ✓"], "w": "", "g": [["starch derivatives", "澱粉衍生物"]]}, {"id": "111-1-4102-15", "s": "6.3", "l": "111-1 第 15 題", "t": "脂質的功能", "q": "下列何者不是脂質的功能？", "o": ["提供熱量效率最高", "包覆並保護重要器官", "建構與修復組織", "提供必需脂肪酸和脂溶性維生素"], "a": "C", "e": "脂質能提供最多熱量（9 大卡／公克）、保護器官、保溫、提供必需脂肪酸並幫助脂溶性維生素吸收。建構與修復組織是蛋白質的主要功能。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✓ 是蛋白質的功能", "D ✕ 正確"], "w": "", "g": []}, {"id": "114-1-4102-17", "s": "6.3", "l": "114-1 第 17 題", "t": "脂質的功能", "q": "有關脂質功能的敘述，下列何者錯誤？", "o": ["三酸甘油酯、磷脂質與膽固醇皆可提供熱量", "磷脂質與游離膽固醇可構成細胞膜", "膽固醇有生成膽酸及固醇類荷爾蒙功能", "磷脂質上脂肪酸可形成類二十碳酸（eicosanoids）"], "a": "A", "e": "三酸甘油酯是主要能量來源；膽固醇不能被分解產生能量（人體沒有打開固醇環的酵素），磷脂質也主要是結構成分。磷脂質和膽固醇構成細胞膜；膽固醇做膽酸和固醇類荷爾蒙；磷脂質上的花生四烯酸、EPA 可做類二十碳酸。", "x": ["A ✓ 錯：膽固醇不提供熱量", "B ✕ 正確", "C ✕ 正確", "D ✕ 正確"], "w": "", "g": []}, {"id": "113-2-4102-15", "s": "6.3", "l": "113-2 第 15 題", "t": "脂質的功能", "q": "下列有關脂質的敘述，何者錯誤？", "o": ["人體可以利用脂質製造賀爾蒙", "體內的脂肪可以保護器官免於傷害", "可協助維生素A、C、D、E的吸收", "脂肪（fat）在室溫下是固體的脂質，油（oil）則是液體的脂質"], "a": "C", "e": "脂質協助脂溶性維生素 A、D、E、K 的吸收；維生素 C 是水溶性。脂質也是類固醇激素的原料、保護器官；室溫下固態稱脂、液態稱油。", "x": ["A ✕", "B ✕", "C ✓", "D ✕"], "w": "", "g": []}, {"id": "113-1-4102-14", "s": "6.3", "l": "113-1 第 14 題", "t": "ω-3 脂肪酸的作用", "q": "下列何者不是ω-3多元不飽和脂肪酸的功效？", "o": ["降低三酸甘油酯", "抗發炎", "增加血小板數", "抗凝血"], "a": "C", "e": "EPA、DHA 可以降低三酸甘油酯、抗發炎、抑制血小板凝集（抗凝血），所以吃大量魚油要注意出血。它們不會增加血小板數。", "x": ["A ✕ 是功效", "B ✕ 是功效", "C ✓ 不是", "D ✕ 是功效"], "w": "", "g": []}, {"id": "114-2-4102-17", "s": "6.3", "l": "114-2 第 17 題", "t": "n-3 多元不飽和脂肪酸", "q": "有關n-3多元不飽和脂肪酸（polyunsaturated fatty acids）的敘述，下列何者正確？", "o": ["植物油都不是n-3多元不飽和脂肪酸的良好來源", "花生四烯酸（arachidonic acid）屬於n-3多元不飽和脂肪酸", "生長於冷洋魚種的n-3多元不飽和脂肪酸含量較高", "n-3多元不飽和脂肪酸與體內前列腺素的生合成無關"], "a": "C", "e": "冷水域的鮭魚、鯖魚、秋刀魚含較多 EPA 與 DHA。亞麻仁油、紫蘇油、芥花油也富含 n-3 的 α-次亞麻油酸；花生四烯酸是 n-6；EPA 是前列腺素 3 系列的前驅物。", "x": ["A ✕", "B ✕", "C ✓", "D ✕"], "w": "", "g": []}, {"id": "114-1-4102-14", "s": "6.3", "l": "114-1 第 14 題", "t": "DHA 在視網膜和大腦", "q": "下列何種脂肪酸集中且作用於photoreceptors及synaptic membranes？", "o": ["docosahexaenoic acid", "linoleic acid", "oleic acid", "stearic acid"], "a": "A", "e": "DHA 大量集中在視網膜感光細胞和神經突觸膜，對嬰兒視力和腦部發育很重要。亞麻油酸、油酸、硬脂酸沒有這種集中。", "x": ["A ✓ DHA", "B ✕ ", "C ✕ ", "D ✕ "], "w": "", "g": [["photoreceptors", "感光細胞"], ["synaptic membranes", "突觸膜"], ["docosahexaenoic acid", "二十二碳六烯酸"]]}, {"id": "115-1-4102-32", "s": "6.3", "l": "115-1 第 32 題", "t": "n-3 衍生的類二十碳酸", "q": "下列何者不是次亞麻油酸（α-linolenic acid）的代謝衍生物？", "o": ["prostaglandin-3", "thromboxane-3", "lipoxin-5", "leukotriene-5"], "a": "C", "e": "α-次亞麻油酸（n-3）在體內轉成 EPA，再生成第 3 系列的前列腺素與血栓素，以及第 5 系列的白三烯素。教科書中的脂氧素（lipoxin）是由 n-6 的花生四烯酸生成的第 4 系列產物，不列為 α-次亞麻油酸的代謝衍生物。", "x": ["A ✕", "B ✕", "C ✓", "D ✕"], "w": "lipoxin 的歸類可能因教科書版本而不同", "g": [["prostaglandin-3", "前列腺素-3"]]}, {"id": "112-2-4102-11", "s": "6.4", "l": "112-2 第 11 題", "t": "體內的乳化劑", "q": "下列何者為人體內主要的乳化劑？", "o": ["卵磷脂、膽汁", "卵磷脂、甘油", "膽固醇、膽汁", "膽固醇、甘油"], "a": "A", "e": "卵磷脂和膽汁（膽鹽）分子同時有親水端和親油端，是人體主要的乳化劑；膽汁本身就含卵磷脂。甘油、膽固醇不是乳化劑。", "x": ["A ✓ 正確", "B ✕ 甘油不是", "C ✕ 膽固醇不是", "D ✕ "], "w": "", "g": []}, {"id": "115-2-4102-10", "s": "6.4", "l": "115-2 第 10 題", "t": "鞘脂類的共同成分", "q": "Sphingolipids存在於所有細胞膜中，其化學結構具有下列那一項共同成分？", "o": ["脂肪酸", "磷脂質", "甘油", "膽固醇"], "a": "A", "e": "鞘脂類以鞘胺醇為骨架，接上一個脂肪酸（形成神經醯胺），再接磷酸膽鹼（鞘磷脂）或醣類（醣鞘脂）。共同成分是脂肪酸；它們沒有甘油，也不一定有磷酸。", "x": ["A ✓ 都有", "B ✕ 醣鞘脂沒有磷酸", "C ✕ 用鞘胺醇不用甘油", "D ✕ "], "w": "", "g": [["Sphingolipids", "鞘脂類"]]}, {"id": "113-1-4102-15", "s": "6.5", "l": "113-1 第 15 題", "t": "膽固醇", "q": "下列有關膽固醇的敘述，何者正確？", "o": ["是細胞壁的主要成分", "可以合成睪固酮及雌激素的原料", "膽固醇主要存在於植物食品中，但也會存在於動物食品中", "體內膽固醇有二分之一是來自於飲食，二分之一是自行生合成"], "a": "B", "e": "膽固醇是合成睪固酮、雌激素等固醇類荷爾蒙，以及膽酸、維生素 D 的原料。它是細胞「膜」的成分（植物才有細胞壁）；只存在動物性食物；體內膽固醇大約 2/3 以上自己合成，不是一半一半。", "x": ["A ✕ 是細胞膜", "B ✓ 正確", "C ✕ 只在動物性食物", "D ✕ 多數自行合成"], "w": "", "g": []}, {"id": "113-2-4102-17", "s": "6.5", "l": "113-2 第 17 題", "t": "由膽固醇合成的物質", "q": "在人體代謝中，下列何者不是以膽固醇為先質（precursor）所合成之物質？", "o": ["cortisone", "phytosterol", "estradiol", "cholecalciferol"], "a": "B", "e": "可體松、雌二醇是類固醇激素，膽鈣化醇（維生素 D3）由皮膚的 7-去氫膽固醇生成，都來自膽固醇。植物固醇是植物自己合成的，人體不會由膽固醇製造。", "x": ["A ✕", "B ✓", "C ✕", "D ✕"], "w": "", "g": [["cortisone", "可體松"]]}, {"id": "112-2-4102-15", "s": "6.5", "l": "112-2 第 15 題", "t": "植物固醇的來源", "q": "下列何種食物的植物固醇含量最低？", "o": ["穀類與豆類", "新鮮葉菜類", "植物油與堅果種子", "添加植物固醇（stanols）的機能性食品"], "a": "B", "e": "植物固醇最多在植物油、堅果種子，其次是穀類、豆類；新鮮葉菜水分多、含量最低。添加植物固醇（固烷醇）的機能性食品含量最高。", "x": ["A ✕ ", "B ✓ 最低", "C ✕ 高", "D ✕ 最高"], "w": "", "g": []}, {"id": "115-1-4102-33", "s": "6.6", "l": "115-1 第 33 題", "t": "國人脂質 AMDR", "q": "依據最新版的「國人膳食營養素參考攝取量」，成年人每日脂質與脂肪酸的可接受範圍（acceptable macronutrient distribution ranges, AMDR）占總熱量百分比，下列何者錯誤？", "o": ["脂質20～30％", "飽和脂肪酸＜10％", "n-3多元不飽和脂肪酸10％", "n-6多元不飽和脂肪酸4～8％"], "a": "C", "e": "國人膳食營養素參考攝取量第八版的 AMDR：脂質 20～30%、飽和脂肪酸 <10%、n-6 多元不飽和脂肪酸 4～8%、n-3 多元不飽和脂肪酸 0.6～1.2%。n-3 寫成 10% 高出太多。", "x": ["A ✕", "B ✕", "C ✓", "D ✕"], "w": "", "g": [["AMDR", "巨量營養素可接受範圍"]]}, {"id": "114-2-4102-16", "s": "6.7", "l": "114-2 第 16 題", "t": "脂肪進入小腸時分泌的激素", "q": "下列何種激素，會在脂肪抵達小腸時最先被分泌？", "o": ["膽汁", "輔脂酶", "胰脂肪酶", "膽囊收縮素"], "a": "D", "e": "脂肪與胺基酸進入十二指腸時，腸道 I 細胞最先分泌膽囊收縮素（CCK），使膽囊收縮排出膽汁，並促進胰臟分泌脂肪酶。膽汁、輔脂酶、胰脂肪酶都不是激素。", "x": ["A ✕", "B ✕", "C ✕", "D ✓"], "w": "", "g": []}, {"id": "111-2-4102-13", "s": "6.7", "l": "111-2 第 13 題", "t": "脂肪的消化", "q": "有關脂肪的消化作用，下列敘述何者錯誤？", "o": ["少於 5%的脂肪會通過大腸而排出", "口腔會分泌脂肪酶，並會有極少脂肪在口腔被消化", "脂肪抵達小腸時，膽囊會釋出膽囊收縮素來分解脂肪", "胃會分泌胃脂肪酶，並可將三酸甘油酯分解為單酸甘油酯"], "a": "C", "e": "膽囊收縮素是荷爾蒙，它讓膽囊收縮釋出「膽汁」來乳化脂肪，本身不分解脂肪。口腔的舌脂解酶、胃脂解酶會消化少量脂肪（特別是嬰兒）；正常吸收率約 95%，糞便中少於 5%。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✓ 錯：膽囊釋出的是膽汁", "D ✕ 正確"], "w": "", "g": []}, {"id": "112-1-4102-15", "s": "6.7", "l": "112-1 第 15 題", "t": "脂肪的消化", "q": "下列有關脂肪的消化作用，何者正確？", "o": ["主要在小腸進行", "膽汁可以分解脂質", "95%的脂肪會在大腸吸收", "大約有 25%膽汁會由糞便排出體外"], "a": "A", "e": "脂肪消化主要在小腸（胰脂解酶）。膽汁只乳化不分解；脂肪約 95% 在小腸吸收；膽鹽約 95% 回收，只有約 5% 隨糞便排出。", "x": ["A ✓ 正確", "B ✕ 只乳化", "C ✕ 在小腸", "D ✕ 約 5%"], "w": "", "g": []}, {"id": "113-1-4102-16", "s": "6.7", "l": "113-1 第 16 題", "t": "脂肪的消化吸收", "q": "下列有關脂肪的代謝與吸收，何者正確？", "o": ["飲食中的脂肪皆在小腸進行消化", "膽囊製造的膽汁，有助脂肪的消化和吸收", "正常情況下，飲食中的脂肪有75%被吸收", "胰臟分泌脂肪酶，將脂肪分解成單酸甘油酯和脂肪酸"], "a": "D", "e": "胰脂解酶把三酸甘油酯切成 2-單酸甘油酯和 2 個脂肪酸。口腔和胃也有少量消化；膽汁是肝臟製造、膽囊儲存；正常約 95% 被吸收。", "x": ["A ✕ 口腔和胃也有一些", "B ✕ 肝臟製造", "C ✕ 約 95%", "D ✓ 正確"], "w": "", "g": []}, {"id": "112-1-4102-14", "s": "6.7", "l": "112-1 第 14 題", "t": "腸肝循環", "q": "下列何種物質可參與脂質消化，並透過腸肝循環返回肝臟重新利用？", "o": ["肝素", "膽汁", "胰脂肪酶", "膽囊收縮素"], "a": "B", "e": "膽汁（膽鹽）在小腸乳化脂肪後，約 95% 在迴腸被回收，經門靜脈回到肝臟再利用，這就是腸肝循環。", "x": ["A ✕ 抗凝血", "B ✓ 正確", "C ✕ 酵素不回收", "D ✕ 荷爾蒙"], "w": "", "g": []}, {"id": "114-1-4102-12", "s": "6.7", "l": "114-1 第 12 題", "t": "膽鹽的親水端", "q": "膽鹽具有amphipathic特質，其中親水性歸功於結構中的何種物質？", "o": ["glycine與taurine", "chenodeoxycholic acid", "choline", "cholic acid"], "a": "A", "e": "膽酸在肝臟和甘胺酸或牛磺酸結合成膽鹽，這兩個胺基酸讓分子更親水；固醇環的部分是親油端，所以膽鹽是雙親性分子。", "x": ["A ✓ 結合的甘胺酸、牛磺酸", "B ✕ 膽酸本身（固醇骨架）", "C ✕ 卵磷脂的成分", "D ✕ 膽酸本身"], "w": "", "g": [["amphipathic", "雙親性"], ["glycine", "甘胺酸"], ["taurine", "牛磺酸"]]}, {"id": "115-2-4102-26", "s": "6.7", "l": "115-2 第 26 題", "t": "微膠粒", "q": "關於微脂粒（micelles）在脂質消化與吸收過程中所扮演的角色，下列敘述何者正確？", "o": ["微脂粒是膳食脂肪經膽鹽乳化所形成，可協助脂溶性物質於腸道中的吸收", "形成微脂粒的目的是為了延緩脂肪在小腸的吸收", "微脂粒中的成分包括脂肪酸、甘油與膽固醇酯", "血液中的微脂粒可將脂肪運送至細胞中儲存"], "a": "A", "e": "膽鹽把脂肪分解物（脂肪酸、單酸甘油酯、膽固醇、脂溶性維生素）包成微膠粒，送到小腸細胞表面幫助吸收。它不是為了延緩吸收；裡面是單酸甘油酯不是甘油、膽固醇酯；微膠粒只在腸道，血液中運脂肪的是脂蛋白。", "x": ["A ✓ 正確", "B ✕ 是幫助吸收", "C ✕ 成分不對", "D ✕ 在腸道，不在血液"], "w": "", "g": []}, {"id": "114-1-4102-15", "s": "6.7", "l": "114-1 第 15 題", "t": "MCT 油的用途", "q": "下列何種疾病最不需要使用medium-chain triglyceride oil（MCT oil）？", "o": ["Crohn's disease", "diabetic ketoacidosis", "ulcerative colitis", "short-bowel syndrome"], "a": "B", "e": "中鏈三酸甘油酯不需要膽鹽和微膠粒，可以直接經門靜脈吸收，適合脂肪吸收不良的人：克隆氏症、潰瘍性結腸炎、短腸症。MCT 在肝臟容易產生酮體，糖尿病酮酸中毒時最不需要（也不適合）。", "x": ["A ✕ 吸收不良時用", "B ✓ 會生酮，不適合", "C ✕ 吸收不良時用", "D ✕ 吸收不良時用"], "w": "", "g": [["medium-chain triglyceride oil", "中鏈三酸甘油酯油"], ["MCT oil", "中鏈三酸甘油酯油"], ["Crohn's disease", "克隆氏症"]]}, {"id": "112-2-4102-12", "s": "6.8", "l": "112-2 第 12 題", "t": "運送膳食脂肪的脂蛋白", "q": "下列何種脂蛋白會將小腸吸收的脂肪帶到組織細胞？", "o": ["chylomicron", "VLDL", "LDL", "HDL"], "a": "A", "e": "小腸吸收的脂肪重新做成三酸甘油酯，包成乳糜微粒，經淋巴進入血液，把膳食脂肪送到組織。VLDL 運送肝臟合成的脂肪；LDL 送膽固醇到組織；HDL 把膽固醇送回肝臟。", "x": ["A ✓ 膳食脂肪", "B ✕ 肝臟做的脂肪", "C ✕ 膽固醇到組織", "D ✕ 膽固醇回肝臟"], "w": "", "g": [["chylomicron", "乳糜微粒"]]}, {"id": "114-1-4102-18", "s": "6.8", "l": "114-1 第 18 題", "t": "飯後的脂蛋白", "q": "小新吃了炸雞排1小時後，炸雞排的油脂會進入血液中的何種脂蛋白？", "o": ["乳糜微粒（chylomicron）", "極低密度脂蛋白（VLDL）", "低密度脂蛋白（LDL）", "游離脂肪酸"], "a": "A", "e": "吃了炸雞排後，小腸把脂肪包成乳糜微粒，約 1～2 小時後出現在血液中，飯後數小時達高峰。", "x": ["A ✓ 正確", "B ✕ 肝臟製造", "C ✕ ", "D ✕ 游離脂肪酸不是脂蛋白"], "w": "", "g": []}, {"id": "113-2-4102-14", "s": "6.8", "l": "113-2 第 14 題", "t": "空腹時不存在的脂蛋白", "q": "一般而言，健康成年人空腹12～14小時後，下列何種脂蛋白不存在於血液中？", "o": ["Chylomicrons", "VLDL", "LDL", "HDL"], "a": "A", "e": "乳糜微粒在進食後由小腸產生，半衰期很短，健康人空腹 12～14 小時後血中就清除了。若空腹仍有乳糜微粒，表示代謝異常。", "x": ["A ✓", "B ✕", "C ✕", "D ✕"], "w": "", "g": [["Chylomicrons", "乳糜微粒"]]}, {"id": "113-2-4102-18", "s": "6.8", "l": "113-2 第 18 題", "t": "喝含糖飲料後三酸甘油酯升高", "q": "小華整天沒吃東西，只喝了一杯全糖的綠茶手搖飲。喝完數小時後，血液中三酸甘油酯暫時升高的原因為何？", "o": ["乳糜微粒（chylomicron）升高", "極低密度脂蛋白（VLDL）升高", "低密度脂蛋白（LDL）升高", "游離脂肪酸升高"], "a": "B", "e": "只喝含糖飲料、沒有吃油脂，所以不是乳糜微粒升高。大量蔗糖（尤其果糖）在肝臟轉成脂肪酸與三酸甘油酯，以 VLDL 送入血液，使血中三酸甘油酯暫時升高。", "x": ["A ✕", "B ✓", "C ✕", "D ✕"], "w": "", "g": []}, {"id": "111-2-4102-12", "s": "6.8", "l": "111-2 第 12 題", "t": "脂蛋白元的功能", "q": "下列有關 apolipoprotein 敘述，何者正確？", "o": ["Apo A-1 與 HDL 的膽固醇逆向運輸（reverse cholesterol transport）功能有關", "高空腹 Apo B-48 濃度增加罹患 ASCVD 危險", "Apo C-1 與 lipoprotein lipase 的活化有關", "Apo D 幫助 chylomicron remnants 被肝臟吸收"], "a": "A", "e": "Apo A-1 是 HDL 的主要脂蛋白元，活化 LCAT，參與膽固醇逆向運輸。Apo B-48 只在乳糜微粒，空腹時不存在；活化脂蛋白脂解酶的是 Apo C-II；讓乳糜微粒殘餘物被肝臟吸收的是 Apo E。", "x": ["A ✓ 正確", "B ✕ 空腹不應存在", "C ✕ 是 Apo C-II", "D ✕ 是 Apo E"], "w": "", "g": [["apolipoprotein", "脂蛋白元"], ["Apo A-1", "脂蛋白元 A-1"], ["HDL", "高密度脂蛋白"], ["Apo B-48", "脂蛋白元 B-48"], ["ASCVD", "動脈粥狀硬化性心血管疾病"], ["Apo C-1", "脂蛋白元 C-1"], ["lipoprotein lipase", "脂蛋白脂解酶"], ["Apo D", "脂蛋白元 D"], ["chylomicron remnants", "乳糜微粒殘餘物"]]}, {"id": "115-1-4102-31", "s": "6.8", "l": "115-1 第 31 題", "t": "膽固醇逆向運輸", "q": "下列那一類脂蛋白涉及reverse cholesterol transport？", "o": ["chylomicron", "very low density lipoprotein", "low density lipoprotein", "high density lipoprotein"], "a": "D", "e": "膽固醇逆運輸是高密度脂蛋白（HDL）把周邊組織多餘的膽固醇帶回肝臟，再代謝或隨膽汁排出。乳糜微粒運送食物來的脂肪，VLDL 運送肝臟合成的三酸甘油酯，LDL 把膽固醇送往周邊組織。", "x": ["A ✕", "B ✕", "C ✕", "D ✓"], "w": "", "g": [["reverse cholesterol transport", "膽固醇逆向運輸"], ["chylomicron", "乳糜微粒"]]}, {"id": "114-2-4102-15", "s": "6.8", "l": "114-2 第 15 題", "t": "HDL 的角色", "q": "下列有關HDL在人體內扮演的角色，何者錯誤？", "o": ["血液中的HDL大部分由肝臟和小腸製造", "血液中的HDL可將膽固醇送至肝臟代謝", "氧化的HDL會升高心血管疾病的風險", "HDL膽固醇的建議標準值，女性高於男性"], "a": "C", "e": "HDL 由肝臟與小腸製造，把周邊組織的膽固醇送回肝臟（逆向膽固醇運輸）；女性 HDL 建議值（＞50 mg/dL）高於男性（＞40 mg/dL）。依標準答案 C 錯；但氧化或功能失常的 HDL 會失去保護作用，有研究認為可能增加心血管風險。", "x": ["A ✕", "B ✕", "C ✓", "D ✕"], "w": "C 為什麼錯不夠明確，請確認", "g": [["HDL", "高密度脂蛋白"]]}, {"id": "115-2-4102-25", "s": "6.8", "l": "115-2 第 25 題", "t": "LDL 受體的回饋調控", "q": "當細胞內低密度脂蛋白（LDL）累積過多時，細胞膜上的LDL受體表現量將有何變化？", "o": ["LDL受體的基因轉錄作用（transcription）增加", "LDL受體的基因轉錄作用（transcription）降低", "LDL受體受到HMG-CoA reductase的調控作用而減少", "LDL受體受到HMG-CoA reductase的調控作用而增加"], "a": "B", "e": "細胞內膽固醇多時，SREBP 不被活化，LDL 受體基因的轉錄降低，細胞少收 LDL；同時 HMG-CoA 還原酶也被抑制。LDL 受體不是由 HMG-CoA 還原酶調控。", "x": ["A ✕ ", "B ✓ 轉錄降低", "C ✕ 受體不受它調控", "D ✕ "], "w": "", "g": [["LDL", "低密度脂蛋白"], ["HMG-CoA reductase", "HMG-CoA 還原酶"]]}, {"id": "111-1-4102-12", "s": "6.9", "l": "111-1 第 12 題", "t": "氧化型 LDL", "q": "下列何種脂蛋白（lipoprotein）與增加心血管疾病及代謝症候群風險的相關性最高？", "o": ["chylomicron", "VLDL", "IDL", "oxidized LDL"], "a": "D", "e": "LDL 被氧化後會被血管壁的巨噬細胞大量吞入，變成泡沫細胞，形成動脈粥狀硬化斑塊，所以氧化型 LDL 和心血管疾病、代謝症候群的相關性最高。", "x": ["A ✕ ", "B ✕ ", "C ✕ ", "D ✓ 形成泡沫細胞"], "w": "", "g": [["chylomicron", "乳糜微粒"]]}, {"id": "115-1-4102-35", "s": "6.9", "l": "115-1 第 35 題", "t": "心血管風險指標", "q": "下列何者最能作為評估動脈粥狀硬化性心血管疾病風險的預測指標？", "o": ["總膽固醇濃度", "血中small dense LDL的濃度", "HDL濃度", "飯後的血中三酸甘油酯濃度"], "a": "B", "e": "小而緻密的 LDL（small dense LDL）顆粒小，容易穿過血管內皮、容易被氧化、在血中停留時間長，致動脈粥狀硬化的能力最強，比總膽固醇更能預測風險。總膽固醇包含有保護作用的 HDL，無法區分好壞。", "x": ["A ✕", "B ✓", "C ✕", "D ✕"], "w": "", "g": [["small dense LDL", "小而緻密的 LDL"], ["HDL", "高密度脂蛋白"]]}, {"id": "112-2-4102-13", "s": "6.9", "l": "112-2 第 13 題", "t": "降低血脂的方法", "q": "下列有關降低血脂質的方式，何者錯誤？", "o": ["增加膽汁的排泄", "多食用水溶性膳食纖維", "多食用富含飽和脂肪酸的食物", "建議多食用富含 n-3 脂肪酸的魚類"], "a": "C", "e": "增加膽汁排泄（如可溶性纖維結合膽酸）、多吃可溶性纖維和富含 n-3 的魚類都有助降血脂；飽和脂肪酸會提高 LDL。", "x": ["A ✕ 有助", "B ✕ 有助", "C ✓ 錯：會升高 LDL", "D ✕ 有助"], "w": "", "g": []}, {"id": "113-2-4102-16", "s": "6.9", "l": "113-2 第 16 題", "t": "降低 LDL 的飲食", "q": "下列何項飲食習慣的改變，無助於降低低密度脂蛋白？", "o": ["儘量少吃人造奶油", "保持多元不飽和脂肪酸低於10%總熱量", "每日攝取2公克以上植物固醇", "每日攝取椰子油達10%總熱量"], "a": "D", "e": "椰子油含大量飽和脂肪酸（月桂酸、肉豆蔻酸），會升高 LDL 膽固醇。減少人造奶油（反式脂肪）、補充每天 2 公克植物固醇都有助降低 LDL。", "x": ["A ✕", "B ✕", "C ✕", "D ✓"], "w": "B 為何有助降低 LDL，依標準答案", "g": []}, {"id": "111-1-4102-16", "s": "6.9", "l": "111-1 第 16 題", "t": "堅果與心臟健康", "q": "每天吃 45 公克堅果可降低心臟病風險，下列何者與此項保健宣稱無關？", "o": ["植物固醇", "α-亞麻油酸", "β-聚葡萄醣", "多酚、類黃酮等植化素"], "a": "C", "e": "堅果護心的成分包括植物固醇（降膽固醇吸收）、α-次亞麻油酸與單元不飽和脂肪、多酚與類黃酮、精胺酸、纖維等。β-葡聚醣主要在燕麥、大麥，不是堅果的特色成分。", "x": ["A ✕ 有關", "B ✕ 有關", "C ✓ 主要在燕麥大麥", "D ✕ 有關"], "w": "", "g": []}];
+var GL={"tg": {"t": "三酸甘油酯 triglyceride", "d": "1 個甘油接 3 個脂肪酸，是食物和體脂肪的主要形式。", "en": "triglyceride|三酸甘油酯"}, "efa": {"t": "必需脂肪酸 essential fatty acids", "d": "人體不能自己做、一定要吃的脂肪酸。", "f": "細胞膜成分、做類二十碳酸。", "e": "亞麻油酸（18:2 n-6）、α-次亞麻油酸（18:3 n-3）。", "m": "人體缺 Δ12、Δ15 去飽和酶，做不出 n-6、n-3 的第一個雙鍵。", "en": "linoleic acid|亞麻油酸;alpha-linolenic acid|α-次亞麻油酸"}, "omega": {"t": "ω（n）命名", "d": "從甲基端數，第一個雙鍵在第幾個碳。", "e": "ω-3：次亞麻油酸、EPA、DHA；ω-6：亞麻油酸、花生四烯酸；ω-9：油酸。", "en": "omega-3 fatty acid|ω-3 脂肪酸"}, "lpo": {"t": "脂蛋白 lipoprotein", "d": "運送脂質的「包裹」：外層是磷脂質、膽固醇、蛋白質，裡面是三酸甘油酯和膽固醇酯。", "e": "乳糜微粒、VLDL、LDL、HDL。", "m": "密度越高，蛋白質越多、脂肪越少。", "en": "lipoprotein|脂蛋白;chylomicron|乳糜微粒;very low density lipoprotein|極低密度脂蛋白;low density lipoprotein|低密度脂蛋白;high density lipoprotein|高密度脂蛋白"}, "eico": {"t": "類二十碳酸 eicosanoids", "d": "由 20 碳多元不飽和脂肪酸做成的局部荷爾蒙。", "e": "前列腺素、血栓素、白三烯。花生四烯酸（n-6）做 2 系列、4 系列，較促發炎；EPA（n-3）做 3 系列、5 系列，較抗發炎。", "en": "eicosanoids|類二十碳酸;prostaglandin|前列腺素;thromboxane|血栓素;leukotriene|白三烯"}};
+var IDX={"a-i": "5c4f50adc1", "ai 0": "76bf2c9cda", "amdr": "16fdc4a429", "amdr 20": "fd28f69bf3", "ascvd": "adc4ebebf6", "alpha-linolenic acid": "74a7374af5", "apo a-1": "b7d962ebf5", "apo b-48": "2e99792e13", "apo c-1": "e1a4a9534c", "apo c-ii": "e59c3275d0", "apo d": "605f5dd158", "apo e": "624c27ce1e", "bha": "886598f589", "bht": "a3eb9b6c7f", "big picture": "e5e6084ff9", "c-ii": "7af36fbd4b", "cck": "7d8f6ca5cc", "chia seed": "2d2f4c33fe", "chylomicrons": "c497526255", "crohn's disease": "059e95f7d1", "dha": "0ca048e755", "dha 22:6": "7890d18796", "dris": "e66cbde2ef", "epa": "de3b5f3f3e", "epa 20:5": "6453dea8ef", "fat intake and cardiovascular disease": "13d2bf496f", "food sources of triglycerides and rancidity": "0f7ffa7c28", "functions of triglycerides and essential fatty acids": "a7767974a6", "hdl": "2cf6e4f0ad", "hmg-coa": "ae995bda38", "hmg-coa reductase": "9959226c18", "idl": "7f22811baa", "lcat": "04b3860acc", "ldl": "0aa2735ac8", "linoleic acid": "9b2e3039aa", "lipid digestion and absorption": "d8448d4345", "lipids": "b0c6c43fc4", "mct": "dbe9d2cc85", "mct oil": "2c25eed070", "phospholipids": "4e54265983", "recommendations for fat intake": "4744e0d3b4", "srebp": "a2e97bb86e", "safflow oil": "e54e2fdbb4", "soybean oil": "38ec5e447d", "sphingolipids": "e942f9e749", "sterols": "a5a5a456a6", "transporting lipids in the blood": "a39e42f74f", "triglycerides and fatty acids": "424c9e66b8", "vldl": "0fbe2fdb0e", "walnuts": "cb92ea28a5", "acceptable macronutrient distribution ranges, amdr": "7e55019843", "alcohol": "babf88f32d", "amphipathic": "360443cfb6", "apolipoprotein": "231c8b3446", "arachidonic acid": "bd2fb56a99", "butter": "d74fdde294", "canola oil": "b7706b60ea", "caprylic acid, c8:0": "40f5b188a7", "chenodeoxycholic acid": "7b0d587c78", "cholecalciferol": "8f03b5a0b8", "cholic acid": "ee2c74976b", "choline": "455533906f", "chylomicron": "528870913c", "chylomicron remnants": "a0a8485075", "cocoa butter": "faf8d18884", "corn oil": "fb2619beaa", "cortisone": "949e62025a", "diabetic ketoacidosis": "8b820c6863", "docosahexaenoic acid": "37fe7b2485", "eicosanoids": "d7858cb259", "erucic acid, c22:1": "ea83a4649e", "essential fatty acids": "9d991c5c82", "estradiol": "0a5c943f04", "fat": "0d8dc086e1", "fiber": "d4f02db936", "flax": "c9df87bf6c", "flaxseed oil": "c4f01ad59e", "glycine": "3a778f248f", "high density lipoprotein": "758468d3cc", "leukotriene": "e8a06608f5", "leukotriene-5": "31f5dabda1", "linolenic acid": "9c1ebfab5f", "linolenic acid, c18:3 n-3": "9916564a95", "linseed": "24ffbd7fc8", "lipoprotein": "025b1cd334", "lipoprotein lipase": "d2d130fc4e", "lipoxin": "ad3b088c46", "lipoxin-5": "08d558c128", "low density lipoprotein": "9e76975d06", "medium-chain triglyceride oil": "fb85e42eda", "mg/dl": "a72ae11818", "micelles": "af174e1df6", "mmhg": "76f271a768", "n-6/n-3": "957fded839", "oil": "c5af054340", "oleic acid": "b74ecc99dc", "oleic acid, c18": "7d773fb0b7", "omega-3 fatty acid": "e5f325caa3", "oxidized ldl": "5175f29e45", "palm kernel oil": "06c5fa2256", "photoreceptors": "ad7935e312", "phytosterol": "ee3083fe92", "polyunsaturated fatty acids": "ad276a87fb", "precursor": "492f26f3a5", "prostaglandin": "403604952f", "prostaglandin-3": "64957a3fb6", "protein": "6e6941c17e", "rancidity": "92c129153c", "reverse cholesterol transport": "5919f84c87", "short-bowel syndrome": "b2d29b302d", "small dense ldl": "3b8513e0aa", "stanols": "c0d1e315b7", "starch derivatives": "a02373b6e7", "stearic acid": "6b5982df78", "stearic acid, c18": "beb3841fc8", "sunflower oil": "7d71f9e995", "synaptic membranes": "187292bced", "taurine": "a5bfaf045f", "thromboxane": "dc32042600", "thromboxane-3": "bb08d05041", "transcription": "c07377fc54", "triglyceride": "c4d2a362ae", "ulcerative colitis": "6037f42ad7", "very low density lipoprotein": "305e5400a0", "α-linolenic acid": "d150a44611", "α-linolenic acid, c18:3 n-3": "746d520a59"};
+var SECN={"6.1": "脂肪酸與必需脂肪酸", "6.2": "食物來源與酸敗", "6.3": "功能與類二十碳酸", "6.4": "磷脂質", "6.5": "固醇類", "6.6": "攝取建議", "6.7": "消化與吸收", "6.8": "脂蛋白運送", "6.9": "心血管健康"};
+/* 營養學導讀（沿用生化導讀引擎）：名詞小卡、英文發音、每節國考題（作答＋紀錄）、本章測驗 */
+var L='ABCD',M={};D.forEach(function(d){M[d.id]=d});
+var KEY='nut-'+CH_NO,S={},W={},H=[];
+try{S=JSON.parse(localStorage.getItem(KEY)||'{}');W=JSON.parse(localStorage.getItem(KEY+'-last')||'{}');H=JSON.parse(localStorage.getItem(KEY+'-tests')||'[]')}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));localStorage.setItem(KEY+'-last',JSON.stringify(W));localStorage.setItem(KEY+'-tests',JSON.stringify(H))}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+/* ---------- 英文發音（預錄音檔，第一次用時才下載） ---------- */
+var RUN=/[A-Za-zα-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*(?:\s[A-Za-z0-9α-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*)*/g;
+function trimRun(w){return w.replace(/^[\s,.:\/\-]+|[\s,.:\/\-]+$/g,'')}
+function enw(s){s=String(s);var out='',last=0;s.replace(RUN,function(m,i){var w=trimRun(m),j=i+m.indexOf(w),k=IDX[w.toLowerCase()];
+  if(!k||!w)return m;out+=esc(s.slice(last,j+w.length))+'<button class="sp" data-k="'+k+'" aria-label="發音">🔊<\/button>';last=j+w.length;return m});return out+esc(s.slice(last))}
+var audState=0,audWait=[],curA=null;
+function loadAud(cb){if(window.NUT_AUD&&NUT_AUD[CH_NO])return cb&&cb();if(cb)audWait.push(cb);if(audState)return;audState=1;var sc=document.createElement('script');sc.src='nut_aud_'+CH_NO+'.js';
+  sc.onload=function(){var w=audWait;audWait=[];w.forEach(function(f){f()})};sc.onerror=function(){audState=0;var w=audWait;audWait=[];w.forEach(function(f){f(true)})};document.head.appendChild(sc)}
+function playKey(k,btn,done){loadAud(function(){var A=window.NUT_AUD&&NUT_AUD[CH_NO],b=A&&A[k];
+  if(!b){var w=String(k).indexOf('tts:')===0?k.slice(4):'';if(w&&btn&&window.speechSynthesis){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(w);u.lang='en-US';var vv=speechSynthesis.getVoices().filter(function(x){return /^en[-_]US/i.test(x.lang)});if(vv.length)u.voice=vv[0];btn.classList.add('play');u.onend=u.onerror=function(){btn.classList.remove('play');if(done)done()};speechSynthesis.speak(u)}catch(e){if(done)done()}return}if(done)done();return}try{if(curA)curA.pause()}catch(e){}var a=new Audio('data:audio/mpeg;base64,'+b);curA=a;if(btn)btn.classList.add('play');
+  var fin=function(){if(btn)btn.classList.remove('play');if(done){var d=done;done=null;d()}};a.onended=a.onerror=fin;var p=a.play();if(p&&p.catch)p.catch(fin)})}
+/* 內文的 <i class="en-term"> 和 名詞小卡英文：加上 🔊 */
+function addSay(root){(root||document).querySelectorAll('i.en-term').forEach(function(el){if(el.dataset.done)return;el.dataset.done=1;el.innerHTML=enw(el.textContent)})}
+
+/* ---------- 名詞小卡 ---------- */
+var sheet=document.createElement('div');sheet.id='glsheet';sheet.innerHTML='<div class="glbox"><button class="glx" aria-label="關閉">✕<\/button><div class="glin"><\/div><\/div>';document.body.appendChild(sheet);
+var GLAB=[['d','白話','n1'],['w','在哪裡','n2'],['f','做什麼','n3'],['e','例子','n4'],['n','名稱由來','n5'],['m','記法','n7']];
+function openGl(id){var g=GL[id];if(!g)return;var h='<div class="glt">'+esc(g.t)+'<\/div>';
+  GLAB.forEach(function(x){if(g[x[0]])h+='<div class="glrow"><span class="gllab '+x[2]+'">'+x[1]+'<\/span><div>'+enw(g[x[0]])+'<\/div><\/div>'});
+  if(g.en){h+='<div class="glrow"><span class="gllab n8">國考英文<\/span><div class="saybar">'+g.en.split(';').map(function(p){var a=p.split('|'),k=IDX[a[0].toLowerCase()];
+    return '<button class="say"'+(k?' data-k="'+k+'"':'')+'>'+esc(a[0])+(k?' 🔊':'')+' <small class="sayzh">'+esc(a[1]||'')+'<\/small><\/button>'}).join('')+'<\/div><\/div>'}
+  sheet.querySelector('.glin').innerHTML=h;sheet.classList.add('show');sheet.dataset.id=id}
+function closeGl(){sheet.classList.remove('show')}
+
+/* ---------- 每節國考題 ---------- */
+function expHtml(d,p){var ok=d.a.indexOf(p)>=0;
+  return '<div class="exp"><div class="v '+(ok?'ok':'no')+'">'+(ok?'答對了':'答錯了，正確答案是 '+d.a.split('').join('、'))+'<\/div><p>'+enw(d.e)+'<\/p><ul>'+d.x.map(function(s){return '<li>'+enw(s)+'<\/li>'}).join('')+'<\/ul>'
+   +(d.g&&d.g.length?'<div class="glz"><b>英文中譯<\/b>：'+d.g.map(function(g){return enw(g[0])+' ＝ '+esc(g[1])}).join('；')+'<\/div>':'')
+   +(d.w?'<div class="warn">註：'+enw(d.w)+'<\/div>':'')+'<\/div>'}
+function qHtml(d,p){var h='<div class="lb'+(/^自編/.test(d.l)?' self':'')+'">'+esc(d.l)+'<\/div><div class="tp">考點：'+esc(d.t)+'<\/div><div class="st">'+enw(d.q)+'<\/div>'+(d.fig?'<div class="fig">附圖說明（原卷是圖，改寫成文字）：'+enw(d.fig)+'<\/div>':'');
+  d.o.forEach(function(o,i){var c='';if(p!==undefined){if(d.a.indexOf(L[i])>=0)c=' ok';else if(L[i]===p)c=' no'}h+='<div class="o'+c+'" role="button" tabindex="0" data-i="'+i+'"><b>'+L[i]+'<\/b>'+enw(o)+'<\/div>'});
+  if(p!==undefined)h+=expHtml(d,p);return h}
+function draw(el){var d=M[el.dataset.id],p=S[d.id];el.innerHTML=qHtml(d,p);el.classList.toggle('done',p!==undefined);el.classList.toggle('wrong',W[d.id]===false)}
+function secCount(){document.querySelectorAll('.qs').forEach(function(box){var qs=box.querySelectorAll('.q'),n=0,c=0;qs.forEach(function(q){var p=S[q.dataset.id];if(p!==undefined){n++;if(M[q.dataset.id].a.indexOf(p)>=0)c++}});
+  var t=box.parentElement.querySelector('.qhead .cnt');if(t)t.textContent=n?'已做 '+n+'／'+qs.length+'，答對 '+c:'共 '+qs.length+' 題'})}
+function answer(el,i){var id=el.dataset.id;if(S[id]!==undefined)return;var d=M[id];S[id]=L[i];W[id]=d.a.indexOf(L[i])>=0;save();draw(el);secCount();if(window.nutLis)nutLis.answered(el)}
+document.querySelectorAll('main .q').forEach(draw);secCount();addSay();
+
+document.addEventListener('click',function(e){
+  var sp=e.target.closest('.sp,.say[data-k]');if(sp){e.preventDefault();e.stopPropagation();playKey(sp.dataset.k,sp);return}
+  var g=e.target.closest('[data-gl]');if(g&&!e.target.closest('#tm')){e.preventDefault();openGl(g.dataset.gl);return}
+  if(e.target.closest('.glx')||e.target===sheet){closeGl();return}
+  var o=e.target.closest('main .q .o');if(o){answer(o.closest('.q'),+o.dataset.i);return}
+  var r=e.target.closest('.redo');if(r){r.closest('.quiz').querySelectorAll('.q').forEach(function(el){delete S[el.dataset.id];draw(el)});save();secCount();return}
+  var tb=e.target.closest('[data-test]');if(tb){Test.open(tb.dataset.test);return}
+},true);
+
+/* ---------- 📝 本章測驗 ---------- */
+var Test=(function(){var box=document.createElement('div');box.id='tm';box.innerHTML='<div class="in"><\/div>';document.body.appendChild(box);var inn=box.firstChild,cfg={r:'all',n:10},list=[],k=0,ans={};
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+  function pool(){var r=cfg.r;return D.filter(function(d){if(r==='all')return true;if(r==='wrong')return W[d.id]===false;if(r==='todo')return S[d.id]===undefined;return d.s===r})}
+  function rname(r){if(r==='all')return '本章全部';if(r==='wrong')return '答錯過的';if(r==='todo')return '還沒做過的';return r+' '+(SECN[r]||'')}
+  function top(t){return '<div class="top"><b>'+t+'<\/b><button data-x="close">✕ 關閉<\/button><\/div>'}
+  function setup(){var h=top('📝 '+CH_TITLE+' 測驗')+'<p class="lead2">一題一題作答，答錯會馬上看到說明；做完會記錄分數。<\/p><h4>範圍<\/h4><div class="pick" data-g="r">';
+    [['all','本章全部'],['wrong','只考答錯過的'],['todo','還沒做過的']].forEach(function(x){h+='<button data-v="'+x[0]+'"'+(cfg.r===x[0]?' class="on"':'')+'>'+x[1]+'<\/button>'});
+    h+='<\/div><div class="pick" data-g="r">';Object.keys(SECN).forEach(function(s){h+='<button data-v="'+s+'"'+(cfg.r===s?' class="on"':'')+'>'+s+' '+SECN[s]+'<\/button>'});
+    h+='<\/div><h4>題數<\/h4><div class="pick" data-g="n">';[10,20,0].forEach(function(n){h+='<button data-v="'+n+'"'+(cfg.n===n?' class="on"':'')+'>'+(n?n+' 題':'全部')+'<\/button>'});
+    var P=pool().length;h+='<\/div><p class="lead2">這個範圍有 <b>'+P+'<\/b> 題，順序會打亂。<\/p><button class="go" data-x="start"'+(P?'':' disabled')+'>開始測驗<\/button>';
+    if(H.length){h+='<h4>成績紀錄<\/h4><table class="hist">';H.slice(-20).reverse().forEach(function(x){h+='<tr><td>'+x.d+'<\/td><td>'+esc(x.r)+'<\/td><td><b>'+x.c+'／'+x.n+'<\/b>（'+Math.round(x.c/x.n*100)+' 分）<\/td><\/tr>'});h+='<\/table><p><button class="redo2" data-x="clrh">清除成績紀錄<\/button><\/p>'}
+    inn.innerHTML=h}
+  function show(){var d=list[k],p=ans[d.id];var h=top('第 '+(k+1)+'／'+list.length+' 題')+'<div class="tprog"><i style="width:'+(k/list.length*100)+'%"><\/i><\/div><div class="q" data-id="'+d.id+'">'+qHtml(d,p)+'<\/div>';
+    if(p!==undefined)h+='<button class="go" data-x="next">'+(k+1<list.length?'下一題 →':'看成績')+'<\/button>';inn.innerHTML=h;box.scrollTop=0}
+  function finish(){var c=0,wr=[];list.forEach(function(d){if(d.a.indexOf(ans[d.id])>=0)c++;else wr.push(d)});var t=new Date(),ds=(t.getMonth()+1)+'/'+t.getDate()+' '+('0'+t.getHours()).slice(-2)+':'+('0'+t.getMinutes()).slice(-2);
+    H.push({d:ds,r:rname(cfg.r),n:list.length,c:c});if(H.length>100)H=H.slice(-100);save();
+    var h=top('測驗結果')+'<div class="score">'+c+'／'+list.length+'<\/div><p style="text-align:center">'+Math.round(c/list.length*100)+' 分　'+esc(rname(cfg.r))+'<\/p>';
+    if(wr.length)h+='<h4>答錯的題目（點一下看說明）<\/h4><ol class="wl">'+wr.map(function(d){return '<li><a href="#" data-w="'+d.id+'">'+esc(d.l)+'：'+esc(d.t)+'<\/a><\/li>'}).join('')+'<\/ol><button class="go" data-x="retry">只重考這 '+wr.length+' 題<\/button>';
+    else h+='<p style="text-align:center">全部答對！<\/p>';h+='<button class="go gray" data-x="setup">回到測驗設定<\/button>';inn.innerHTML=h;box.scrollTop=0;list._wr=wr}
+  box.addEventListener('click',function(e){var b=e.target.closest('button,a,.o');if(!b||b.classList.contains('sp'))return;
+    var g=b.parentElement&&b.parentElement.dataset.g;if(g){cfg[g]=g==='n'?+b.dataset.v:b.dataset.v;setup();return}
+    var x=b.dataset.x;
+    if(x==='close'){box.classList.remove('show');document.body.style.overflow='';document.querySelectorAll('main .q').forEach(draw);secCount();return}
+    if(x==='start'){list=shuffle(pool().slice());if(cfg.n)list=list.slice(0,cfg.n);k=0;ans={};show();return}
+    if(x==='next'){k++;if(k<list.length)show();else finish();return}
+    if(x==='retry'){list=shuffle(list._wr.slice());k=0;ans={};show();return}
+    if(x==='setup'){setup();return}
+    if(x==='clrh'){if(confirm('清除這一章的測驗成績紀錄？')){H=[];save();setup()}return}
+    if(b.dataset.w){e.preventDefault();var d=M[b.dataset.w],div=b.parentElement.querySelector('.q');if(div){div.remove();return}div=document.createElement('div');div.className='q';div.innerHTML=qHtml(d,ans[d.id]);b.parentElement.appendChild(div);return}
+    if(b.classList.contains('o')){var d2=list[k];if(ans[d2.id]!==undefined)return;var p=L[+b.dataset.i];ans[d2.id]=p;W[d2.id]=d2.a.indexOf(p)>=0;if(S[d2.id]===undefined)S[d2.id]=p;save();show()}});
+  return {open:function(r){cfg.r=r||'all';box.classList.add('show');document.body.style.overflow='hidden';setup()}}})();
+
+/* 🎧 聽讀：參考《人體生理學導讀》的聽讀模式。整頁連續念；按 🎤 可以打斷說指令；國考題照原文念（英文用英文發音）。 */
+(function(){
+  var ss=window.speechSynthesis,SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  var segs=[],cur=-1,state='off',rate=1,voice=null,voiceName='',cont=true,qmode='auto',micOn=true,rec=null,recTries=0,queue=[],afterSpeak=null,gapT=null,asked=false,wake=null,bar=null,waitQ=null;
+  try{rate=+localStorage.getItem('nutLisRate')||1;cont=localStorage.getItem('nutLisCont')!=='0';qmode=localStorage.getItem('nutLisQ')||'auto';voiceName=localStorage.getItem('nutLisVoice')||'';micOn=localStorage.getItem('nutLisMic')!=='0'}catch(_){}
+  function st(k,v){try{localStorage.setItem(k,v)}catch(_){}}
+
+  /* ---------- 文字轉成念的句子 ---------- */
+  var MAP=[[/NADH\s*[＋+]\s*H\+/g,'NADH 加氫離子'],[/NADP\+/g,'NADP'],[/NAD\+/g,'NAD'],[/Na\+/g,'鈉離子'],[/K\+/g,'鉀離子'],[/H\+/g,'氫離子'],[/NAD⁺/g,'NAD'],[/NADP⁺/g,'NADP'],[/Na⁺\/K⁺/g,'鈉鉀'],[/Na⁺/g,'鈉離子'],[/K⁺/g,'鉀離子'],[/Ca²⁺/g,'鈣離子'],[/Mg²⁺/g,'鎂離子'],[/Fe²⁺/g,'亞鐵離子'],[/Zn²⁺/g,'鋅離子'],[/Mn²⁺/g,'錳離子'],[/Cu²⁺/g,'銅離子'],[/Fe³⁺/g,'三價鐵離子'],[/Cl⁻/g,'氯離子'],[/H⁺/g,'氫離子'],[/HCO₃⁻/g,'碳酸氫根'],
+    [/CO₂/g,'二氧化碳'],[/H₂O₂/g,'過氧化氫'],[/H₂O/g,'水'],[/PO₂/g,'氧分壓'],[/O₂/g,'氧氣'],[/NH₃/g,'氨'],[/COO⁻/g,'羧酸根'],[/–COOH|-COOH/g,'羧基'],[/–OH|-OH/g,'羥基'],[/–SH|-SH/g,'硫醇基'],
+    [/M⁻¹s⁻¹/g,'每莫耳每秒'],[/s⁻¹|sec⁻¹/g,'每秒'],[/mol\/L/g,'莫耳每公升'],[/kJ\/mol/g,'千焦耳每莫耳'],[/mmHg/g,'毫米汞柱'],[/\bmL\b/g,'毫升'],[/°C/g,'度'],
+    [/⇌/g,'可逆變成'],[/→/g,'，變成'],[/←/g,'，來自'],[/↑/g,'增加'],[/↓/g,'減少'],[/≈|≒/g,'約'],[/≥/g,'大於等於'],[/≤/g,'小於等於'],[/＞|>/g,'大於'],[/＜|<\/g,'小於'],[/(\d)\s*[–\-～~]\s*(\d)/g,'$1到$2'],[/×/g,'乘以'],[/÷/g,'除以'],[/＋/g,'加'],[/＝|=/g,'等於'],[/／/g,'或'],[/\bvs\.?\b/gi,'相對於'],
+    [/α/g,'阿法'],[/β/g,'貝塔'],[/γ/g,'伽瑪'],[/δ/g,'德爾塔'],[/ω/g,'歐米伽'],[/Δ/g,'德爾塔'],[/′/g,'撇'],
+    [/[₀-₉]/g,function(c){return '0123456789'['₀₁₂₃₄₅₆₇₈₉'.indexOf(c)]}],[/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g,function(c){return '0123456789'['⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)]}],[/[⁺⁻]/g,''],
+    [/[✓]/g,'對，'],[/[✕]/g,'錯，'],[/💡|📌|⚠|🔊|🇹🇼|•|·/g,''],[/[|｜]/g,'，']];
+  // 講義（非考題）：括號裡全是英文就略過，其他括號改成逗號
+  function sayNote(t){for(var g=0;g<3;g++)t=t.replace(/[（(]([^（）()]*)[）)]/g,function(m,x){x=x.trim();if(!/[一-鿿]/.test(x))return '';return '，'+x+'，'});
+    return fix(t)}
+  // 考題：照原文念，括號改成停頓
+  function sayExam(t){t=t.replace(/[（(]/g,'，').replace(/[）)]/g,'，');return fix(t)}
+  function fix(t){MAP.forEach(function(p){t=t.replace(p[0],p[1])});
+    t=t.replace(/[，、]\s*。/g,'。').replace(/([？！。；])\s*[。，]/g,'$1');return t.replace(/，\s*([。；：！？、」])/g,'$1').replace(/(，\s*){2,}/g,'，').replace(/^[，、\s]+/,'').replace(/\s+/g,' ').trim()}
+  function tidy(t){return t.replace(/[，、]\s*。/g,'。').replace(/([？！。；])\s*[。，]+/g,'$1').replace(/。{2,}/g,'。')}
+  function plain(el){var c=el.cloneNode(true);c.querySelectorAll('.sp,.en-term,.en,button,svg').forEach(function(x){x.remove()});c.querySelectorAll('br').forEach(function(x){x.replaceWith(plain.br||' ')});return c.textContent}
+
+  /* ---------- 把整頁切成一段一段（參考人體生理學導讀） ---------- */
+  var NUM='一二三四五六七八九十';
+  var SEL='h2,.lead>div,.lead,.oneline,.think,h3,p,li,.eg,.nut,.warn,.tw,tr,figcaption,.path .step,.path .arr,.q';
+  function rowText(tr){var cs=tr.cells;if(!cs.length||[].every.call(cs,function(c){return c.tagName==='TH'}))return '';var tb=tr.closest('table'),hd=tb.rows[0],lab=[].map.call(hd.cells,function(c){return sayNote(plain(c).replace(/[（(][^）)]*[）)]/g,''))});
+    var first=tr===tb.rows[1];return (first?'我們用表格整理一下。':'')+[].map.call(cs,function(c,i){var v=sayNote(plain(c)).replace(/[。，\s]+$/,'');if(!v||v==='—')return '';return i===0?v+'，':(lab[i]&&cs.length>2?lab[i]+'是':'')+v+'。'}).join('').replace(/。，/g,'，').replace(/。{2,}/g,'。')}
+  function collect(){var out=[],main=document.querySelector('main'),h3n=0,pn=0;
+    var all=[].slice.call(main.querySelectorAll(SEL)).filter(function(el){return !el.closest('nav.toc,.qhead,.sum ~ ul,#tm')&&!(el.closest('.q')&&!el.classList.contains('q'))&&!(el.tagName==='P'&&el.closest('li,td,.eg,.nut,.warn,.lead,.sum'))&&!(el.tagName==='LI'&&el.closest('.q'))});
+    all=all.filter(function(el){return !(el.matches('.lead')&&el.querySelector('div'))});var set=new Set(all);
+    all=all.filter(function(el){var inner=el.querySelectorAll(SEL);for(var i=0;i<inner.length;i++)if(set.has(inner[i])&&inner[i]!==el&&!el.classList.contains('q'))return false;return true});
+    all.forEach(function(el,idx){var t='',kind='n',tag=el.tagName;
+      if(tag==='H2'){var no=el.querySelector('.no');var c=el.cloneNode(true);var n0=c.querySelector('.no');if(n0)n0.remove();var ti=sayNote(plain(c));
+        if(/本章地圖/.test(ti))t='我們先看這一章的地圖。';else if(/重點整理/.test(ti))t='最後，我們把這一章的重點整理一下。';else t=no?'好，我們進入第 '+no.textContent.trim()+' 節，'+ti+'。':'我們來看，'+ti+'。'}
+      else if(el.matches('.lead>div')){var c2=el.cloneNode(true);c2.querySelectorAll('.lt').forEach(function(x){var q=x.textContent.trim();x.textContent=/^這節要說明什麼/.test(q)?'這一節要講什麼呢？':/^為什麼/.test(q)?q.replace(/？?$/,'？'):q+'，'});t=sayNote(c2.textContent)}
+      else if(el.matches('.lead'))t=sayNote(plain(el).replace(/^破題\s*/,''));
+      else if(el.matches('.oneline'))t='簡單講一句話，'+sayNote(plain(el));
+      else if(el.matches('.think'))t='先想一個問題喔，'+sayNote(plain(el));
+      else if(tag==='H3'){var ti3=sayNote(plain(el));t=['接下來看「'+ti3+'」。','再來講「'+ti3+'」。','下一個重點，「'+ti3+'」。','我們來看「'+ti3+'」。'][h3n++%4]}
+      else if(el.matches('p.core'))t='先講重點，'+sayNote(plain(el));
+      else if(tag==='P'){t=sayNote(plain(el));if(/^V₀|^1\/V₀|^E ＋/.test(plain(el).trim()))t='公式是，'+t}
+      else if(tag==='LI'){var list=el.parentElement,items=[].filter.call(list.children,function(x){return x.tagName==='LI'}),k=items.indexOf(el),n=items.length;
+        t=(n<2?'':k===0?(n>=3?'分幾點來說。首先，':''):k===n-1?'最後，':['再來，','另外，','還有，'][k%3])+sayNote(plain(el))}
+      else if(el.matches('.eg,.nut,.warn,.tw')){var bt=el.querySelector('b.t'),lb=bt?bt.textContent.replace(/🇹🇼/g,'').trim():'',c3=el.cloneNode(true);var b3=c3.querySelector('b.t');if(b3)b3.remove();
+        t=(/易混淆/.test(lb)?'這裡很容易搞混喔，':/營養連結/.test(lb)?'跟營養學連起來看，':/算算看/.test(lb)?'我們來算算看，':/考試/.test(lb)?'考試怎麼考呢？':lb?lb+(/[？?]$/.test(lb)?'':'，'):'')+sayNote(plain(c3).replace(/^[：:]\s*/,''))}
+      else if(tag==='TR')t=rowText(el);
+      else if(tag==='FIGCAPTION')t='我們看一下圖，'+sayNote(plain(el));
+      else if(el.matches('.path .step')){plain.br='。';t=sayNote(plain(el).replace(/^(\d\.\d)/,'第 $1 節，'));plain.br=''}
+      else if(el.matches('.path .arr'))t='接著，'+sayNote(plain(el).replace(/^[\s↓]+/,''));
+      else if(el.classList.contains('q'))kind='q';
+      if(kind==='q'||t.replace(/[，。\s]/g,'').length>1)out.push({el:el,kind:kind,text:t,sig:el.dataset.id||(tag+'|'+plain(el).replace(/\s/g,'').slice(0,24))})});
+    return out}
+  function qIntro(d){var m=d.l.match(/^(\d+)-(\d)\s*(營養學)?\s*第\s*(\d+)\s*題/);if(/^自編/.test(d.l))return '我們來做一題自編練習。';return '我們來做國考題。'+(m?m[1]+' 年第'+NUM[+m[2]-1]+'次'+(m[3]?'營養學':'')+'，第 '+m[4]+' 題。':'')}
+  function qText(d){var t=sayExam(d.q)+'。';if(d.fig)t+='附圖說明，'+sayNote(d.fig)+'。';d.o.forEach(function(o,i){t+='選項 '+'ABCD'[i]+'，'+sayExam(o)+'。'});return tidy(t)}
+  function expText(d,p){var ok=p===undefined?null:d.a.indexOf(p)>=0;var t=(ok===null?'':(ok?'答對了！':'答錯了喔。'))+'正確答案是 '+d.a.split('').join('、')+'。'+sayNote(d.e)+'。';
+    d.x.forEach(function(x){var m=x.match(/^([ABCD])\s*([✓✕])\s*(.*)$/);if(m)t+='選項 '+m[1]+(m[2]==='✓'?'，對，':'，錯，')+sayNote(m[3])+'。'});
+    if(d.w)t+='特別注意，'+sayNote(d.w)+'。';return tidy(t)}
+
+  /* ---------- 說話（中文用中文聲音，英文優先用錄好的發音） ---------- */
+  function zhVoices(){var v=(ss&&ss.getVoices())||[];var tw=v.filter(function(x){return /zh[-_]TW|cmn[-_]Hant|zh[-_]Hant/i.test(x.lang)}),ot=v.filter(function(x){return /^(zh|cmn)/i.test(x.lang)&&tw.indexOf(x)<0});
+    var g=function(x){return /Natural|Neural|Online|Premium|Enhanced/i.test(x.name)?0:/Google/i.test(x.name)?1:2};return tw.sort(function(a,b){return g(a)-g(b)}).concat(ot.sort(function(a,b){return g(a)-g(b)}))}
+  function pickVoice(){var z=zhVoices();voice=(voiceName&&z.filter(function(x){return x.name===voiceName})[0])||z[0]||null}
+  var enV=null;function pickEn(){var v=(ss&&ss.getVoices())||[];enV=v.filter(function(x){return /^en[-_]US/i.test(x.lang)&&/Google|Samantha|Aria|Jenny/i.test(x.name)})[0]||v.filter(function(x){return /^en[-_]US/i.test(x.lang)})[0]||v.filter(function(x){return /^en/i.test(x.lang)})[0]||null}
+  if(ss){pickVoice();if(ss.addEventListener)ss.addEventListener('voiceschanged',pickVoice);else ss.onvoiceschanged=pickVoice}
+  var RUN=/[A-Za-zα-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*(?:\s[A-Za-z0-9α-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*)*/g;
+  function spell(w){return w.split(/\s+/).map(function(x){var up=(x.match(/[A-Z]/g)||[]).length;return (up>=2||(/\d/.test(x)&&up>=1))&&x.length<=8?x.replace(/-/g,'').split('').join(' '):x}).join(' ')}
+  function pieces(t){var out=[];t.split(/(?<=[。！？；])/).forEach(function(p){p=p.trim();if(!p)return;
+      while(p.length>110){var k=p.lastIndexOf('，',110);if(k<20)k=110;out.push(p.slice(0,k+1));p=p.slice(k+1)}if(p)out.push(p)});
+    var res=[];out.forEach(function(c){var last=0;c.replace(RUN,function(m,i){var w=m.replace(/^[\s,.:\/\-]+|[\s,.:\/\-]+$/g,'');if(w.replace(/[^A-Za-z]/g,'').length<2)return m;var j=i+m.indexOf(w);
+        if(j>last)res.push({t:c.slice(last,j)});res.push({t:w,en:true,k:IDX[w.toLowerCase()]});last=j+w.length;return m});if(last<c.length)res.push({t:c.slice(last)})});
+    return res.filter(function(x){return x.en||/[一-鿿0-9]/.test(x.t)})}
+  function speak(text,done){stopRec();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=pieces(text);afterSpeak=done;next()}
+  function busy(){return state==='speaking'||state==='card'}
+  function next(){if(!busy())return;if(!queue.length){var d=afterSpeak;afterSpeak=null;d&&d();return}
+    var it=queue.shift();
+    if(it.en&&it.k&&window.NUT_AUD&&NUT_AUD[CH_NO]&&NUT_AUD[CH_NO][it.k]){playKey(it.k,null,function(){setTimeout(function(){if(busy())next()},60)});return}
+    var u=new SpeechSynthesisUtterance(it.en?spell(it.t):it.t.replace(/、/g,'，'));
+    if(it.en){if(!enV)pickEn();if(enV){u.voice=enV;u.lang=enV.lang}u.rate=Math.max(.6,rate*.9)}else{if(voice){u.voice=voice;u.lang=voice.lang}else u.lang='zh-TW';u.rate=rate}
+    u.onend=function(){setTimeout(function(){if(busy())next()},80)};
+    u.onerror=function(e){if(e.error!=='interrupted'&&e.error!=='canceled'){ui('語音播放失敗（'+e.error+'），請改用 Chrome 開啟。');setTimeout(function(){if(busy())next()},300)}};
+    window._nutU=u;ss.speak(u)}
+
+  /* ---------- 流程 ---------- */
+  function mark(){document.querySelectorAll('.lisnow').forEach(function(x){x.classList.remove('lisnow')});var s=segs[cur];if(!s)return;
+    var det=s.el.closest('details');if(det)det.open=true;
+    s.el.classList.add('lisnow');var r=s.el.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight-180)s.el.scrollIntoView({block:'center',behavior:'smooth'})}
+  function savePos(){var s=segs[cur];if(s)st('nutLisPos'+CH_NO,s.sig)}
+  function clearGap(){if(gapT){clearTimeout(gapT);gapT=null}}
+  function after(){if(cont){var nx=segs[cur+1];gapT=setTimeout(function(){gapT=null;if(state==='speaking')play(cur+1)},nx&&/^H[23]$/.test(nx.el.tagName)?1000:450)}else{state='wait';ui();listen()}}
+  function play(i){clearGap();asked=false;waitQ=null;if(i<0)i=0;
+    if(i>=segs.length){try{localStorage.removeItem('nutLisPos'+CH_NO)}catch(_){}state='card';ui();speak('這一章念完囉，辛苦了！',function(){stop()});return}
+    cur=i;mark();state='speaking';ui();savePos();var s=segs[cur];
+    if(s.kind!=='q')return speak(s.text,after);
+    var d=M[s.el.dataset.id],p=S[d.id];
+    speak(qIntro(d)+qText(d),function(){
+      if(p!==undefined)return speak('你之前選的是 '+p+'。'+expText(d,p),after);
+      if(qmode==='wait'){state='wait';waitQ=s.el;ui('請點選答案，或按 🎤 說「選 A」。');speak0('想好了就選答案。');listen();return}
+      state='card';ui('想一想答案…');gapT=setTimeout(function(){gapT=null;state='speaking';ui();speak(expText(d),after)},3500)})}
+  function speak0(t){var keep=state;state='card';speak(t,function(){state=keep;ui()})}
+  function answeredBy(el){if(state==='off')return;var s=segs[cur];if(!s||s.el!==el)return;var d=M[el.dataset.id];clearGap();waitQ=null;stopRec();state='speaking';ui();speak(expText(d,S[d.id]),after)}
+  function interrupt(){clearGap();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];afterSpeak=null;state='wait';asked=true;ui();if(SR&&micOn)listen();else ui('沒有麥克風可用，按 ▶ 繼續。')}
+  function resume(){if(waitQ)return play(cur);play(asked?cur:cur+1)}
+  function nextSection(){for(var i=cur+1;i<segs.length;i++)if(/^H[23]$/.test(segs[i].el.tagName))return play(i);play(segs.length)}
+  function nextQ(){for(var i=cur+1;i<segs.length;i++)if(segs[i].kind==='q')return play(i)}
+  function setRate(r){rate=Math.round(r*100)/100;st('nutLisRate',rate)}
+  function command(raw){var t=raw.replace(/\s/g,'').toUpperCase();ui('聽到：「'+raw+'」');
+    var m=t.match(/(?:選|答案是?|我選)?([ABCD])$/)||t.match(/^(?:選|答案是?|我選)([ABCD]|[一二三四])/);
+    if(m&&waitQ){var i='ABCD'.indexOf(m[1]);if(i<0)i='一二三四'.indexOf(m[1]);var el=waitQ;waitQ=null;answer(el,i);return}
+    var mm=raw.replace(/\s/g,'').match(/(?:什麼是|甚麼是|小卡|解釋)(.+)/)||raw.replace(/\s/g,'').match(/(.+?)(?:是什麼|是甚麼|的意思)/);
+    if(mm){var id=findCard(mm[1]);if(id)return readCard(id);ui('找不到「'+mm[1]+'」的小卡。');return speak0('找不到這張小卡。')}
+    if(/停止|停|結束|關掉|不聽/.test(t))return stop();
+    if(/從頭|重頭|第一段/.test(t))return play(0);
+    if(/上一段|前一段|上一個|回去/.test(t))return play(cur-1);
+    if(/重複|再一次|再念|重念|沒聽清楚|再說一次/.test(t))return play(cur);
+    if(/下一題|跳到題目|做題/.test(t))return nextQ();
+    if(/下一節|下一個標題|跳過/.test(t))return nextSection();
+    if(/快一點|快點|加快/.test(t)){setRate(Math.min(1.6,rate+.15));return play(cur)}
+    if(/慢一點|慢點|放慢/.test(t)){setRate(Math.max(.6,rate-.15));return play(cur)}
+    if(/公布答案|看答案|答案/.test(t)&&waitQ){var s=segs[cur];waitQ=null;state='speaking';return speak(expText(M[s.el.dataset.id]),after)}
+    if(/繼續|下一段|下一個|好|可以|OK|往下|沒事/.test(t))return resume();
+    ui('沒聽懂「'+raw+'」。可以說：繼續、重複、上一段、下一節、下一題、選 A、什麼是○○、停');speak0('沒聽懂，請再說一次。');setTimeout(listen,1800)}
+
+  function findCard(q){var best=null,bl=0;for(var id in GL){var n=GL[id].t.split(/\s/)[0].replace(/[（(].*$/,'');if(n.length>=2&&(q.indexOf(n)>=0||n.indexOf(q)>=0)&&n.length>bl){bl=n.length;best=id}}return best}
+  function readCard(id){var g=GL[id];if(window.openGl)openGl(id);var t='小卡，'+sayNote(g.t.split(/\s/)[0])+'。'+sayNote(g.d)+'。'+(g.f?'它的作用是，'+sayNote(g.f)+'。':'')+(g.m?'記法，'+sayNote(g.m)+'。':'');
+    clearGap();state='card';ui('正在念小卡');speak(t,function(){try{closeGl()}catch(_){}if(cont&&segs.length){speak('好，我們接著剛剛的地方。',function(){state='speaking';play(cur)})}else{state='wait';ui();listen()}})}
+  /* ---------- 語音指令 ---------- */
+  function stopRec(){if(rec){rec.onend=null;try{rec.abort()}catch(_){}rec=null}}
+  function listen(){if(!SR||!micOn||state!=='wait')return ui();recTries=0;startRec()}
+  function startRec(){stopRec();if(state!=='wait')return;try{rec=new SR();rec.lang='zh-TW';rec.interimResults=false;rec.maxAlternatives=3;rec.continuous=false}catch(_){return}
+    var got=false;rec.onresult=function(e){got=true;var r=e.results[0],alts=[];for(var i=0;i<r.length;i++)alts.push(r[i].transcript);command(alts.filter(function(a){return /繼續|下一|重複|上一|停|選|答案|[ABCDabcd]|快|慢|從頭|什麼|小卡/.test(a)})[0]||alts[0])};
+    rec.onerror=function(e){if(e.error==='not-allowed'||e.error==='service-not-allowed'){micOn=false;ui('麥克風沒有開放，請用下面的按鈕操作。')}};
+    rec.onend=function(){rec=null;if(!got&&state==='wait'&&micOn){var lim=(cont&&asked&&!waitQ)?3:25;if(++recTries<lim)setTimeout(startRec,250);else if(cont&&asked&&!waitQ){ui('沒聽到指令，接著念。');resume()}else ui('等太久了，麥克風先關掉。按 ▶ 繼續。')}else ui()};
+    try{rec.start();ui()}catch(_){}}
+
+  /* ---------- 播放列 ---------- */
+  function ensureBar(){if(bar)return;bar=document.createElement('div');bar.id='lisbar';
+    bar.innerHTML='<div class="lisst"><\/div><div class="lisbtns"><button data-a="prev">⏮<span>上一段<\/span><\/button><button data-a="go" class="lisgo">⏸<span>暫停<\/span><\/button><button data-a="sec">⏭<span>下一節<\/span><\/button><button data-a="mic" class="lismic">🎤<span>發問<\/span><\/button><button data-a="set">⚙<span>設定<\/span><\/button><button data-a="stop">✕<span>結束<\/span><\/button><\/div>'
+      +'<div class="lisset" hidden><button data-a="cont" class="liscont"><\/button><button data-a="qm" class="lisq"><\/button><button data-a="rate" class="lisrate"><\/button><button data-a="voice" class="lisvoice"><\/button><\/div>';
+    document.body.appendChild(bar);document.body.classList.add('listening');
+    bar.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var a=b.dataset.a;
+      if(a==='go'){if(busy()){clearGap();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];afterSpeak=null;state='wait';asked=true;stopRec();ui('已暫停。按 ▶ 從這段接著念。')}else resume()}
+      else if(a==='prev')play(cur-1);else if(a==='sec')nextSection();else if(a==='stop')stop();
+      else if(a==='mic'){if(busy()||(state==='wait'&&!rec))interrupt();else{stopRec();ui()}}
+      else if(a==='set'){var p=bar.querySelector('.lisset');p.hidden=!p.hidden;ui()}
+      else if(a==='cont'){cont=!cont;st('nutLisCont',cont?'1':'0');ui()}
+      else if(a==='qm'){qmode=qmode==='auto'?'wait':'auto';st('nutLisQ',qmode);ui()}
+      else if(a==='rate'){setRate(rate>=1.3?0.8:Math.round((rate+0.1)*10)/10);ui()}
+      else if(a==='voice'){var z=zhVoices();if(z.length<2){alert('這支手機只有一個中文聲音。可到手機「設定 → 文字轉語音」安裝其他中文（台灣）聲音。');return}
+        var i=0;z.forEach(function(x,j){if(voice&&x.name===voice.name)i=j});voice=z[(i+1)%z.length];voiceName=voice.name;st('nutLisVoice',voiceName);ui();speak0('你好，這是現在的聲音。')}})}
+  function ui(msg){if(!bar)return;var s=bar.querySelector('.lisst'),pos=segs.length?(cur+1)+'／'+segs.length:'';
+    bar.querySelector('.lisgo').innerHTML=busy()?'⏸<span>暫停<\/span>':'▶<span>繼續<\/span>';
+    var mic=bar.querySelector('.lismic');mic.classList.toggle('on',!!rec);mic.style.display=SR?'':'none';
+    bar.querySelector('.liscont').textContent=cont?'▶▶ 連續念':'⏯ 逐段停';
+    bar.querySelector('.lisq').textContent=qmode==='auto'?'題目：自動公布答案':'題目：等我作答';
+    bar.querySelector('.lisrate').textContent='速度 '+rate.toFixed(1)+'x';
+    bar.querySelector('.lisvoice').textContent='聲音：'+(voice?voice.name.replace(/Google|Microsoft|\(.*?\)|-.*$/g,'').trim().slice(0,10)||voice.name:'預設');
+    s.innerHTML=msg||(state==='speaking'?'🔊 '+pos+'　念讀中… 想說指令按 🎤':state==='card'?'🔊 '+pos:state==='wait'?(waitQ?'✋ 請點選答案，或按 🎤 說「選 A」「公布答案」':rec?'🎤 請說：繼續、重複、上一段、下一節、選 A…':'⏸ '+pos+'　已暫停'):'')}
+  function lockOn(){try{if(navigator.wakeLock&&!wake)navigator.wakeLock.request('screen').then(function(w){wake=w}).catch(function(){})}catch(_){}}
+  function stop(){lockOn=lockOn;try{wake&&wake.release()}catch(_){}wake=null;clearGap();state='off';stopRec();ss&&ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];waitQ=null;
+    document.querySelectorAll('.lisnow').forEach(function(x){x.classList.remove('lisnow')});if(bar){bar.remove();bar=null}document.body.classList.remove('listening')}
+  function start(){if(!ss||!window.SpeechSynthesisUtterance){alert('這個瀏覽器不支援朗讀。請點右上角「⋯」選「用預設瀏覽器開啟」，改用 Chrome 開啟。');return}
+    if(state!=='off'){stop();return}
+    pickVoice();pickEn();loadAud();segs=collect();
+    var i=-1;segs.some(function(s,j){if(s.el.getBoundingClientRect().top>=60&&s.el.offsetParent){i=j;return true}});if(i<0)i=0;
+    ensureBar();lockOn();var sv=null;try{sv=localStorage.getItem('nutLisPos'+CH_NO)}catch(_){}
+    var j=-1;if(sv)segs.some(function(s,k){if(s.sig===sv){j=k;return true}});
+    if(j>0&&window.scrollY<400){cur=j;state='card';ui('接著上次聽到的地方念。想從頭開始，按 🎤 說「從頭開始」。');speak('接著上次聽到的地方繼續。',function(){play(j)});return}
+    play(i)}
+  document.getElementById('lisBtn').addEventListener('click',start);
+  window.nutLis={start:start,stop:stop,on:function(){return state!=='off'},answered:answeredBy,speakExp:function(d,p){},_segs:function(){return segs},_cmd:command,_text:function(){return collect().map(function(s){return s.kind==='q'?qIntro(M[s.el.dataset.id])+qText(M[s.el.dataset.id])+' ‖ '+expText(M[s.el.dataset.id]):s.text})}};
+})();
+</script>
+</body></html>
